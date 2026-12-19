@@ -5,6 +5,11 @@ const vm = require("node:vm");
 const context = { window: {} };
 vm.runInNewContext(fs.readFileSync("frontend/data.js", "utf8"), context);
 const { PROGRAMMES: programmes, COURSES: courses } = context.window;
+const excludedCourseImages = new Set([
+  "assets/images/course-library/course-027.webp",
+  "assets/images/course-library/course-084.webp",
+  "assets/images/academic/hospitality-kitchen.webp",
+]);
 const ids = new Set();
 for (const c of courses) {
   assert(!ids.has(c.id), `Duplicate ID ${c.id}`);
@@ -14,8 +19,10 @@ for (const c of courses) {
   for (const field of ["topics", "outcomes"]) assert(c[field]?.length, `${c.id} lacks ${field}`);
   assert(c.credits === null || (Number.isInteger(c.credits) && c.credits > 0), c.id);
   assert(["Core", "Elective"].includes(c.type), c.id);
-  for (const image of [c.image, c.detailImage])
+  for (const image of [c.image, c.detailImage]) {
+    assert(!excludedCourseImages.has(image), `${c.id} uses an excluded image`);
     assert(fs.existsSync(path.join("frontend", image)), `${c.id} missing ${image}`);
+  }
 }
 for (const p of programmes) {
   const own = courses.filter(c => c.program === p.id);

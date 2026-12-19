@@ -20,7 +20,7 @@ ACADEMIC_IMAGES = {
     'DES': ['design-studio', 'design-desk', 'engineering-project'],
     'COM': ['commerce-reading', 'commerce-group', 'business-panel'],
     'PSY': ['clinical-learning', 'student-study', 'study-group'],
-    'HM': ['hospitality-kitchen', 'culinary-practice', 'study-group'],
+    'HM': ['commerce-group', 'study-group', 'student-study'],
 }
 
 # Preserve existing photographs that already show classes, students or practical
@@ -40,6 +40,12 @@ CLASS_IMAGES.update(
               27, 28, 29, 30, 31, 32, 41, 43, 44, 48, 62, 64, 71, 72,
               73, 75, 76]
 )
+
+# These kitchen photos were excluded from course cards and detail images.
+CLASS_IMAGES.difference_update({
+    'assets/images/course-library/course-027.webp',
+    'assets/images/course-library/course-084.webp',
+})
 
 def academic_images(programme_id, seed):
     choices = ACADEMIC_IMAGES[programme_id]
