@@ -1,0 +1,602 @@
+{
+  "TEC101/201": {
+    "title": "Basic Electronics Engineering",
+    "prerequisites": "Physics",
+    "units": [
+      "Number Systems & Boolean Algebra",
+      "Basics of Semiconductor Devices",
+      "AC to DC Conversion and Introduction of Operational amplifier"
+    ]
+  },
+  "PEC151/251": {
+    "title": "Basic Electronics Engineering Lab",
+    "prerequisites": "Physics",
+    "units": []
+  },
+  "TEC301": {
+    "title": "Electronic Devices and Circuits",
+    "prerequisites": "Basic Electronics Engineering (TEC 101/201)",
+    "units": [
+      "Bipolar Junction Transistor",
+      "MOSFET and MOS Capacitor",
+      "MOSFET as an Amplifier",
+      "Feedback Circuits and Oscillators",
+      "Power Amplifiers"
+    ]
+  },
+  "TEC302": {
+    "title": "Digital Electronics",
+    "prerequisites": "Basic Electronics Engineering (TEC 101/201)",
+    "units": [
+      "Boolean Algebra and Gate Level Minimization",
+      "Combinational Logic Circuits",
+      "Sequential Logic Circuits",
+      "Design of Synchronous and Asynchronous Sequential Circuit",
+      "Logic Family"
+    ]
+  },
+  "TEC303": {
+    "title": "Network Analysis and Synthesis",
+    "prerequisites": "Basic Electrical Engineering (TEE 101/201)",
+    "units": [
+      "Network concepts and theorems",
+      "Graph Theory",
+      "Network Transients",
+      "Two Port Network and Coupling Circuit",
+      "Network Function and Synthesis"
+    ]
+  },
+  "TEC304": {
+    "title": "Signals and Systems",
+    "prerequisites": "Engineering Mathematics I (TMA101) & II (TMA201)",
+    "units": [
+      "Introduction to Continuous-time and Discrete-time Signals",
+      "Introduction to Continuous-time and Discrete-time Systems",
+      "Fourier Series Analysis of Continuous-time Signals",
+      "Continuous Time Fourier Transform"
+    ]
+  },
+  "PEC301": {
+    "title": "Electronics Circuit Lab",
+    "prerequisites": "Basic Electronics Engineering Lab (PEC 151/251)",
+    "units": []
+  },
+  "PEC302": {
+    "title": "Digital Electronics Lab",
+    "prerequisites": "Basic Electronics Engineering Lab (PEC 151/251)",
+    "units": []
+  },
+  "TEC341": {
+    "title": "Electronic Instrumentation",
+    "prerequisites": "Basic Electronics Engineering (TEC 101/201)",
+    "units": [
+      "Electronic Instruments",
+      "Transducers & Actuators",
+      "Instrumentation systems",
+      "Controllers",
+      "Telemetry & Instrument interfacing"
+    ]
+  },
+  "TEV341": {
+    "title": "Electronics Engineering Materials",
+    "prerequisites": "Physics, Basic Electronics Engineering (TEC 101/201)",
+    "units": [
+      "Crystal Structure",
+      "Free Electron Theory",
+      "Optoelectronics and Dielectric Materials",
+      "Magnetism",
+      "Superconducting Materials"
+    ]
+  },
+  "TEC359": {
+    "title": "Fundamentals of Computer Organization",
+    "prerequisites": "Basic Electronics Engineering (TEC 101/ TEC 201)",
+    "units": [
+      "Introduction",
+      "Machine Instructions",
+      "Computer Arithmetic",
+      "Processing Unit",
+      "Memory Subsystem"
+    ]
+  },
+  "TEC401": {
+    "title": "Communication Systems I",
+    "prerequisites": "Signals & Systems (TEC 304)",
+    "units": [
+      "Amplitude Modulation Systems",
+      "Angle Modulation Systems",
+      "Noise",
+      "Pulse Analog Modulation System",
+      "SNR Performance of Continuous Wave Modulation Systems"
+    ]
+  },
+  "TEC402": {
+    "title": "Analog Integrated Circuits",
+    "prerequisites": "Electronics Devices and Circuits (TEC 301)",
+    "units": [
+      "Differential amplifier and OP-AMP Fundamentals",
+      "Operational Amplifier Applications",
+      "Non-linear Circuits",
+      "Active Filters",
+      "Voltage Regulators"
+    ]
+  },
+  "TEC403": {
+    "title": "Microprocessor and its Applications",
+    "prerequisites": "Digital Electronics (TEC 302)",
+    "units": [
+      "Introduction to Microprocessors",
+      "Programming with 8085",
+      "16-bit microprocessors (8086)",
+      "Interfacing with Microprocessor",
+      "Interfacing of Microprocessor with Timing Devices"
+    ]
+  },
+  "TEC405": {
+    "title": "Electromagnetic Field Theory",
+    "prerequisites": "Physics, Engineering Mathematics (TMA 101/201)",
+    "units": [
+      "Coordinate System and Vector Calculus",
+      "Static Fields",
+      "Maxwell’s Equation and Electromagnetic Wave Propagation",
+      "Introduction to Transmission Lines",
+      "Parallel Plate Waveguide"
+    ]
+  },
+  "PEC401": {
+    "title": "Communication Systems-I Lab",
+    "prerequisites": "Knowledge of DSO and fundamentals of MATLAB.",
+    "units": []
+  },
+  "PEC402": {
+    "title": "Analog Integrated Circuits Lab",
+    "prerequisites": "Electronics Circuits Lab (PEC 301)",
+    "units": []
+  },
+  "PEC403": {
+    "title": "Microprocessor Lab",
+    "prerequisites": "Digital Electronics Lab (PEC 302)",
+    "units": []
+  },
+  "TEC441": {
+    "title": "Introduction to Artificial Intelligence",
+    "prerequisites": "TCS101 Fundamental of Computer & Introduction to Programming",
+    "units": [
+      "Mathematical Foundations for AI",
+      "Introduction to Artificial Intelligence",
+      "Search and Problem-Solving Techniques",
+      "Knowledge Representation and Reasoning",
+      "Introduction to Machine Learning"
+    ]
+  },
+  "TEV441": {
+    "title": "Physics of Solid-State Devices",
+    "prerequisites": "Basic Electronics Engineering (TEC 101/201)",
+    "units": [
+      "Semiconductor Physics, Carrier Modelling and Carrier Action",
+      "Classical diodes",
+      "Physics of Operation of BJT",
+      "Physics of FET",
+      "Power Amplifiers, Power Devices & Display Devices"
+    ]
+  },
+  "TEV442": {
+    "title": "Basics of Nanotechnology",
+    "prerequisites": "Physics and Basic Electronics Engineering (TEC 101/201)",
+    "units": [
+      "Crystal Structure",
+      "Background of Nanotechnology",
+      "Approaches of Nanotechnology",
+      "Nano materials and properties",
+      "Applications of Nanomaterials"
+    ]
+  },
+  "TEC491": {
+    "title": "Sensors and Signal Conditioning",
+    "prerequisites": "Basic Electronics Engineering (TEC 101/ 201)",
+    "units": [
+      "Introduction to Sensor-Based Measurement System",
+      "Sensors",
+      "Interfacing of Sensors and Signal Conditioning",
+      "Op-amp based Instrumentation",
+      "Active Filters"
+    ]
+  },
+  "TEC451": {
+    "title": "Introduction to Robotics",
+    "prerequisites": "Basic Electronics Engineering (TEC 101/201)",
+    "units": [
+      "Fundamentals of Robotics",
+      "Control System and Components",
+      "Robot End Effectors and Sensors",
+      "Robot Motion Analysis and Control",
+      "Machine Vision"
+    ]
+  },
+  "TEC501": {
+    "title": "Digital Signal Processing",
+    "prerequisites": "Signals and Systems (TEC304)",
+    "units": [
+      "Introduction of Discrete –Time Signals and Systems and other",
+      "DFT and FFT Algorithms",
+      "Structures of Digital Filters",
+      "Design of Infinite Impulse Response (IIR) Digital Filters",
+      "Design of Finite Impulse Response (FIR) Digital Filters"
+    ]
+  },
+  "TEC502": {
+    "title": "Communication Systems II",
+    "prerequisites": "Signals and Systems (TEC304), Communication Systems I (TEC 401)",
+    "units": [
+      "Sampling and Baseband Transmission",
+      "Digital Transmission through Band Limited AWGN Channels",
+      "Digital Modulation Techniques",
+      "Optimum Receivers for AWGN Channel",
+      "Information Theory and Error Control Coding"
+    ]
+  },
+  "TEC503": {
+    "title": "Microcontroller and Embedded System",
+    "prerequisites": "Microprocessor and its applications (TEC 403)",
+    "units": [
+      "Microcontrollers",
+      "8051 Instruction Set",
+      "Programming of 8051 and Interrupts",
+      "Introduction to Arduino IDE Platform",
+      "Interfacing"
+    ]
+  },
+  "TEC504": {
+    "title": "Antenna and Wave Propagation",
+    "prerequisites": "Electromagnetic Field Theory (TEC 404)",
+    "units": [
+      "Radiation Fundamentals",
+      "Receiving Antenna",
+      "Antenna Arrays",
+      "Aperture Antennas",
+      "Wave Propagation"
+    ]
+  },
+  "PEC501": {
+    "title": "Digital Signal Processing Lab",
+    "prerequisites": "Signals and Systems (TEC 304)",
+    "units": []
+  },
+  "PEC502": {
+    "title": "Communication Systems-II Lab",
+    "prerequisites": "Basics of DSO and MATLAB",
+    "units": []
+  },
+  "PEC503": {
+    "title": "Microcontroller & Embedded Lab",
+    "prerequisites": "Microprocessor Lab (PEC-403)",
+    "units": []
+  },
+  "TEC543": {
+    "title": "Electromagnetic Interference and Compatibility",
+    "prerequisites": "Electromagnetic Field Theory(TEC404)",
+    "units": [
+      "Basic Concept",
+      "EMI Measurement",
+      "EMC Standard and Regularization",
+      "EMI Control and Method Fixes",
+      "EMC Design and Interconnection Technique"
+    ]
+  },
+  "TEC544": {
+    "title": "High Speed Communication Circuits",
+    "prerequisites": "Electronics Devices and Circuits ((TEC 301), Analog Integrated Circuits (TEC 402), and Communication Systems I (TEC 401)",
+    "units": [
+      "Noise in Communication Subsystems",
+      "LNA Design",
+      "Power Amplifiers",
+      "VCO and Mixers",
+      "Overview of Phase-Locked Loops and Integer-N Frequency"
+    ]
+  },
+  "TEV543": {
+    "title": "Electronics System Packaging",
+    "prerequisites": "Basic Electronics Engineering (TEC 101/ TEC 201) Electronics Devices and Circuit (TEC 301).",
+    "units": [
+      "Overview of Electronic Systems Packaging",
+      "Electrical Issues in Packaging",
+      "Packaging Assembly",
+      "PCB, Surface Mount Technology and Thermal Considerations",
+      "Testing"
+    ]
+  },
+  "TEC591": {
+    "title": "Transducers, Actuators and Display Devices",
+    "prerequisites": "Basic Electronics Engineering (TEC 101/ TEC 201)",
+    "units": [
+      "Sensor Characteristics and Physical Effects",
+      "Transducers",
+      "MEMS Actuators and Sensors",
+      "Optoelectronic Devices",
+      "Display Devices"
+    ]
+  },
+  "TEC551": {
+    "title": "Sensor Technology",
+    "prerequisites": "Physics, Basic Electronics Engineering(TEC 101/201)",
+    "units": [
+      "Sensor Characteristics",
+      "Working principles of sensors",
+      "Interface Electronic Circuits",
+      "Motion and Displacement Sensor",
+      "Humidity Sensors and Light Detectors"
+    ]
+  },
+  "TEC601": {
+    "title": "Wireless Communication",
+    "prerequisites": "Communication Systems II (TEC 502)",
+    "units": [
+      "Wireless Communication System, Standards & Cellular Concept",
+      "Evolution of Mobile Radio Propagation Fundamentals",
+      "Small Scale Fading & Multipath",
+      "Diversity Combining Techniques",
+      "Spread spectrum"
+    ]
+  },
+  "TEC602": {
+    "title": "Microwave Engineering",
+    "prerequisites": "Communication Systems I(TEC 501), Communication Systems II (TEC 502), and Electromagnetic Field Theory(TEC 304)",
+    "units": [
+      "Waveguides",
+      "Microwave Sources",
+      "Passive Microwave Devices",
+      "Microwave Measurements",
+      "Microwave Systems"
+    ]
+  },
+  "TEC603": {
+    "title": "VLSI Technology and Design",
+    "prerequisites": "Digital Electronics (TEC 302) and Electronics Devices and Circuits (TEC 301)",
+    "units": [
+      "VLSI Technology",
+      "Diffusion",
+      "Era of VLSI Design",
+      "MOS Inverters",
+      "Layout Design"
+    ]
+  },
+  "PEC601": {
+    "title": "CAD of Electronics Lab",
+    "prerequisites": "Digital Electronics Lab (PEC 302)",
+    "units": []
+  },
+  "PEC602": {
+    "title": "Microwave and Antenna Lab",
+    "prerequisites": "Electromagnetic Field Theory (TEC-404), Antenna and Wave Propagation (TEC-504)",
+    "units": []
+  },
+  "TEC642": {
+    "title": "Digital Video Processing",
+    "prerequisites": "Digital Signal Processing (TEC 501)",
+    "units": [
+      "Introduction to Video Processing",
+      "Motion Estimation Techniques",
+      "Basics of Video Coding",
+      "Content dependent Video Coding",
+      "Object based Video Coding"
+    ]
+  },
+  "TEV642": {
+    "title": "Digital VLSI Circuit Design",
+    "prerequisites": "Digital Electronics (TEC 302), VLSI Design (TEV 502)",
+    "units": [
+      "Review of MOS Technology",
+      "MOS Inverters",
+      "MOS Logic Circuits",
+      "Dynamic Logic Circuits",
+      "Low Power CMOS Logic Circuits"
+    ]
+  },
+  "TEC659": {
+    "title": "Advanced Embedded Systems",
+    "prerequisites": "Microcontroller & Embedded Systems (TEC 503)",
+    "units": [
+      "Introduction to Embedded systems",
+      "Intel Family of Microcontrollers PIC Architectures",
+      "System Design, Peripheral Interfacing",
+      "Real Time Operating Systems (RTOS)",
+      "16- and 32-bit Microcontrollers"
+    ]
+  },
+  "TEC701": {
+    "title": "Computer Architecture",
+    "prerequisites": "Digital Electronics (TEC 302), Microprocessor & Its Applications (TEC 403)",
+    "units": [
+      "Data representation and computer arithmetic",
+      "Register transfer and micro operations",
+      "Programming the basic computer",
+      "Pipeline and parallel processing",
+      "Memory organization"
+    ]
+  },
+  "TEC741": {
+    "title": "Mobile Ad hoc Networks",
+    "prerequisites": "Wireless Communication (TEC 601), Data Communication Networks (TEC 641)",
+    "units": [
+      "Introduction",
+      "MAC Layer Protocols for Ad hoc Wireless Networks",
+      "Routing Protocols",
+      "Energy management",
+      "Network Security Attacks and Quality of Service"
+    ]
+  },
+  "TEC742": {
+    "title": "Electronics System Design",
+    "prerequisites": "Microcontroller and Embedded System (TEC 503)",
+    "units": [
+      "Introduction",
+      "Models of Computation",
+      "Functional Modeling"
+    ]
+  },
+  "TEC743": {
+    "title": "CMOS Analog IC Design",
+    "prerequisites": "Electronics Devices and Circuits (TEC 301), Analog Integrated Circuits(TEC 402), VLSI Technology and Design (TEC 603)",
+    "units": [
+      "MOS Device Physics",
+      "Concepts of CMOS Amplifier",
+      "Design of the CMOS operational amplifiers",
+      "Frequency Response of Amplifier and Current Mirror",
+      "Stability and frequency compensation"
+    ]
+  },
+  "TEC744": {
+    "title": "Speech Processing",
+    "prerequisites": "Digital Signal Processing (TEC 501)",
+    "units": [
+      "Fundamentals of the Speech Production mechanism and Digital",
+      "Linear Predictive Coding (LPC)",
+      "Homomorphic Speech Processing",
+      "Speech Enhancement",
+      "Statistical Models for Speech Recognition"
+    ]
+  },
+  "TEC747": {
+    "title": "Optical Fiber Communications",
+    "prerequisites": "Microwave Engineering (TEC 602)",
+    "units": [
+      "Introduction",
+      "Attenuation in optical fibers",
+      "Optical Sources",
+      "Optical detectors",
+      "Receiver structure Optical fiber communication systems"
+    ]
+  },
+  "TEC748": {
+    "title": "Radar and Navigation Aids",
+    "prerequisites": "Antenna and Wave Propagation (TEC 504), Microwave Engineering (TEC 602)",
+    "units": [
+      "Introduction to Radar Basics",
+      "MTI and Pulse Doppler Radar",
+      "Radar Transmission and Detection of Signals in Noise",
+      "Introduction to Navigation",
+      "Distance Measuring Equipment (DME) and Tactical Air"
+    ]
+  },
+  "TEV746": {
+    "title": "ASIC and FPGA Design",
+    "prerequisites": "VLSI Technology and Design (TEC 603)",
+    "units": [
+      "Introduction",
+      "ASIC and FPGA Families",
+      "ASIC and FPGA Interconnect",
+      "FPGA Implementation",
+      "FPGA Applications"
+    ]
+  },
+  "TEV748": {
+    "title": "Organic Electronics",
+    "prerequisites": "Electronics Devices and Circuits (TEC 301).",
+    "units": [
+      "Organic Materials",
+      "Organic Thin Film Transistors(OTFTs)",
+      "Organic Sensors",
+      "Light-emitting diodes and Solar cell;",
+      "Flexible Electronics and High-Speed Printing"
+    ]
+  },
+  "TEC791": {
+    "title": "Internet of Things and Its Applications",
+    "prerequisites": "Advanced Embedded Systems (TEC 659)",
+    "units": [
+      "Introduction to IoT",
+      "M2M to IoT – A Basic Perspective",
+      "IoT Architecture -State of the Art",
+      "Domain Specific IoT Applications",
+      "Internet of Things Privacy, Security and Governance"
+    ]
+  },
+  "TEC841": {
+    "title": "Satellite Communications",
+    "prerequisites": "Microwave Engineering (TEC 602)",
+    "units": [
+      "Overview of Satellite Systems, Orbits and Launching Methods",
+      "Space Segment (Satellite Subsystems) and Earth Station",
+      "Satellite Link Design",
+      "Satellite Multiple Access Techniques",
+      "Introduction of Various Satellite Systems"
+    ]
+  },
+  "TEC842": {
+    "title": "Digital System using VHDL",
+    "prerequisites": "Digital Electronics (TEC-302)",
+    "units": [
+      "Introduction to VHDL",
+      "Data Types",
+      "Concurrent Code",
+      "Design of Networks for Arithmetic Operations",
+      "Floating Point Arithmetic"
+    ]
+  },
+  "TEC843": {
+    "title": "Cognitive Radio",
+    "prerequisites": "Wireless Communication (TEC-601)",
+    "units": [
+      "Filter banks",
+      "Direct digital frequency synthesis (DDFS)",
+      "Introduction to software radio",
+      "Cognitive Radio and SDR",
+      "OFDM System Model"
+    ]
+  },
+  "TEV842": {
+    "title": "Testing and Testability",
+    "prerequisites": "VLSI Technology and Design (TEC 603)",
+    "units": [
+      "Introduction",
+      "Fault Modeling",
+      "Testability Measures",
+      "Memory Test",
+      "Digital DFT and Scan Design"
+    ]
+  },
+  "TEC851": {
+    "title": "Telecommunication Switching",
+    "prerequisites": "Communication Systems II (TEC- 502)",
+    "units": [
+      "Introduction",
+      "Electronic Space Division Switching",
+      "Traffic Engineering",
+      "Integrated Digital Network",
+      "Data Networks"
+    ]
+  },
+  "TEC852": {
+    "title": "Optimization Methods in Machine Learning",
+    "prerequisites": "Engineering Mathematics-I & II",
+    "units": [
+      "Basics of convex optimization",
+      "Gradient-based methods",
+      "Operator splitting methods",
+      "Stochastic and nonconvex optimization",
+      "Applications of optimization methods"
+    ]
+  },
+  "TEC853": {
+    "title": "Wireless Sensor Networks",
+    "prerequisites": "Wireless Communication (TEC 601)",
+    "units": [
+      "Introduction of Wireless Sensor Networks (WSNs)",
+      "WSNs enabling technologies, challenges",
+      "MAC and Data Link Layer",
+      "Routing and Transport Controls Protocol",
+      "WSNs Design Principles"
+    ]
+  },
+  "TEC854": {
+    "title": "Adaptive Signal Processing",
+    "prerequisites": "Digital Signal Processing (TEC 501)",
+    "units": [
+      "Adaptive Systems",
+      "Searching Performance Surface-Stability and Rate of",
+      "LMS algorithm convergence of weight vector",
+      "Applications-adaptive modeling and system identification",
+      "Inverse adaptive modeling"
+    ]
+  }
+}

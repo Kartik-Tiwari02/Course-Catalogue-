@@ -1,0 +1,7143 @@
+{
+  "CSE": {
+    "name": "Computer Science & Engineering",
+    "url": "https://geu.ac.in/course/btech-in-computer-science-and-engineering",
+    "courses": [
+      {
+        "semester": 1,
+        "title": "Engineering Physics",
+        "type": "Core",
+        "route": "",
+        "code": "TPH101/201",
+        "credits": 3,
+        "component": "DSC"
+      },
+      {
+        "semester": 1,
+        "title": "Engineering Mathematics-I",
+        "type": "Core",
+        "route": "",
+        "code": "TMA101",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Basic Electrical Engineering",
+        "type": "Core",
+        "route": "",
+        "code": "TEE101/201",
+        "credits": 2,
+        "component": "DSC"
+      },
+      {
+        "semester": 1,
+        "title": "Fundamental of Computer & Introduction to Programming",
+        "type": "Core",
+        "route": "",
+        "code": "TCS101",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Workshop And Manufacturing Practices",
+        "type": "Core",
+        "route": "",
+        "code": "PME151/251",
+        "credits": 2,
+        "component": "SEC"
+      },
+      {
+        "semester": 1,
+        "title": "Professional Communication",
+        "type": "Core",
+        "route": "",
+        "code": "THU101",
+        "credits": 2,
+        "component": "AEC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Design Thinking",
+        "type": "Core",
+        "route": "",
+        "code": "HSMC101/201",
+        "credits": 1,
+        "component": "VAC"
+      },
+      {
+        "semester": 2,
+        "title": "Engineering Chemistry",
+        "type": "Core",
+        "route": "",
+        "code": "TCH101/201",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Engineering Mathematics-II",
+        "type": "Core",
+        "route": "",
+        "code": "TMA201",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Programming for Problem Solving",
+        "type": "Core",
+        "route": "",
+        "code": "TCS201",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Basic Electronics Engineering",
+        "type": "Core",
+        "route": "",
+        "code": "TEC101/201",
+        "credits": 2,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Engineering Graphics and Design Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PME153/253",
+        "credits": 2,
+        "component": "SEC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Basic Civil Engg Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PCE151/251",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Advanced Professional Communication",
+        "type": "Core",
+        "route": "",
+        "code": "THU201",
+        "credits": 2,
+        "component": "AEC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Data Structures with C",
+        "type": "Core",
+        "route": "",
+        "code": "TCS302",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Object Oriented Programming with C++",
+        "type": "Core",
+        "route": "",
+        "code": "TCS307",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Logic Design and Computer Organization",
+        "type": "Core",
+        "route": "",
+        "code": "PCS308",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Discrete Structures and Combinatorics",
+        "type": "Core",
+        "route": "",
+        "code": "TMA316",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Career Skills-I",
+        "type": "Core",
+        "route": "",
+        "code": "XCS301",
+        "credits": 2,
+        "component": "AEC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Fundamental of Cloud Computing and Big Data",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-I",
+        "code": "TCS351"
+      },
+      {
+        "semester": 3,
+        "title": "Introduction to Cryptography",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-I",
+        "code": "TCS392"
+      },
+      {
+        "semester": 3,
+        "title": "Fundamentals of IoT",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-I",
+        "code": "TCS331"
+      },
+      {
+        "semester": 3,
+        "title": "Python Programming",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-I",
+        "code": "TCS346"
+      },
+      {
+        "semester": 3,
+        "title": "Fundamentals of Information Security and Blockchain",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-I",
+        "code": "TCS332"
+      },
+      {
+        "semester": 4,
+        "title": "Programming in Java",
+        "type": "Core",
+        "route": "",
+        "code": "TCS408",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Finite Automata and Formal Languages",
+        "type": "Core",
+        "route": "",
+        "code": "TCS402",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Microprocessors",
+        "type": "Core",
+        "route": "",
+        "code": "TCS403",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Design and Analysis of Algorithms",
+        "type": "Core",
+        "route": "",
+        "code": "TCS409",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Career Skills-II",
+        "type": "Core",
+        "route": "",
+        "code": "XCS401",
+        "credits": 2,
+        "component": "AEC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Virtualization and Cloud Computing",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-II",
+        "code": "TCS451"
+      },
+      {
+        "semester": 4,
+        "title": "Statistical Data Analysis with R",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-II",
+        "code": "TCS471"
+      },
+      {
+        "semester": 4,
+        "title": "Microcontroller and Its Interfacing",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-II",
+        "code": "TCS431"
+      },
+      {
+        "semester": 4,
+        "title": "Foundation of Cyber Security",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-II",
+        "code": "TCS495"
+      },
+      {
+        "semester": 4,
+        "title": "Fundamentals of Statistics and AI",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-II",
+        "code": "TCS421"
+      },
+      {
+        "semester": 5,
+        "title": "System Software",
+        "type": "Core",
+        "route": "",
+        "code": "TCS501",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Operating Systems",
+        "type": "Core",
+        "route": "",
+        "code": "TCS502",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Database Management Systems",
+        "type": "Core",
+        "route": "",
+        "code": "TCS503",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Computer Networks-I",
+        "type": "Core",
+        "route": "",
+        "code": "TCS514",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Career Skills-III",
+        "type": "Core",
+        "route": "",
+        "code": "XCS501",
+        "credits": 2,
+        "component": "AEC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Foundation of Quantum Computing",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III",
+        "code": "TCS584"
+      },
+      {
+        "semester": 5,
+        "title": "Security and Auditing",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III",
+        "code": "TCS595"
+      },
+      {
+        "semester": 5,
+        "title": "Cloud Based Application Development and Management",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III",
+        "code": "TCS552"
+      },
+      {
+        "semester": 5,
+        "title": "Bigdata Visualization",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III",
+        "code": "TCS571"
+      },
+      {
+        "semester": 5,
+        "title": "Computer System Security",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III"
+      },
+      {
+        "semester": 5,
+        "title": "Machine learning",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III",
+        "code": "TCS509"
+      },
+      {
+        "semester": 5,
+        "title": "User Interface Design",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III",
+        "code": "TCS521"
+      },
+      {
+        "semester": 5,
+        "title": "Computer Based Numerical and Statistical Techniques",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III",
+        "code": "TMA502"
+      },
+      {
+        "semester": 6,
+        "title": "Compiler Design",
+        "type": "Core",
+        "route": "",
+        "code": "TCS601",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 6,
+        "title": "Software Engineering",
+        "type": "Core",
+        "route": "",
+        "code": "TCS611",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 6,
+        "title": "Computer Networks-II",
+        "type": "Core",
+        "route": "",
+        "code": "TCS614",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 6,
+        "title": "Full Stack Web Development",
+        "type": "Core",
+        "route": "",
+        "code": "TCS693",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 6,
+        "title": "Career Skills-IV",
+        "type": "Core",
+        "route": "",
+        "code": "XCS601",
+        "credits": 2,
+        "component": "AEC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 6,
+        "title": "AI in Creative Fields",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-IV",
+        "code": "TCS645"
+      },
+      {
+        "semester": 6,
+        "title": "Quantum Machine Learning",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-IV",
+        "code": "TCS688"
+      },
+      {
+        "semester": 6,
+        "title": "Quantum Cryptography",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-IV",
+        "code": "TCS685"
+      },
+      {
+        "semester": 6,
+        "title": "Database Security, Identity and Access Management",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-IV",
+        "code": "TCS695"
+      },
+      {
+        "semester": 6,
+        "title": "Image processing and Computer Vision",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-IV",
+        "code": "TCS691"
+      },
+      {
+        "semester": 6,
+        "title": "Devops on Cloud",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-IV",
+        "code": "TCS651"
+      },
+      {
+        "semester": 6,
+        "title": "Big Data Storage and Processing",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-IV",
+        "code": "TCS671"
+      },
+      {
+        "semester": 6,
+        "title": "Network and System Security",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-IV"
+      },
+      {
+        "semester": 7,
+        "title": "Business Intelligence",
+        "type": "Core",
+        "route": "",
+        "code": "TCS726",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 7,
+        "title": "Advanced Computer Architecture",
+        "type": "Core",
+        "route": "",
+        "code": "TCS704",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 7,
+        "title": "Research Methodology and IPR",
+        "type": "Core",
+        "route": "",
+        "code": "TRM701",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 7,
+        "title": "Seminar on Industrial Interaction",
+        "type": "Core",
+        "route": "",
+        "code": "SCS701",
+        "credits": 4,
+        "component": "PROJ"
+      },
+      {
+        "semester": 7,
+        "title": "Major Project Phase I",
+        "type": "Core",
+        "route": "",
+        "code": "CSP701",
+        "credits": 3,
+        "component": "PROJ"
+      },
+      {
+        "semester": 7,
+        "title": "Generative AI and Prompt Engineering",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TCS785"
+      },
+      {
+        "semester": 7,
+        "title": "Deep Learning",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TCS781"
+      },
+      {
+        "semester": 7,
+        "title": "UI/UX Design",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TCS737"
+      },
+      {
+        "semester": 7,
+        "title": "Robotic Process Automation Design and Development",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TCS734"
+      },
+      {
+        "semester": 7,
+        "title": "Computer Forensics",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TCS731"
+      },
+      {
+        "semester": 7,
+        "title": "Human computer interaction",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TCS756"
+      },
+      {
+        "semester": 7,
+        "title": "Distributed Systems",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TCS723"
+      },
+      {
+        "semester": 7,
+        "title": "Cryptography and Network Security",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TCS795"
+      },
+      {
+        "semester": 8,
+        "title": "Disaster Management",
+        "type": "Core",
+        "route": "",
+        "code": "DM001",
+        "credits": 2,
+        "component": "VAC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 8,
+        "title": "Major Project Phase II",
+        "type": "Core",
+        "route": "",
+        "code": "CSP801",
+        "credits": 6,
+        "component": "PROJ"
+      },
+      {
+        "semester": 8,
+        "title": "Advance Computer Vision",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VI",
+        "code": "TCS881"
+      },
+      {
+        "semester": 8,
+        "title": "Mobile Applications Development",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VI",
+        "code": "TCS822"
+      },
+      {
+        "semester": 8,
+        "title": "Pattern Recognition",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VI",
+        "code": "TCS852"
+      },
+      {
+        "semester": 8,
+        "title": "Agile Software Engineering",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VI",
+        "code": "TCS855"
+      },
+      {
+        "semester": 8,
+        "title": "Game Theory",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VI",
+        "code": "TCS857"
+      },
+      {
+        "semester": 1,
+        "title": "Physics Lab",
+        "type": "Core",
+        "code": "PPH151/251",
+        "credits": 1,
+        "component": "DSC"
+      },
+      {
+        "semester": 1,
+        "title": "Electrical Engineering Lab",
+        "type": "Core",
+        "code": "PEE151/251",
+        "credits": 1,
+        "component": "DSC"
+      },
+      {
+        "semester": 1,
+        "title": "Computer Lab-I",
+        "type": "Core",
+        "code": "PCS151",
+        "credits": 2,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Healthy Living & Fitness",
+        "type": "Core",
+        "code": "THF101/201",
+        "credits": 2,
+        "component": "MNG"
+      },
+      {
+        "semester": 2,
+        "title": "Computer Lab - II",
+        "type": "Core",
+        "code": "PCS251",
+        "credits": 2,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "General Proficiency-I",
+        "type": "Core",
+        "code": "GP201",
+        "credits": 1,
+        "component": "SEC"
+      },
+      {
+        "semester": 2,
+        "title": "Environmental Science",
+        "type": "Core",
+        "code": "TEV101/201",
+        "credits": 2,
+        "component": "MNG"
+      },
+      {
+        "semester": 3,
+        "title": "Data Structures Lab",
+        "type": "Core",
+        "code": "PCS302",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "OOPS with C++ Lab",
+        "type": "Core",
+        "code": "PCS307",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Java Programming Lab",
+        "type": "Core",
+        "code": "PCS408",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Microprocessors Lab",
+        "type": "Core",
+        "code": "PCS403",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "DAA Lab",
+        "type": "Core",
+        "code": "PCS409",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "General Proficiency-II",
+        "type": "Core",
+        "code": "GP401",
+        "credits": 1,
+        "component": "SEC"
+      },
+      {
+        "semester": 4,
+        "title": "Constitution of India",
+        "type": "Core",
+        "code": "HSS203",
+        "credits": 2,
+        "component": "MNG"
+      },
+      {
+        "semester": 5,
+        "title": "Operating Systems Lab",
+        "type": "Core",
+        "code": "PCS502",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "DBMS Lab",
+        "type": "Core",
+        "code": "PCS503",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Computer Networks Lab",
+        "type": "Core",
+        "code": "PCS514",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Indian Knowledge System",
+        "type": "Core",
+        "code": "HSS304",
+        "credits": 2,
+        "component": "MNG"
+      },
+      {
+        "semester": 6,
+        "title": "Compiler Design Lab",
+        "type": "Core",
+        "code": "PCS601",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 6,
+        "title": "Software Engineering Lab",
+        "type": "Core",
+        "code": "PCS611",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 6,
+        "title": "Web Development Lab",
+        "type": "Core",
+        "code": "PCS693",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 6,
+        "title": "General Proficiency-III",
+        "type": "Core",
+        "code": "GP601",
+        "credits": 1,
+        "component": "SEC"
+      },
+      {
+        "semester": 8,
+        "title": "Comprehensive Viva- Voce",
+        "type": "Core",
+        "code": "CSC801",
+        "credits": 2,
+        "component": "PROJ"
+      },
+      {
+        "semester": 8,
+        "title": "General Proficiency-IV",
+        "type": "Core",
+        "code": "GP801",
+        "credits": 1,
+        "component": "SEC"
+      },
+      {
+        "semester": 3,
+        "title": "*Joy of Computing using Python (Through Swayam)",
+        "type": "Elective",
+        "code": "TCS361",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 4,
+        "title": "*Blockchain and its Applications (Through Swayam)",
+        "type": "Elective",
+        "code": "TCS433",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 4,
+        "title": "*Linear Algebra (Through Swayam)",
+        "type": "Elective",
+        "code": "TCS465",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 5,
+        "title": "*Parallel Computer Architecture (Through Swayam)",
+        "type": "Elective",
+        "code": "TCS586",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 6,
+        "title": "*Virtual Reality (Through Swayam)",
+        "type": "Elective",
+        "code": "TCS641",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 6,
+        "title": "*Network programming and wireless technologies (Through Swayam)",
+        "type": "Elective",
+        "code": "TCS631",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 6,
+        "title": "*Computer Graphics (Through Swayam)",
+        "type": "Elective",
+        "code": "TCS661",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 7,
+        "title": "Object-Oriented Analysis and Design",
+        "type": "Elective",
+        "code": "TCS738",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 7,
+        "title": "Cloud Orchestration and Load Balancing",
+        "type": "Elective",
+        "code": "TCS750",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 7,
+        "title": "Cloud Infrastructure Services",
+        "type": "Elective",
+        "code": "TCS761",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 7,
+        "title": "Software Verification, Validation and Testing",
+        "type": "Elective",
+        "code": "TCS799",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 7,
+        "title": "*Web Mining (Through Swayam)",
+        "type": "Elective",
+        "code": "TCS732",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 7,
+        "title": "*Natural Language Processing (Through Swayam)",
+        "type": "Elective",
+        "code": "TCS771",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 7,
+        "title": "*Data warehousing and data mining (Through Swayam)",
+        "type": "Elective",
+        "code": "TCS722",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 8,
+        "title": "Service oriented cloud architecture",
+        "type": "Elective",
+        "code": "TCS859",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 8,
+        "title": "Mobile Computing",
+        "type": "Elective",
+        "code": "TCS801",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 8,
+        "title": "Multimedia Systems and Data Compression",
+        "type": "Elective",
+        "code": "TCS823",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 8,
+        "title": "Unix Systems Programming",
+        "type": "Elective",
+        "code": "TCS826",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 8,
+        "title": "Storage Networks",
+        "type": "Elective",
+        "code": "TCS851",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 8,
+        "title": "Mobile Ad-Hoc Network",
+        "type": "Elective",
+        "code": "TCS884",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 8,
+        "title": "*Soft Computing (Through Swayam)",
+        "type": "Elective",
+        "code": "TCS821",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 8,
+        "title": "*Computational Geometry (Through Swayam)",
+        "type": "Elective",
+        "code": "TCS825",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 2,
+        "title": "Chemistry Lab",
+        "type": "Core",
+        "code": "PCH151/251",
+        "credits": 1,
+        "component": "DSC",
+        "schemeSource": true,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Electronics Engineering Lab",
+        "type": "Core",
+        "code": "PEC151/251",
+        "credits": 1,
+        "component": "DSC",
+        "schemeSource": true,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "UHV-II",
+        "type": "Core",
+        "code": "UHV301",
+        "credits": 2,
+        "component": "VAC",
+        "schemeSource": true,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      }
+    ]
+  },
+  "ECE": {
+    "name": "Electronics & Communication Engineering",
+    "url": "https://geu.ac.in/course/btech-in-electronics-and-communication-engineering",
+    "courses": [
+      {
+        "semester": 1,
+        "title": "Professional Communication",
+        "type": "Core",
+        "route": "",
+        "code": "THU101",
+        "credits": 2,
+        "component": "AEC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Engineering Physics",
+        "type": "Core",
+        "route": "",
+        "code": "TPH101/201",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Engineering Mathematics-I",
+        "type": "Core",
+        "route": "",
+        "code": "TMA101",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Basic Electrical Engineering",
+        "type": "Core",
+        "route": "",
+        "code": "TEE101/201",
+        "credits": 2,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Fundamental of Computer & Introduction to Programming",
+        "type": "Core",
+        "route": "",
+        "code": "TCS101",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Design Thinking",
+        "type": "Core",
+        "route": "",
+        "code": "HSMC101/201",
+        "credits": 1,
+        "component": "VAC"
+      },
+      {
+        "semester": 1,
+        "title": "Electrical Engineering Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PEE151/251",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Physics Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PPH151/251",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Workshop And Manufacturing Practices",
+        "type": "Core",
+        "route": "",
+        "code": "PME151/251",
+        "credits": 2,
+        "component": "SEC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Computer Lab-I",
+        "type": "Core",
+        "route": "",
+        "code": "PCS151",
+        "credits": 2,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Healthy Living & Fitness",
+        "type": "Core",
+        "route": "",
+        "code": "THF101/201",
+        "credits": 2,
+        "component": "MNG"
+      },
+      {
+        "semester": 2,
+        "title": "Advanced Professional Communication",
+        "type": "Core",
+        "route": "",
+        "code": "THU201",
+        "credits": 2,
+        "component": "AEC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Engineering Chemistry",
+        "type": "Core",
+        "route": "",
+        "code": "TCH101/201",
+        "credits": 3,
+        "component": "DSC"
+      },
+      {
+        "semester": 2,
+        "title": "Engineering Mathematics- II",
+        "type": "Core",
+        "route": "",
+        "code": "TMA201",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Programming for problem solving",
+        "type": "Core",
+        "route": "",
+        "code": "TCS201",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Basic Electronics Engineering",
+        "type": "Core",
+        "route": "",
+        "code": "TEC101/201",
+        "credits": 2,
+        "component": "DSC"
+      },
+      {
+        "semester": 2,
+        "title": "Chemistry Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PCH151/251",
+        "credits": 1,
+        "component": "DSC"
+      },
+      {
+        "semester": 2,
+        "title": "Engineering Graphics and Design Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PME153/253",
+        "credits": 2,
+        "component": "SEC"
+      },
+      {
+        "semester": 2,
+        "title": "Computer Lab - II",
+        "type": "Core",
+        "route": "",
+        "code": "PCS251",
+        "credits": 2,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Basic Electronics Engineering Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PEC151/251",
+        "credits": 1,
+        "component": "DSC"
+      },
+      {
+        "semester": 2,
+        "title": "Basic Civil Engg Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PCE151/251",
+        "credits": 1,
+        "component": "DSC"
+      },
+      {
+        "semester": 2,
+        "title": "Environmental Science",
+        "type": "Core",
+        "route": "",
+        "code": "TEV101/201",
+        "credits": 2,
+        "component": "MNG"
+      },
+      {
+        "semester": 3,
+        "title": "Electronic Devices and Circuits",
+        "type": "Core",
+        "route": "",
+        "code": "TEC301",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Digital Electronics",
+        "type": "Core",
+        "route": "",
+        "code": "TEC302",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Networks Analysis and Synthesis",
+        "type": "Core",
+        "route": "",
+        "code": "TEC303",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Signals and Systems",
+        "type": "Core",
+        "route": "",
+        "code": "TEC304",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Universal Human Value - II",
+        "type": "Core",
+        "route": "",
+        "code": "UHV301",
+        "credits": 2,
+        "component": "VAC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Probability and RandomProcesses",
+        "type": "Core",
+        "route": "",
+        "code": "TMA310",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Career Skills",
+        "type": "Core",
+        "route": "",
+        "code": "XCS301",
+        "credits": 2,
+        "component": "SEC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Electronics Circuit Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PEC301",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Digital Electronics Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PEC302",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Electronic Instrumentation",
+        "type": "Elective",
+        "group": "DisciplineSpecific Elective-I",
+        "code": "TEC341"
+      },
+      {
+        "semester": 3,
+        "title": "The Joy of Computing using Python (Through Swayam)",
+        "type": "Elective",
+        "group": "DisciplineSpecific Elective-I",
+        "code": "TEC342"
+      },
+      {
+        "semester": 3,
+        "title": "Introduction to Internet of Things (Through Swayam)",
+        "type": "Elective",
+        "group": "DisciplineSpecific Elective-I",
+        "code": "TEC343"
+      },
+      {
+        "semester": 3,
+        "title": "Electronics Engineering Materials",
+        "type": "Elective",
+        "group": "DisciplineSpecific Elective-I",
+        "code": "TEV341"
+      },
+      {
+        "semester": 3,
+        "title": "Fundamentals of Computer Organization",
+        "type": "Elective",
+        "group": "Optional Specialization / Honours in Embedded Systems and Robotics (ECE-ESR) and Internet of Things (ECE-IoT)"
+      },
+      {
+        "semester": 4,
+        "title": "Communication Systems I",
+        "type": "Core",
+        "route": "",
+        "code": "TEC401",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Analog Integrated Circuits",
+        "type": "Core",
+        "route": "",
+        "code": "TEC402",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Microprocessor and its Applications",
+        "type": "Core",
+        "route": "",
+        "code": "TEC403",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Data Structures with C",
+        "type": "Core",
+        "route": "",
+        "code": "TEC404",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Electromagnetic Field Theory",
+        "type": "Core",
+        "route": "",
+        "code": "TEC405",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Career Skills",
+        "type": "Core",
+        "route": "",
+        "code": "XCS401",
+        "credits": 2,
+        "component": "SEC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Communication Systems I Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PEC401",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Analog Integrated Circuits Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PEC402",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Microprocessor Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PEC403",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Data Structures Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PEC404",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Constitution of India",
+        "type": "Core",
+        "route": "",
+        "code": "HSS203",
+        "credits": 2,
+        "component": "MNG"
+      },
+      {
+        "semester": 4,
+        "title": "Introduction to Artificial Intelligence",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-II",
+        "code": "TEC441"
+      },
+      {
+        "semester": 4,
+        "title": "Physics of Solid State Devices",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-II",
+        "code": "TEV441"
+      },
+      {
+        "semester": 4,
+        "title": "Basics of Nanotechnology",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-II",
+        "code": "TEV442"
+      },
+      {
+        "semester": 4,
+        "title": "Fundamentals of semiconductor devices (Through Swayam)",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-II",
+        "code": "TEV443"
+      },
+      {
+        "semester": 4,
+        "title": "Sensors and Signal Conditioning",
+        "type": "Elective",
+        "group": "Optional Specialization / Honours in Internet of Things (ECE-IoT)"
+      },
+      {
+        "semester": 4,
+        "title": "Introduction to Robotics",
+        "type": "Elective",
+        "group": "Optional Specialization / Honours in Embedded Systems and Robotics (ECE-ESR)"
+      },
+      {
+        "semester": 5,
+        "title": "Digital Signal Processing",
+        "type": "Core",
+        "route": "",
+        "code": "TEC501",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Communication Systems II",
+        "type": "Core",
+        "route": "",
+        "code": "TEC502",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Microcontroller and Embedded Systems",
+        "type": "Core",
+        "route": "",
+        "code": "TEC503",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Antenna and Wave Propagation",
+        "type": "Core",
+        "route": "",
+        "code": "TEC504",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Career Skills",
+        "type": "Core",
+        "route": "",
+        "code": "XCS501",
+        "credits": 2,
+        "component": "SEC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Digital Signal Processing Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PEC501",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Communication Systems II Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PEC502",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Microcontroller & Embedded Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PEC503",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Indian knowledgeSystem",
+        "type": "Core",
+        "route": "",
+        "code": "HSS304",
+        "credits": 2,
+        "component": "MNG"
+      },
+      {
+        "semester": 5,
+        "title": "Control Systems (Through Swayam)",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III",
+        "code": "TEC541"
+      },
+      {
+        "semester": 5,
+        "title": "Deep Learning (Through Swayam)",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III",
+        "code": "TEC542"
+      },
+      {
+        "semester": 5,
+        "title": "Electromagnetic Interference and Compatibility",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III",
+        "code": "TEC543"
+      },
+      {
+        "semester": 5,
+        "title": "High Speed Communication Circuits",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III",
+        "code": "TEC544"
+      },
+      {
+        "semester": 5,
+        "title": "Electronics system Packaging",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III",
+        "code": "TEV543"
+      },
+      {
+        "semester": 5,
+        "title": "Transducers, Actuators and Display Devices",
+        "type": "Elective",
+        "group": "Optional Specialization / Honours in Internet of Things (ECE-IoT)"
+      },
+      {
+        "semester": 5,
+        "title": "Sensor Technology",
+        "type": "Elective",
+        "group": "Optional Specialization / Honours in Embedded Systems and Robotics (ECE-ESR)"
+      },
+      {
+        "semester": 6,
+        "title": "Wireless Communication",
+        "type": "Core",
+        "route": "",
+        "code": "TEC601",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 6,
+        "title": "Microwave Engineering",
+        "type": "Core",
+        "route": "",
+        "code": "TEC602",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 6,
+        "title": "VLSI Technology and Design",
+        "type": "Core",
+        "route": "",
+        "code": "TEC603",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 6,
+        "title": "Object Oriented Programming with C++",
+        "type": "Core",
+        "route": "",
+        "code": "TEC604",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 6,
+        "title": "Career Skills",
+        "type": "Core",
+        "route": "",
+        "code": "XCS601",
+        "credits": 2,
+        "component": "SEC"
+      },
+      {
+        "semester": 6,
+        "title": "CAD of Electronics Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PEC601",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 6,
+        "title": "Microwave and Antenna Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PEC602",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 6,
+        "title": "Mini Project",
+        "type": "Core",
+        "route": "",
+        "code": "PEC603",
+        "credits": 1,
+        "component": "PROJ"
+      },
+      {
+        "semester": 6,
+        "title": "OOPs with C++ Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PEC604",
+        "credits": 1,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 6,
+        "title": "Computer Networks And Internet Protocol (Through Swayam)",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-IV",
+        "code": "TEC641"
+      },
+      {
+        "semester": 6,
+        "title": "Digital Video Processing",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-IV",
+        "code": "TEC642"
+      },
+      {
+        "semester": 6,
+        "title": "Fuzzy Sets, Logic and Systems & Applications (Through Swayam)",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-IV",
+        "code": "TEC643"
+      },
+      {
+        "semester": 6,
+        "title": "Multirate DSP (Through Swayam)",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-IV",
+        "code": "TEC644"
+      },
+      {
+        "semester": 6,
+        "title": "Digital VLSI Circuit Design",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-IV",
+        "code": "TEV642"
+      },
+      {
+        "semester": 6,
+        "title": "Advanced Embedded Systems",
+        "type": "Elective",
+        "group": "Optional Specialization / Honours in Embedded Systems and Robotics (ECE-ESR) and Internet of Things (ECE-IoT)"
+      },
+      {
+        "semester": 7,
+        "title": "Computer Architecture",
+        "type": "Core",
+        "route": "",
+        "code": "TEC701",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 7,
+        "title": "University OpenElective /Generic Elective I",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Seminar on Industrial Training",
+        "type": "Core",
+        "route": "",
+        "code": "SEC701",
+        "credits": 1,
+        "component": "PROJ"
+      },
+      {
+        "semester": 7,
+        "title": "Project Phase I",
+        "type": "Core",
+        "route": "",
+        "code": "PEC701",
+        "credits": 4,
+        "component": "PROJ"
+      },
+      {
+        "semester": 7,
+        "title": "Mobile Ad hoc Networks",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TEC741"
+      },
+      {
+        "semester": 7,
+        "title": "Electronics System Design",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TEC742"
+      },
+      {
+        "semester": 7,
+        "title": "CMOS Analog IC Design",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TEC743"
+      },
+      {
+        "semester": 7,
+        "title": "Speech Processing",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TEC744"
+      },
+      {
+        "semester": 7,
+        "title": "Phase-Locked Loops (Through Swayam)",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TEC745"
+      },
+      {
+        "semester": 7,
+        "title": "Digital Image Processing (Through Swayam)",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TEC746"
+      },
+      {
+        "semester": 7,
+        "title": "Optical Fiber Communications",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TEC747"
+      },
+      {
+        "semester": 7,
+        "title": "Radar and Navigation Aids",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TEC748"
+      },
+      {
+        "semester": 7,
+        "title": "Computer Vision (Through Swayam)",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TEC749"
+      },
+      {
+        "semester": 7,
+        "title": "ASIC and FPGA Design",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TEV746"
+      },
+      {
+        "semester": 7,
+        "title": "Organic Electronics",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TEV748"
+      },
+      {
+        "semester": 7,
+        "title": "VLSI Design Flow: RTL to GDS (Through Swayam)",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-V",
+        "code": "TEV749"
+      },
+      {
+        "semester": 7,
+        "title": "Internet of Things and Its Applications",
+        "type": "Elective",
+        "group": "Optional Specialization / Honours in Internet of Things (ECE-IoT)"
+      },
+      {
+        "semester": 7,
+        "title": "Microelectronics: Devices to Circuits (Through Swayam)",
+        "type": "Elective",
+        "group": "Optional Specialization / Honours in Embedded Systems and Robotics (ECE-ESR)"
+      },
+      {
+        "semester": 8,
+        "title": "Disaster Management",
+        "type": "Core",
+        "route": "",
+        "code": "DM001",
+        "credits": 2,
+        "component": "SEC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 8,
+        "title": "University Open Elective /GenericElective II",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 8,
+        "title": "Project Phase-II",
+        "type": "Core",
+        "route": "",
+        "code": "PEC801",
+        "credits": 6,
+        "component": "PROJ"
+      },
+      {
+        "semester": 8,
+        "title": "Satellite Communications",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VI",
+        "code": "TEC841"
+      },
+      {
+        "semester": 8,
+        "title": "Digital System using VHDL",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VI",
+        "code": "TEC842"
+      },
+      {
+        "semester": 8,
+        "title": "Cognitive Radio",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VI",
+        "code": "TEC843"
+      },
+      {
+        "semester": 8,
+        "title": "Biomedical Signal Processing (Through Swayam)",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VI"
+      },
+      {
+        "semester": 8,
+        "title": "Testing and Testability",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VI",
+        "code": "TEV842"
+      },
+      {
+        "semester": 8,
+        "title": "Design and Analysis of VLSI Subsystems (Through Swayam)",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VI"
+      },
+      {
+        "semester": 8,
+        "title": "Telecommunication Switching",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VII",
+        "code": "TEC851"
+      },
+      {
+        "semester": 8,
+        "title": "Optimization Methods in Machine Learning",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VII",
+        "code": "TEC852"
+      },
+      {
+        "semester": 8,
+        "title": "Wireless Sensor Networks",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VII",
+        "code": "TEC853"
+      },
+      {
+        "semester": 8,
+        "title": "Adaptive Signal Processing",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VII",
+        "code": "TEC854"
+      },
+      {
+        "semester": 8,
+        "title": "Spread Spectrum Communications and Jamming (Through Swayam)",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VII"
+      },
+      {
+        "semester": 8,
+        "title": "Sensors and Actuators (Through Swayam)",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-VII",
+        "code": "TEC856"
+      },
+      {
+        "semester": 8,
+        "title": "GPU Architectures and Programming (Through Swayam)",
+        "type": "Elective",
+        "group": "Optional Specialization / Honours in Embedded Systems and Robotics (ECE-ESR) and Internet of Things (ECE-IoT)"
+      },
+      {
+        "semester": 2,
+        "title": "General Proficiency-I",
+        "type": "Core",
+        "code": "GP201",
+        "credits": 1,
+        "component": "AEC"
+      },
+      {
+        "semester": 4,
+        "title": "General Proficiency-II",
+        "type": "Core",
+        "code": "GP401",
+        "credits": 1,
+        "component": "AEC"
+      },
+      {
+        "semester": 6,
+        "title": "General Proficiency- III",
+        "type": "Core",
+        "code": "GP601",
+        "credits": 1,
+        "component": "AEC"
+      },
+      {
+        "semester": 8,
+        "title": "General Proficiency- IV",
+        "type": "Core",
+        "code": "GP801",
+        "credits": 1,
+        "component": "AEC"
+      },
+      {
+        "semester": 8,
+        "title": "Biomedical Signal Processing",
+        "type": "Elective",
+        "code": "TEC844",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 8,
+        "title": "Design and Analysis of VLSI",
+        "type": "Elective",
+        "code": "TEV843",
+        "group": "Discipline specific elective"
+      },
+      {
+        "semester": 8,
+        "title": "Spread Spectrum Communications and",
+        "type": "Elective",
+        "code": "TEC855",
+        "group": "Discipline specific elective"
+      }
+    ]
+  },
+  "ME": {
+    "name": "Mechanical Engineering",
+    "url": "https://geu.ac.in/course/btech-in-mechanical-engineering",
+    "courses": [
+      {
+        "semester": 1,
+        "title": "Professional Communication",
+        "type": "Core",
+        "route": "",
+        "code": "THU101",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Engineering Physics",
+        "type": "Core",
+        "route": "",
+        "code": "TPH101/201",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Engineering Mathematics-I",
+        "type": "Core",
+        "route": "",
+        "code": "TMA101",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Basic Electrical Engineering",
+        "type": "Core",
+        "route": "",
+        "code": "TEE101",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Fundamental of Computer & Introduction to Programming",
+        "type": "Core",
+        "route": "",
+        "code": "TCS101",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Design Thinking",
+        "type": "Core",
+        "route": "",
+        "code": "HSMC101/201",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Basic Electrical Engineering Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PEE151",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Physics Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PPH151",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Workshop and Manufacturing Practices",
+        "type": "Core",
+        "route": "",
+        "code": "PME151",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Computer Lab-I",
+        "type": "Core",
+        "route": "",
+        "code": "PCS151",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Healthy Living & Fitness",
+        "type": "Core",
+        "route": "",
+        "code": "THF101/201",
+        "credits": 2
+      },
+      {
+        "semester": 2,
+        "title": "Advanced Professional Communication",
+        "type": "Core",
+        "route": "",
+        "code": "THU201",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Engineering Chemistry",
+        "type": "Core",
+        "route": "",
+        "code": "TCH101/201",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Engineering Mathematics-II",
+        "type": "Core",
+        "route": "",
+        "code": "TMA201",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Basic Electronics Engineering",
+        "type": "Core",
+        "route": "",
+        "code": "TEC101/201",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Programming for Problem Solving",
+        "type": "Core",
+        "route": "",
+        "code": "TCS201",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Basic Electronics Engineering Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PEC251",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Basic Civil Engg. Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PCE151/251",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Chemistry Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PCH251",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Engineering Graphics and Design Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PME253",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Computer Lab-II",
+        "type": "Core",
+        "route": "",
+        "code": "PCS251",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "General Proficiency-II",
+        "type": "Core",
+        "route": "",
+        "code": "GP201",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 100 marks; mid-semester: 0; end-semester: 0"
+      },
+      {
+        "semester": 2,
+        "title": "Environmental Science",
+        "type": "Core",
+        "route": "",
+        "code": "TEV101/201",
+        "credits": 2
+      },
+      {
+        "semester": 3,
+        "title": "Engineering Mathematics III",
+        "type": "Core",
+        "route": "",
+        "code": "TMA303",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Material Science",
+        "type": "Core",
+        "route": "",
+        "code": "TME302",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Engineering Mechanics",
+        "type": "Core",
+        "route": "",
+        "code": "TME306",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Thermal Engineering",
+        "type": "Core",
+        "route": "",
+        "code": "TME308",
+        "credits": 4,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Production Technology",
+        "type": "Core",
+        "route": "",
+        "code": "TME309",
+        "credits": 4,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Career Skills-I",
+        "type": "Core",
+        "route": "",
+        "code": "XCS301",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Universal Human Values-II",
+        "type": "Core",
+        "route": "",
+        "code": "UHV301",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Computer Aided Machine Drawing Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PME311",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Thermal Lab-I",
+        "type": "Core",
+        "route": "",
+        "code": "PME314",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Production Technology Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PME315",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Engineering Design Project",
+        "type": "Core",
+        "route": "",
+        "code": "MEM301",
+        "credits": 1
+      },
+      {
+        "semester": 3,
+        "title": "Social Internship / Community Services",
+        "type": "Core",
+        "route": "",
+        "code": "MEM302",
+        "credits": 1
+      },
+      {
+        "semester": 3,
+        "title": "Microprocessor and Microcontroller",
+        "type": "Elective",
+        "group": "B.Tech (Hons.) Mechanical Engineering with Specialization in Robotics and Automation",
+        "code": "TME311",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Tear Down and Benchmarking Lab",
+        "type": "Elective",
+        "group": "B.Tech (Hons.) Mechanical Engineering with Specialization in Robotics and Automation",
+        "code": "PME312",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Automotive Systems",
+        "type": "Elective",
+        "group": "B.Tech (Hons.) Mechanical Engineering with Specialization in Automobile Engineering",
+        "code": "TME312",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Mechanics of Materials",
+        "type": "Core",
+        "route": "",
+        "code": "TME406",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Fluid Mechanics and Machines",
+        "type": "Core",
+        "route": "",
+        "code": "TME407",
+        "credits": 4,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Industrial Automation",
+        "type": "Core",
+        "route": "",
+        "code": "TME417",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Industrial Engineering",
+        "type": "Core",
+        "route": "",
+        "code": "TME415",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "General Proficiency-IV (NSS/YOGA, NCC/Research)",
+        "type": "Core",
+        "route": "",
+        "code": "GP401",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 100 marks; mid-semester: 0; end-semester: 0"
+      },
+      {
+        "semester": 4,
+        "title": "Career Skills-II",
+        "type": "Core",
+        "route": "",
+        "code": "XCS401",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Fluid Mechanics and Machines Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PME420",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Mechanics of Materials Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PME421",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Industrial Automation Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PME423",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Indian Knowledge System",
+        "type": "Core",
+        "route": "",
+        "code": "HSS304",
+        "credits": 2
+      },
+      {
+        "semester": 4,
+        "title": "Additive Manufacturing",
+        "type": "Core",
+        "route": "",
+        "code": "TME411",
+        "credits": 3
+      },
+      {
+        "semester": 4,
+        "title": "Principles of Management",
+        "type": "Core",
+        "route": "",
+        "code": "TME413",
+        "credits": 3
+      },
+      {
+        "semester": 4,
+        "title": "Venture Development",
+        "type": "Core",
+        "route": "",
+        "code": "TME414",
+        "credits": 3
+      },
+      {
+        "semester": 4,
+        "title": "Entrepreneurship for Engineers",
+        "type": "Core",
+        "route": "",
+        "code": "TME416",
+        "credits": 3
+      },
+      {
+        "semester": 4,
+        "title": "Embedded Systems",
+        "type": "Elective",
+        "group": "B.Tech (Hons.) Mechanical Engineering with Specialization in Robotics and Automation",
+        "code": "TME402",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Automobile Electrical and Electronics Lab",
+        "type": "Elective",
+        "group": "B.Tech (Hons.) Mechanical Engineering with Specialization in Robotics and Automation",
+        "code": "PME413",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Automotive Materials and Manufacturing Techniques",
+        "type": "Elective",
+        "group": "B.Tech (Hons.) Mechanical Engineering with Specialization in Automobile Engineering",
+        "code": "TME412",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Heat Transfer",
+        "type": "Core",
+        "route": "",
+        "code": "TME501",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Design of Machine Elements-I",
+        "type": "Core",
+        "route": "",
+        "code": "TME502",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Theory of Machines",
+        "type": "Core",
+        "route": "",
+        "code": "TME508",
+        "credits": 4,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Automotive Technologies",
+        "type": "Core",
+        "route": "",
+        "code": "TME518",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Mechanical Measurement and Metrology",
+        "type": "Core",
+        "route": "",
+        "code": "TME510",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Mini-Project-I (Research, Innovation & Entrepreneurship)",
+        "type": "Core",
+        "route": "",
+        "code": "MEP501",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 0 marks; mid-semester: 0; end-semester: 100"
+      },
+      {
+        "semester": 5,
+        "title": "Career Skills-III",
+        "type": "Core",
+        "route": "",
+        "code": "XCS501",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Theory of Machines Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PME516",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Computer Aided Engineering Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PME517",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Total Quality Management",
+        "type": "Core",
+        "route": "",
+        "code": "MEM501",
+        "credits": 2
+      },
+      {
+        "semester": 5,
+        "title": "Constitution of India",
+        "type": "Core",
+        "route": "",
+        "code": "HSS203",
+        "credits": 2
+      },
+      {
+        "semester": 5,
+        "title": "Solar Energy Utilization",
+        "type": "Core",
+        "route": "",
+        "code": "TME511",
+        "credits": 3
+      },
+      {
+        "semester": 5,
+        "title": "Sustainable System Design",
+        "type": "Core",
+        "route": "",
+        "code": "TME512",
+        "credits": 3
+      },
+      {
+        "semester": 5,
+        "title": "Supply Chain Management",
+        "type": "Core",
+        "route": "",
+        "code": "TME515",
+        "credits": 3
+      },
+      {
+        "semester": 5,
+        "title": "MATLAB for Engineers",
+        "type": "Core",
+        "route": "",
+        "code": "TME516",
+        "credits": 3
+      },
+      {
+        "semester": 5,
+        "title": "Python for Engineers",
+        "type": "Core",
+        "route": "",
+        "code": "TME517",
+        "credits": 3
+      },
+      {
+        "semester": 5,
+        "title": "Robotics and Automation: Robotics, Advanced Manufacturing Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Automobile Engineering: Automotive Fuels and Lubricants, Advanced Manufacturing Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Design of Machine Elements-II",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Mechanical Vibrations",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Heating Ventilation and Air Conditioning",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Thermal Lab-II",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "University Open Elective / Generic Elective-I",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Mini-Project-II (Research, Innovation & Entrepreneurship)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "General Proficiency-VI (NSS/YOGA, NCC/Research)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Career Skills-IV",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Python with Data Science",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Renewable Energy",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Industry 4.0",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Tribology",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Computational Fluid Dynamics",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "AI/ML in Mechanical Engineering",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Finite Element Method",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Robotics and Automation: Control Theory, Robotics Simulation Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Automobile Engineering: Vehicle Dynamics, Automotive Simulation Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Operation Research",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "University Open Elective / Generic Elective-II",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Industrial Summer Training",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Major Project-I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Research Methodology",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Seminar",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Non-Destructive Testing",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Advanced Manufacturing",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Product Design and Development",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Gas Turbine",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Robotics and Automation: Industrial Automation and Control, Industrial Robotics Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Automobile Engineering: Vehicle Inspection and Maintenance, Advanced Computer Aided Engineering Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 8,
+        "title": "Power Plant Engineering",
+        "type": "Core",
+        "route": "",
+        "code": "TME816",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 8,
+        "title": "University Open Elective / Generic Elective-III",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 8,
+        "title": "Major Project-II",
+        "type": "Core",
+        "route": "",
+        "code": "MEP801",
+        "credits": 6,
+        "assessment": "Continuous internal evaluation: 0 marks; mid-semester: 0; end-semester: 100"
+      },
+      {
+        "semester": 8,
+        "title": "General Proficiency-IV (NSS/YOGA, NCC/Research)",
+        "type": "Core",
+        "route": "",
+        "code": "GP801",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 100 marks; mid-semester: 0; end-semester: 0"
+      },
+      {
+        "semester": 8,
+        "title": "Disaster Management",
+        "type": "Core",
+        "route": "",
+        "code": "TME815",
+        "credits": 2,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 8,
+        "title": "Professional Ethics",
+        "type": "Core",
+        "route": "",
+        "code": "MEM801",
+        "credits": 2
+      },
+      {
+        "semester": 8,
+        "title": "Manufacturing Execution Systems Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PME815",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 8,
+        "title": "Robotics and Automation: Automobile Engineering, Manufacturing Execution Systems Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Robotics",
+        "type": "Elective",
+        "code": "TME513",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50",
+        "schemeSource": true
+      },
+      {
+        "semester": 5,
+        "title": "Advanced Manufacturing lab",
+        "type": "Elective",
+        "code": "PME518",
+        "credits": 1,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50",
+        "schemeSource": true
+      },
+      {
+        "semester": 5,
+        "title": "Automotive Fuels and lubricants",
+        "type": "Elective",
+        "code": "TME514",
+        "credits": 3,
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50",
+        "schemeSource": true
+      }
+    ]
+  },
+  "CIV": {
+    "name": "Civil Engineering",
+    "url": "https://geu.ac.in/course/btech-in-civil-engineering-with-specialization-construction-management-gis-and-rs",
+    "courses": [
+      {
+        "semester": 1,
+        "title": "Professional Communication",
+        "type": "Core",
+        "route": "",
+        "code": "THU101",
+        "credits": 2,
+        "component": "FC"
+      },
+      {
+        "semester": 1,
+        "title": "Engineering Physics",
+        "type": "Core",
+        "route": "",
+        "code": "TPH101",
+        "credits": 3,
+        "component": "FC"
+      },
+      {
+        "semester": 1,
+        "title": "Engineering Mathematics-I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Basic Electrical Engineering",
+        "type": "Core",
+        "route": "",
+        "code": "TEE101",
+        "credits": 3,
+        "component": "FC"
+      },
+      {
+        "semester": 1,
+        "title": "Fundamental of Computer & Introduction to Programming",
+        "type": "Core",
+        "route": "",
+        "code": "TCS101",
+        "credits": 3,
+        "component": "FC"
+      },
+      {
+        "semester": 1,
+        "title": "Design Thinking",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Electrical Engineering Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Physics Lab",
+        "type": "Core",
+        "route": "",
+        "code": "PPH151",
+        "credits": 1,
+        "component": "FC"
+      },
+      {
+        "semester": 1,
+        "title": "Workshop And Manufacturing Practices",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Computer Lab-I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Healthy Living & Fitness",
+        "type": "Core",
+        "route": "",
+        "code": "THF101",
+        "credits": 1,
+        "component": "HF"
+      },
+      {
+        "semester": 2,
+        "title": "Advanced Professional Communication",
+        "type": "Core",
+        "route": "",
+        "code": "THU201",
+        "credits": 2,
+        "component": "FC"
+      },
+      {
+        "semester": 2,
+        "title": "Engineering Chemistry",
+        "type": "Core",
+        "route": "",
+        "code": "TCH201",
+        "credits": 3,
+        "component": "FC"
+      },
+      {
+        "semester": 2,
+        "title": "Engineering Mathematics-II",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Programming for Problem Solving",
+        "type": "Core",
+        "route": "",
+        "code": "TCS201",
+        "credits": 3,
+        "component": "FC"
+      },
+      {
+        "semester": 2,
+        "title": "Basic Electronics Engineering",
+        "type": "Core",
+        "route": "",
+        "code": "TEC201",
+        "credits": 3,
+        "component": "FC"
+      },
+      {
+        "semester": 2,
+        "title": "Chemistry Lab",
+        "type": "Core",
+        "route": "",
+        "code": "TCH251",
+        "credits": 1,
+        "component": "FC"
+      },
+      {
+        "semester": 2,
+        "title": "Engineering Graphics and Design Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Computer Lab - II",
+        "type": "Core",
+        "route": "",
+        "code": "PCS251",
+        "credits": 2,
+        "component": "FC"
+      },
+      {
+        "semester": 2,
+        "title": "Basic Electronics Engineering Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Basic Civil Engg Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "General Proficiency-I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Environmental Science",
+        "type": "Core",
+        "route": "",
+        "code": "TEV201",
+        "credits": 2,
+        "component": "EV"
+      },
+      {
+        "semester": 3,
+        "title": "Mathematics III",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Fluid Mechanics",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Geomatic Engineering",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Mechanics of Solids",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Building Materials and Construction Equipment",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Fluid Mechanics Laboratory",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Geomatic Engineering Laboratory",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Career Skills-I",
+        "type": "Core",
+        "route": "",
+        "code": "XCS301",
+        "credits": 2,
+        "component": "CK"
+      },
+      {
+        "semester": 3,
+        "title": "Universal Human Value -II",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Emerging Technologies in Construction Practices (only for specialization in construction management)",
+        "type": "Elective",
+        "group": "Specialisation-I : Construction Management (Optional): Extra credits over above regular scheme"
+      },
+      {
+        "semester": 3,
+        "title": "Excel for Civil Engineers Laboratory (only for specialization in construction management)",
+        "type": "Elective",
+        "group": "Specialisation-I : Construction Management (Optional): Extra credits over above regular scheme"
+      },
+      {
+        "semester": 3,
+        "title": "Remote Sensing and Its Techniques (only for specialization in GIS and Remote Sensing and Minor)",
+        "type": "Elective",
+        "group": "Specialisation-II GIS and RS (or Minor from Civil Engg.) (Optional): Extra credits over above regular scheme"
+      },
+      {
+        "semester": 4,
+        "title": "Hydraulics and Hydraulic Machines",
+        "type": "Core",
+        "route": "",
+        "code": "TCE401",
+        "credits": 3,
+        "component": "CC"
+      },
+      {
+        "semester": 4,
+        "title": "Structural Analysis",
+        "type": "Core",
+        "route": "",
+        "code": "TCE402",
+        "credits": 3,
+        "component": "CC"
+      },
+      {
+        "semester": 4,
+        "title": "Soil Mechanics",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Concrete Technology",
+        "type": "Core",
+        "route": "",
+        "code": "TCE404",
+        "credits": 3,
+        "component": "CC"
+      },
+      {
+        "semester": 4,
+        "title": "Hydraulics and Hydraulic Machines Laboratory",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Concrete Laboratory",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Computer Aided Civil Engineering Drawing",
+        "type": "Core",
+        "route": "",
+        "code": "PCE403",
+        "credits": 2,
+        "component": "CC"
+      },
+      {
+        "semester": 4,
+        "title": "Career Skills-II",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "General Proficiency -II",
+        "type": "Core",
+        "route": "",
+        "code": "GP401",
+        "credits": 1,
+        "component": "CK"
+      },
+      {
+        "semester": 4,
+        "title": "Academic Report Writing and IPR",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Constitution of India",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Town/Urban Planning and Management (only for specialization in construction management)",
+        "type": "Elective",
+        "group": "Specialisation-I : Construction Management (Optional): Extra credits over above regular scheme"
+      },
+      {
+        "semester": 4,
+        "title": "Basic Geographical Information Systems (only for specialization in GIS and Remote Sensing and Minor)",
+        "type": "Elective",
+        "group": "Specialisation-II GIS and RS (or Minor from Civil Engg.) (Optional): Extra credits over above regular scheme"
+      },
+      {
+        "semester": 4,
+        "title": "Municipal Solid Waste Management",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-I"
+      },
+      {
+        "semester": 4,
+        "title": "Fundamentals of GIS",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-I"
+      },
+      {
+        "semester": 4,
+        "title": "Case Studies in Civil Engineering",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-I"
+      },
+      {
+        "semester": 4,
+        "title": "Swayam (Core) Offered in 4th Semester",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-I"
+      },
+      {
+        "semester": 5,
+        "title": "Advance Structural Analysis",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Reinforced Cement Concrete Design",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Geotechnical and Foundation Engineering",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Hydrology and Irrigation",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Generic Elective I",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Geotechnical Engineering Laboratory",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Structural Analysis Laboratory",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Mini Project (Software)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Career Skills-III",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Civil Engineering Wonders and Challenges",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Indian Knowledge System",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Building Information Modeling(only for specialization in construction management)",
+        "type": "Elective",
+        "group": "Specialisation-I : Construction Management (Optional): Extra credits over above regular scheme"
+      },
+      {
+        "semester": 5,
+        "title": "Building Information Modeling (BIM) using Autodesk Revit Laboratory (only for specialization in construction management)",
+        "type": "Elective",
+        "group": "Specialisation-I : Construction Management (Optional): Extra credits over above regular scheme"
+      },
+      {
+        "semester": 5,
+        "title": "Advance Geographical Information systems (only for specialization in GIS and Remote Sensing and Minor)",
+        "type": "Elective",
+        "group": "Specialisation-II GIS and RS (or Minor from Civil Engg.) (Optional): Extra credits over above regular scheme"
+      },
+      {
+        "semester": 5,
+        "title": "Air and Noise Pollution",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-II"
+      },
+      {
+        "semester": 5,
+        "title": "Design of Masonry Structure",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-II"
+      },
+      {
+        "semester": 5,
+        "title": "Advance Concrete Technology",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-II"
+      },
+      {
+        "semester": 5,
+        "title": "Swayam (Core) Offered in 5th Semester",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-II"
+      },
+      {
+        "semester": 6,
+        "title": "Water and Wastewater Engineering",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Advance Reinforced Cement Concrete Design",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Construction Planning and Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Estimation and Costing",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "University Open Elective* / Generic Elective-II",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Mini Project (Survey Camp)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Career Skills-IV",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "General Proficiency-III",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Rivers and Civilization",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Safety and Health in construction (only for specialization in construction management)",
+        "type": "Elective",
+        "group": "Specialisation-I : Construction Management (Optional): Extra credits over above regular scheme"
+      },
+      {
+        "semester": 6,
+        "title": "Basics of Project Management and Primavera Laboratory (only for specialization in construction management)",
+        "type": "Elective",
+        "group": "Specialisation-I : Construction Management (Optional): Extra credits over above regular scheme"
+      },
+      {
+        "semester": 6,
+        "title": "RS & GIS for Hydrology and Water Resources (only for specialization in GIS and Remote Sensing and Minor)",
+        "type": "Elective",
+        "group": "Specialisation-II GIS and RS (or Minor from Civil Engg.) (Optional): Extra credits over above regular scheme"
+      },
+      {
+        "semester": 6,
+        "title": "Finite Element Methods (FEM) in Civil Engineering",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III"
+      },
+      {
+        "semester": 6,
+        "title": "Geotechnical Earthquake Engineering",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III"
+      },
+      {
+        "semester": 6,
+        "title": "Design of Hydraulic Structures",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III"
+      },
+      {
+        "semester": 6,
+        "title": "Swayam (Core) Offered in 6th Semester",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III"
+      },
+      {
+        "semester": 6,
+        "title": "Watershed Management",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III"
+      },
+      {
+        "semester": 6,
+        "title": "Pre-Stressed Concrete",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III"
+      },
+      {
+        "semester": 6,
+        "title": "Rock Mechanics and Foundation on Rocks",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III"
+      },
+      {
+        "semester": 6,
+        "title": "Swayam (Core) Offered in 7th Semester",
+        "type": "Elective",
+        "group": "Discipline Specific Elective-III"
+      },
+      {
+        "semester": 7,
+        "title": "Design of Steel Structures",
+        "type": "Core",
+        "code": "TCE701",
+        "credits": 3,
+        "component": "CC",
+        "schemeSource": true
+      },
+      {
+        "semester": 7,
+        "title": "Construction Management and Planning",
+        "type": "Core",
+        "code": "TCE702",
+        "credits": 3,
+        "component": "CC",
+        "schemeSource": true
+      },
+      {
+        "semester": 7,
+        "title": "Transportation Engineering - II",
+        "type": "Core",
+        "code": "TCE703",
+        "credits": 3,
+        "component": "CC",
+        "schemeSource": true
+      },
+      {
+        "semester": 7,
+        "title": "Detailing & Quantity Estimation Lab",
+        "type": "Core",
+        "code": "PCE701",
+        "credits": 2,
+        "component": "CC",
+        "schemeSource": true
+      },
+      {
+        "semester": 7,
+        "title": "Seminar (Industry Based)",
+        "type": "Core",
+        "code": "PCE703",
+        "credits": 2,
+        "component": "SM",
+        "schemeSource": true
+      },
+      {
+        "semester": 7,
+        "title": "Project (Phase I)",
+        "type": "Core",
+        "code": "CEP701",
+        "credits": 2,
+        "component": "PJ",
+        "schemeSource": true
+      },
+      {
+        "semester": 7,
+        "title": "General Proficiency",
+        "type": "Core",
+        "code": "GP701",
+        "credits": 1,
+        "component": "CK",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Earthquake Resistant Design of Buildings",
+        "type": "Core",
+        "code": "TCE801",
+        "credits": 4,
+        "component": "CC",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "General Proficiency",
+        "type": "Core",
+        "code": "GP801",
+        "credits": 1,
+        "component": "CK",
+        "schemeSource": true
+      },
+      {
+        "semester": 7,
+        "title": "Design of Pre-Stressed Concrete Structures",
+        "type": "Elective",
+        "code": "TCE711",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 7,
+        "title": "Geographic Information System",
+        "type": "Elective",
+        "code": "TCE712",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 7,
+        "title": "Ground Improvement Techniques",
+        "type": "Elective",
+        "code": "TCE713",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 7,
+        "title": "Environmental Impact Assessment of Civil Engg. Projects",
+        "type": "Elective",
+        "code": "TCE714",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 7,
+        "title": "Bridge engineering",
+        "type": "Elective",
+        "code": "TCE715",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 7,
+        "title": "Advanced Highway Engineering",
+        "type": "Elective",
+        "code": "TCE716",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 7,
+        "title": "Tender procedure and contract management",
+        "type": "Elective",
+        "code": "TCE717",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 7,
+        "title": "Design of Hydraulic Structures",
+        "type": "Elective",
+        "code": "TCE718",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 7,
+        "title": "Ground Water Development and Management",
+        "type": "Elective",
+        "code": "TCE719",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 7,
+        "title": "Airfield and Harbour Engineering",
+        "type": "Elective",
+        "code": "TCE720",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Matrix methods of structural analysis",
+        "type": "Elective",
+        "code": "TCE811",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Advanced concrete technology",
+        "type": "Elective",
+        "code": "TCE812",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Hydro power engineering",
+        "type": "Elective",
+        "code": "TCE813",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Finite element technique",
+        "type": "Elective",
+        "code": "TCE814",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Systems approach in civil engineering",
+        "type": "Elective",
+        "code": "TCE815",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Engineering economics",
+        "type": "Elective",
+        "code": "TCE816",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Design of Tall Buildings",
+        "type": "Elective",
+        "code": "TCE817",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Advanced Foundation Engineering",
+        "type": "Elective",
+        "code": "TCE818",
+        "credits": 3,
+        "component": "DE",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Disaster Management",
+        "type": "Elective",
+        "code": "TCE851",
+        "credits": 3,
+        "component": "IE",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Rock engineering",
+        "type": "Elective",
+        "code": "TCE852",
+        "credits": 3,
+        "component": "IE",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Air Water and noise pollution and control",
+        "type": "Elective",
+        "code": "TCE853",
+        "credits": 3,
+        "component": "IE",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Seismic Engineering",
+        "type": "Elective",
+        "code": "TCE854",
+        "credits": 3,
+        "component": "IE",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Repair & Rehabilitation of Structures",
+        "type": "Elective",
+        "code": "TCE855",
+        "credits": 3,
+        "component": "IE",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Construction Equipment & Automation",
+        "type": "Elective",
+        "code": "TCE856",
+        "credits": 3,
+        "component": "IE",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Green Building",
+        "type": "Elective",
+        "code": "TCE857",
+        "credits": 3,
+        "component": "IE",
+        "schemeSource": true
+      },
+      {
+        "semester": 8,
+        "title": "Urban Planning",
+        "type": "Elective",
+        "code": "TCE858",
+        "credits": 3,
+        "component": "IE",
+        "schemeSource": true
+      }
+    ]
+  },
+  "EE": {
+    "name": "Electrical and Computer Engineering",
+    "url": "https://geu.ac.in/course/btech-in-electrical-and-computer-engineering",
+    "courses": [
+      {
+        "semester": 1,
+        "title": "Professional Communication",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Engineering Physics",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Engineering Mathematics-I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Basic Electrical Engineering",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Fundamental of Computer & Introduction to Programming",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Design Thinking",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Basic Electrical Engineering Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Physics Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Workshop And Manufacturing Practices",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Computer Lab - I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Advanced Professional Communication",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Engineering Chemistry",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Engineering Mathematics-II",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Programming for Problem Solving",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Basic Electronics Engineering",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Chemistry Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Engineering Graphics and Design Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Computer Lab - II",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Basic Electronics Engineering Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Basic Civil Engineering Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Mathematics-III",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Electrical Circuit Analysis",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Electromagnetic Field Theory",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Data Structures with C",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Analog Electronics",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Career Skills-I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Universal Human Value -II",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Electrical Circuits and Measurements Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Data Structures Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Analog Electronics Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Electrical Machines",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Microprocessor and Interfacing",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Signals and Systems",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Programming in Java",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Logic Design and Computer Organization",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Career Skill -II",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Electrical Machines Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Microprocessor Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Programming in Java Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Power Systems–I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Control Systems",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Computer Networks",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Design and Analysis of Algorithms",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Open Elective",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Career Skills-III",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Disaster Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Power Systems Lab- I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Control Systems Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Algorithms Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Minor Project",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Electrical Machine Design",
+        "type": "Elective",
+        "group": "Department Specific Elective-I"
+      },
+      {
+        "semester": 5,
+        "title": "Electrical and Electronics Measuring Instruments",
+        "type": "Elective",
+        "group": "Department Specific Elective-I"
+      },
+      {
+        "semester": 5,
+        "title": "Digital Signal Processing",
+        "type": "Elective",
+        "group": "Department Specific Elective-I"
+      },
+      {
+        "semester": 5,
+        "title": "Introduction to Electrical Energy Sources",
+        "type": "Elective",
+        "group": "Department Specific Elective-I"
+      },
+      {
+        "semester": 5,
+        "title": "Web Designing and Management",
+        "type": "Elective",
+        "group": "Department Specific Elective-I"
+      },
+      {
+        "semester": 5,
+        "title": "Scientific Computing using MATLAB",
+        "type": "Elective",
+        "group": "Department Specific Elective-I"
+      },
+      {
+        "semester": 5,
+        "title": "Object Oriented Programming with C++",
+        "type": "Elective",
+        "group": "Department Specific Elective-I"
+      },
+      {
+        "semester": 5,
+        "title": "Machine Learning",
+        "type": "Elective",
+        "group": "Department Specific Elective-I"
+      },
+      {
+        "semester": 6,
+        "title": "Power Electronics",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Power Systems – II",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Power System Protection",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Operating Systems",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Open Elective",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Career Skills-IV",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Power Electronics Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Power Systems-II Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Operating Systems Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Digital Control Systems",
+        "type": "Elective",
+        "group": "Department Specific Elective – II"
+      },
+      {
+        "semester": 6,
+        "title": "Industrial Automation",
+        "type": "Elective",
+        "group": "Department Specific Elective – II"
+      },
+      {
+        "semester": 6,
+        "title": "High Voltage Engineering",
+        "type": "Elective",
+        "group": "Department Specific Elective – II"
+      },
+      {
+        "semester": 6,
+        "title": "Industrial Instrumentation",
+        "type": "Elective",
+        "group": "Department Specific Elective – II"
+      },
+      {
+        "semester": 6,
+        "title": "Non-Conventional Energy Resources and Energy Systems",
+        "type": "Elective",
+        "group": "Department Specific Elective – II"
+      },
+      {
+        "semester": 6,
+        "title": "Electrical and Hybrid Vehicles",
+        "type": "Elective",
+        "group": "Department Specific Elective – II"
+      },
+      {
+        "semester": 6,
+        "title": "Battery Management System",
+        "type": "Elective",
+        "group": "Department Specific Elective – II"
+      },
+      {
+        "semester": 6,
+        "title": "Database Management System",
+        "type": "Elective",
+        "group": "Department Specific Elective – II"
+      },
+      {
+        "semester": 6,
+        "title": "Number Theory and Cryptography",
+        "type": "Elective",
+        "group": "Department Specific Elective – II"
+      },
+      {
+        "semester": 6,
+        "title": "Data Mining and Data Warehousing",
+        "type": "Elective",
+        "group": "Department Specific Elective – II"
+      },
+      {
+        "semester": 6,
+        "title": "Graph Theory",
+        "type": "Elective",
+        "group": "Department Specific Elective – II"
+      },
+      {
+        "semester": 6,
+        "title": "Computer Architecture",
+        "type": "Elective",
+        "group": "Department Specific Elective – II"
+      },
+      {
+        "semester": 6,
+        "title": "Network Programming and Wireless Technologies",
+        "type": "Elective",
+        "group": "Department Specific Elective – II"
+      },
+      {
+        "semester": 6,
+        "title": "Image Processing and Computer Vision",
+        "type": "Elective",
+        "group": "Department Specific Elective – II"
+      },
+      {
+        "semester": 7,
+        "title": "Electrical Drives",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Open Elective",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Electrical Drives Lab",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Industrial Seminar",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Project Phase -I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Utilization of Electrical Energy",
+        "type": "Elective",
+        "group": "Department Elective- III"
+      },
+      {
+        "semester": 7,
+        "title": "Electrical Energy Management and Auditing",
+        "type": "Elective",
+        "group": "Department Elective- III"
+      },
+      {
+        "semester": 7,
+        "title": "HVDC Transmission Systems",
+        "type": "Elective",
+        "group": "Department Elective- III"
+      },
+      {
+        "semester": 7,
+        "title": "Electrical Design Estimating and Costing",
+        "type": "Elective",
+        "group": "Department Elective- III"
+      },
+      {
+        "semester": 7,
+        "title": "Special Electrical Machines",
+        "type": "Elective",
+        "group": "Department Elective- III"
+      },
+      {
+        "semester": 7,
+        "title": "Biomedical Electronics",
+        "type": "Elective",
+        "group": "Department Elective- III"
+      },
+      {
+        "semester": 7,
+        "title": "Optimization Techniques",
+        "type": "Elective",
+        "group": "Department Elective- III"
+      },
+      {
+        "semester": 7,
+        "title": "Advanced Systems Engineering",
+        "type": "Elective",
+        "group": "Department Elective- III"
+      },
+      {
+        "semester": 7,
+        "title": "Human Computer Interaction",
+        "type": "Elective",
+        "group": "Department Elective- III"
+      },
+      {
+        "semester": 7,
+        "title": "Mobile Computing and Communication",
+        "type": "Elective",
+        "group": "Department Elective- III"
+      },
+      {
+        "semester": 7,
+        "title": "Big Data Analytics",
+        "type": "Elective",
+        "group": "Department Elective- III"
+      },
+      {
+        "semester": 7,
+        "title": "Cloud Computing",
+        "type": "Elective",
+        "group": "Department Elective- III"
+      },
+      {
+        "semester": 7,
+        "title": "Advanced Computer Architecture",
+        "type": "Elective",
+        "group": "Department Elective- III"
+      },
+      {
+        "semester": 8,
+        "title": "Open Elective",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 8,
+        "title": "Project Phase -II",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 8,
+        "title": "Robotics",
+        "type": "Elective",
+        "group": "Department Elective- IV"
+      },
+      {
+        "semester": 8,
+        "title": "Robust Control Theory",
+        "type": "Elective",
+        "group": "Department Elective- IV"
+      },
+      {
+        "semester": 8,
+        "title": "Power System Dynamics and Control",
+        "type": "Elective",
+        "group": "Department Elective- IV"
+      },
+      {
+        "semester": 8,
+        "title": "Modelling and Simulation of EHV",
+        "type": "Elective",
+        "group": "Department Elective- IV"
+      },
+      {
+        "semester": 8,
+        "title": "Distributed Generation",
+        "type": "Elective",
+        "group": "Department Elective- IV"
+      },
+      {
+        "semester": 8,
+        "title": "Power Plant Instrumentation",
+        "type": "Elective",
+        "group": "Department Elective- IV"
+      },
+      {
+        "semester": 8,
+        "title": "Wind and Solar Energy Systems",
+        "type": "Elective",
+        "group": "Department Elective- IV"
+      },
+      {
+        "semester": 8,
+        "title": "Smart Grid Technology",
+        "type": "Elective",
+        "group": "Department Elective- IV"
+      },
+      {
+        "semester": 8,
+        "title": "Grid Integration of Renewable Sources",
+        "type": "Elective",
+        "group": "Department Elective- IV"
+      },
+      {
+        "semester": 8,
+        "title": "Artificial Neural Network and Fuzzy Logic",
+        "type": "Elective",
+        "group": "Department Elective- IV"
+      },
+      {
+        "semester": 8,
+        "title": "Power System Planning and Reliability",
+        "type": "Elective",
+        "group": "Department Elective- IV"
+      },
+      {
+        "semester": 8,
+        "title": "Data Communication",
+        "type": "Elective",
+        "group": "Department Elective-V"
+      },
+      {
+        "semester": 8,
+        "title": "System Programming",
+        "type": "Elective",
+        "group": "Department Elective-V"
+      },
+      {
+        "semester": 8,
+        "title": "Software Engineering",
+        "type": "Elective",
+        "group": "Department Elective-V"
+      },
+      {
+        "semester": 8,
+        "title": "Compiler Design",
+        "type": "Elective",
+        "group": "Department Elective-V"
+      },
+      {
+        "semester": 8,
+        "title": "Fundamentals of IoT",
+        "type": "Elective",
+        "group": "Department Elective-V"
+      },
+      {
+        "semester": 8,
+        "title": "Mobile Application Development",
+        "type": "Elective",
+        "group": "Department Elective-V"
+      },
+      {
+        "semester": 8,
+        "title": "Quantum Computing",
+        "type": "Elective",
+        "group": "Department Elective-V"
+      }
+    ]
+  },
+  "BUS": {
+    "name": "Business & Management",
+    "url": "https://geu.ac.in/course/bba-specialization-finance-marketing-hr",
+    "courses": [
+      {
+        "semester": 1,
+        "title": "Principles and Practices of Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Basics of Communication",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Financial Accounting",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Business Statistics and Logic",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "English Based Seminar",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Indian Knowledge System",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Environmental Science and Sustainability",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Human Behaviour and Organization",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Marketing Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Business Economics",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Emerging Technologies and Applications",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Multidisciplinary Electives / Courses / SWAYAM – I",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Universal Human Values – II",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "General Proficiency",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Management Accounting",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Human Resource Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Multidisciplinary Electives / Courses / SWAYAM – II",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Management Information System",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Career Skills",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Consumer Behaviour",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 3,
+        "title": "Markets, Products and Services",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 3,
+        "title": "Employee Life Cycle Management",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 4,
+        "title": "Corporate and Business Law",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Financial Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Business Research Methodology",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Value Added Course",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Design Thinking and Innovation",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "General Proficiency",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Integrated Marketing Communication",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 4,
+        "title": "Banking and Insurance",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 4,
+        "title": "Performance and Compensation Management",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 4,
+        "title": "Business Environment and Public Policy",
+        "type": "Elective",
+        "group": "List of Value Added Courses",
+        "code": "BBA405V1"
+      },
+      {
+        "semester": 4,
+        "title": "Enterprise Systems and Platforms",
+        "type": "Elective",
+        "group": "List of Value Added Courses",
+        "code": "BBA405V2"
+      },
+      {
+        "semester": 4,
+        "title": "Geopolitics and Impact on Business",
+        "type": "Elective",
+        "group": "List of Value Added Courses",
+        "code": "BBA405V3"
+      },
+      {
+        "semester": 4,
+        "title": "International Business",
+        "type": "Elective",
+        "group": "List of Value Added Courses",
+        "code": "BBA405V4"
+      },
+      {
+        "semester": 4,
+        "title": "Data Visualization and Analysis with Spreadsheet",
+        "type": "Elective",
+        "group": "List of Value Added Courses",
+        "code": "BBA405V5"
+      },
+      {
+        "semester": 5,
+        "title": "Strategic Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Logistics and Supply Chain Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Entrepreneurship and Start-up Ecosystem",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Internship / Capstone Project",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Personal Selling and Sales Force Management",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 5,
+        "title": "Investment Analysis and Portfolio Management",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 5,
+        "title": "Training and Development",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 6,
+        "title": "Project Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Business Taxation & Corporate Governance",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Managing Personal Finance",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Major Project",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "General Proficiency",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Services Marketing",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 6,
+        "title": "Equity Derivatives",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 6,
+        "title": "Talent Acquisition and Management",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 7,
+        "title": "AI for Business",
+        "type": "Elective",
+        "route": "semester 7 [With Honour]",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 7,
+        "title": "Diversity, Equity and Inclusion",
+        "type": "Elective",
+        "route": "semester 7 [With Honour]",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 7,
+        "title": "Digital Ethnography and Online Communities",
+        "type": "Elective",
+        "route": "semester 7 [With Honour]",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 7,
+        "title": "Entrepreneurial Leadership",
+        "type": "Core",
+        "route": "semester 7 [With Honour]"
+      },
+      {
+        "semester": 7,
+        "title": "Summer Internship – II",
+        "type": "Core",
+        "route": "semester 7 [With Honour]"
+      },
+      {
+        "semester": 7,
+        "title": "Marketing Analytics",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 7,
+        "title": "Digital Marketing",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 7,
+        "title": "Financial Analytics",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 7,
+        "title": "International Financial Management",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 7,
+        "title": "HR Analytics",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 7,
+        "title": "Coaching and Mentoring",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 7,
+        "title": "Advanced Data Analysis Tools",
+        "type": "Core",
+        "route": "semester 7 [Honour with Research]"
+      },
+      {
+        "semester": 7,
+        "title": "Advanced Research Methodology",
+        "type": "Core",
+        "route": "semester 7 [Honour with Research]"
+      },
+      {
+        "semester": 7,
+        "title": "Research Internship Report and Viva – Voce",
+        "type": "Core",
+        "route": "semester 7 [Honour with Research]"
+      },
+      {
+        "semester": 8,
+        "title": "Dissertation Work",
+        "type": "Core",
+        "route": "semester 8 [With Honour]"
+      },
+      {
+        "semester": 8,
+        "title": "Marketing Research",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 8,
+        "title": "Retail Marketing",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 8,
+        "title": "Brand Management",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 8,
+        "title": "Financial Modelling",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 8,
+        "title": "Sustainable Financing",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 8,
+        "title": "Behavioural Finance",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 8,
+        "title": "Negotiation Skills",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 8,
+        "title": "Change Management and Organizational Development",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 8,
+        "title": "Cross-Cultural Management",
+        "type": "Elective",
+        "group": "List of Discipline-Specific Electives"
+      },
+      {
+        "semester": 8,
+        "title": "Research-Based Dissertation",
+        "type": "Core",
+        "route": "semester 8 [Honour with Research]"
+      }
+    ]
+  },
+  "DES": {
+    "name": "Graphic and Visual Communication Design",
+    "url": "https://geu.ac.in/course/bdes-graphic-and-visual-communication-design",
+    "courses": [
+      {
+        "semester": 1,
+        "title": "Visualisation and Representation",
+        "type": "Core",
+        "route": "",
+        "code": "25DES101",
+        "credits": 3,
+        "component": "SEC"
+      },
+      {
+        "semester": 1,
+        "title": "Elements and Principles of Design",
+        "type": "Core",
+        "route": "",
+        "code": "25DES102",
+        "credits": 3,
+        "component": "SEC"
+      },
+      {
+        "semester": 1,
+        "title": "Materials and Processes",
+        "type": "Core",
+        "route": "",
+        "code": "25DES103",
+        "credits": 3,
+        "component": "SEC"
+      },
+      {
+        "semester": 1,
+        "title": "Digital Interface and Visualisation",
+        "type": "Core",
+        "route": "",
+        "code": "25DES104",
+        "credits": 3,
+        "component": "SEC"
+      },
+      {
+        "semester": 1,
+        "title": "Creative Coding",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Healthy Living and Fitness",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Environmental Science",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Scenario and Perception Sketching",
+        "type": "Core",
+        "route": "",
+        "code": "25DES201",
+        "credits": 4,
+        "component": "AEC"
+      },
+      {
+        "semester": 2,
+        "title": "Storytelling and Narrative Structures",
+        "type": "Core",
+        "route": "",
+        "code": "25DES202",
+        "credits": 4,
+        "component": "AEC"
+      },
+      {
+        "semester": 2,
+        "title": "Systems Thinking",
+        "type": "Core",
+        "route": "",
+        "code": "25DES203",
+        "credits": 4,
+        "component": "DSC"
+      },
+      {
+        "semester": 2,
+        "title": "Industry Visit",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "The Constitution of India",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Nature Studies",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Digital Art and Illustration for Motion Graphics",
+        "type": "Core",
+        "route": "",
+        "code": "25DES307",
+        "credits": 3,
+        "component": "DSC"
+      },
+      {
+        "semester": 3,
+        "title": "Advanced 2D Animation Techniques",
+        "type": "Core",
+        "route": "",
+        "code": "25DES308",
+        "credits": 3,
+        "component": "DSC"
+      },
+      {
+        "semester": 3,
+        "title": "3D Animation",
+        "type": "Core",
+        "route": "",
+        "code": "25DES309",
+        "credits": 2,
+        "component": "DSC"
+      },
+      {
+        "semester": 3,
+        "title": "Research Methodology",
+        "type": "Core",
+        "route": "",
+        "code": "25DES310",
+        "credits": 3,
+        "component": "DSC"
+      },
+      {
+        "semester": 3,
+        "title": "Summer Project",
+        "type": "Core",
+        "route": "",
+        "code": "25DES315",
+        "credits": 4,
+        "component": "DSC"
+      },
+      {
+        "semester": 3,
+        "title": "Universal Human Values and Professional Ethics",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Indian Knowledge System",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Retail and Exhibition Design",
+        "type": "Core",
+        "route": "",
+        "code": "25DES409",
+        "credits": 4,
+        "component": "DSC"
+      },
+      {
+        "semester": 4,
+        "title": "Branding and Identity Systems",
+        "type": "Core",
+        "route": "",
+        "code": "25DES410",
+        "credits": 4,
+        "component": "DSC"
+      },
+      {
+        "semester": 4,
+        "title": "Digital Media Design",
+        "type": "Core",
+        "route": "",
+        "code": "25DES411",
+        "credits": 4,
+        "component": "DSC"
+      },
+      {
+        "semester": 4,
+        "title": "Information Design",
+        "type": "Core",
+        "route": "",
+        "code": "25DES412",
+        "credits": 4,
+        "component": "DSC"
+      },
+      {
+        "semester": 4,
+        "title": "Indian Culture (Ethic and Values in Ancient Indian Traditions)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Nature Studies",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Motion Graphics and Animation Basics",
+        "type": "Core",
+        "route": "",
+        "code": "25DES509",
+        "credits": 5,
+        "component": "DSC"
+      },
+      {
+        "semester": 5,
+        "title": "Visual Design for Digital Interfaces",
+        "type": "Core",
+        "route": "",
+        "code": "25DES510",
+        "credits": 4,
+        "component": "DSC"
+      },
+      {
+        "semester": 5,
+        "title": "Campaign and Advertising Design",
+        "type": "Core",
+        "route": "",
+        "code": "25DES511",
+        "credits": 4,
+        "component": "DSC"
+      },
+      {
+        "semester": 5,
+        "title": "Integrated Media Studio",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Industry Visit",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Disaster Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Editorial and Publication Design",
+        "type": "Core",
+        "route": "",
+        "code": "25DES607",
+        "credits": 4,
+        "component": "DSC"
+      },
+      {
+        "semester": 6,
+        "title": "Advanced Typography",
+        "type": "Core",
+        "route": "",
+        "code": "25DES608",
+        "credits": 4,
+        "component": "DSC"
+      },
+      {
+        "semester": 6,
+        "title": "Interaction Design for New Media",
+        "type": "Core",
+        "route": "",
+        "code": "25DES609",
+        "credits": 3,
+        "component": "DSC"
+      },
+      {
+        "semester": 6,
+        "title": "Strategic Design",
+        "type": "Core",
+        "route": "",
+        "code": "25DES610",
+        "credits": 3,
+        "component": "DSC"
+      },
+      {
+        "semester": 7,
+        "title": "Business Integration",
+        "type": "Core",
+        "route": "",
+        "code": "25DES701",
+        "credits": 4,
+        "component": "DSC"
+      },
+      {
+        "semester": 7,
+        "title": "Entrepreneurship and Innovation in Design",
+        "type": "Core",
+        "route": "",
+        "code": "25DES702",
+        "credits": 4,
+        "component": "DSC"
+      },
+      {
+        "semester": 7,
+        "title": "Graduation Project Case Study",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Design Research Publication",
+        "type": "Core",
+        "route": "",
+        "code": "25DES704",
+        "credits": 3,
+        "component": "DSC"
+      },
+      {
+        "semester": 7,
+        "title": "Business Strategy",
+        "type": "Core",
+        "route": "",
+        "code": "25DES705",
+        "credits": 2,
+        "component": "VAC"
+      },
+      {
+        "semester": 7,
+        "title": "Industrial Internship",
+        "type": "Core",
+        "route": "",
+        "code": "25DES706",
+        "credits": 5,
+        "component": "DSC"
+      },
+      {
+        "semester": 8,
+        "title": "Graduation Project",
+        "type": "Core",
+        "route": "",
+        "code": "25DES801",
+        "credits": 3,
+        "component": "PROJ"
+      },
+      {
+        "semester": 8,
+        "title": "Design Colloquium",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Programming 1",
+        "type": "Core",
+        "code": "25DES105",
+        "credits": 3,
+        "component": "SEC"
+      },
+      {
+        "semester": 8,
+        "title": "Project Research Publication",
+        "type": "Core",
+        "code": "25DES802",
+        "credits": 2,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Form & Function",
+        "type": "Elective",
+        "code": "25DES106",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 2,
+        "title": "Digital Interface & Visualisation 2",
+        "type": "Elective",
+        "code": "25DES204",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 1,
+        "title": "Object Studies & Technical Drawing",
+        "type": "Elective",
+        "code": "25DES107",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 2,
+        "title": "Form & Function Integration",
+        "type": "Elective",
+        "code": "25DES205",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 1,
+        "title": "Interaction Fundamentals",
+        "type": "Elective",
+        "code": "25DES108",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 2,
+        "title": "Programming 2",
+        "type": "Elective",
+        "code": "25DES206",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 1,
+        "title": "Design Thinking Methods",
+        "type": "Elective",
+        "code": "25DES109",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 2,
+        "title": "Interaction Fundamentals II",
+        "type": "Elective",
+        "code": "25DES207",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 1,
+        "title": "Visual Composition & Layout",
+        "type": "Elective",
+        "code": "25DES110",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 2,
+        "title": "Typography Design",
+        "type": "Elective",
+        "code": "25DES208",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 1,
+        "title": "Basics of Typography & Letterform",
+        "type": "Elective",
+        "code": "25DES111",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 2,
+        "title": "Composition in Context",
+        "type": "Elective",
+        "code": "25DES209",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 1,
+        "title": "Animation Principles",
+        "type": "Elective",
+        "code": "25DES112",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 2,
+        "title": "Gesture & Anatomy Sketching",
+        "type": "Elective",
+        "code": "25DES210",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 1,
+        "title": "Gesture & Anatomy Sketching",
+        "type": "Elective",
+        "code": "25DES113",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 2,
+        "title": "Computer Aided Graphics",
+        "type": "Elective",
+        "code": "25DES211",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 3,
+        "title": "Design Research for Product Design",
+        "type": "Elective",
+        "code": "25DES311",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 5,
+        "title": "Product Packaging & Detailing",
+        "type": "Elective",
+        "code": "25DES513",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 3,
+        "title": "Design Research Methods",
+        "type": "Elective",
+        "code": "25DES312",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 5,
+        "title": "Data-Driven UX Design",
+        "type": "Elective",
+        "code": "25DES514",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 3,
+        "title": "Visual Research & Analysis",
+        "type": "Elective",
+        "code": "25DES313",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 5,
+        "title": "Packaging Graphics",
+        "type": "Elective",
+        "code": "25DES515",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 3,
+        "title": "Language of Moving Images",
+        "type": "Elective",
+        "code": "25DES314",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 5,
+        "title": "2D & 3D Animation",
+        "type": "Elective",
+        "code": "25DES516",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 5,
+        "title": "Game Development",
+        "type": "Elective",
+        "code": "25DES517",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 4,
+        "title": "Manufacturing & Assembly Techniques",
+        "type": "Elective",
+        "code": "25DES413",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 4,
+        "title": "UX Writing & Content Strategy",
+        "type": "Elective",
+        "code": "25DES414",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 6,
+        "title": "Product Interface Design",
+        "type": "Elective",
+        "code": "25DES611",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 4,
+        "title": "Design for Publication",
+        "type": "Elective",
+        "code": "25DES415",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 6,
+        "title": "Behavioral Design & Gamification",
+        "type": "Elective",
+        "code": "25DES612",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 4,
+        "title": "Animation Production Pipeline",
+        "type": "Elective",
+        "code": "25DES416",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 6,
+        "title": "Design for Social Change",
+        "type": "Elective",
+        "code": "25DES613",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 6,
+        "title": "Craft of Direction",
+        "type": "Elective",
+        "code": "25DES614",
+        "group": "Programme elective"
+      },
+      {
+        "semester": 5,
+        "title": "Campaign & Digital Brand Project",
+        "type": "Core",
+        "code": "25DES512",
+        "credits": 5,
+        "component": "DSC",
+        "schemeSource": true,
+        "assessment": null
+      },
+      {
+        "semester": 7,
+        "title": "Portfolio & Case Study Development",
+        "type": "Core",
+        "code": "25DES703",
+        "credits": 4,
+        "component": "DSC",
+        "schemeSource": true,
+        "assessment": null
+      }
+    ]
+  },
+  "COM": {
+    "name": "Commerce",
+    "url": "https://geu.ac.in/course/b-com-hons",
+    "courses": [
+      {
+        "semester": 1,
+        "title": "Financial Accounting",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Business Mathematics",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Principles and Practices of Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Micro Economics",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Fundamentals of Computer",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "MS-Excel",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Business Communication",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Environmental Science (Mandatory non-graded course)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Human Resource Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Minor Stream Course 1",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Business Statistics",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Macro Economics",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Computerized Accounting",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Universal Human Values",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "General Proficiency",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Indian Constitution (Mandatory non-graded course)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Business Law",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Research Methodology",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Minor Stream Courses II",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Open Elective I",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Career Skills-I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Minor Stream Courses III",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Introduction to Research Tools",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Indian Knowledge System (Mandatory non-graded course)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Corporate Law",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Cost Accounting",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Open Elective II",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Minor Stream Course IV",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Career Skills-II",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Digital Marketing",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Introduction to Fintech",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "General Proficiency",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Internship (Mandatory non-graded course)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Investment Analysis and Portfolio Management",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 4,
+        "title": "Consumer Behaviour",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 4,
+        "title": "Training and Development",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 4,
+        "title": "Accounting in Banking and Insurance Institutions",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 4,
+        "title": "Accounting Standard",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 5,
+        "title": "Income Tax Law and Practice",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "International Business",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Open Elective Course III",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Corporate Accounting",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Minor Stream Courses V",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Career Skills–III",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Types and Sources of Financing for Startup Business",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 5,
+        "title": "Customer Relationship Management",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 5,
+        "title": "Industrial Relations",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 5,
+        "title": "Risk Management in Banking and Insurance Industry",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 5,
+        "title": "Management Accounting",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 6,
+        "title": "GST Laws",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Fintech Applications in Financial Services",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Corporate Governance and Business Ethics",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Industrial Law",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Minor Stream Courses VI",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Introduction to R",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Export Import Procedures and Documentation",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 6,
+        "title": "Marketing of Services",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 6,
+        "title": "Organization Behaviour",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 6,
+        "title": "Banking and Insurance Laws",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 6,
+        "title": "Specialized Accounting",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 7,
+        "title": "Project Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Cryptocurrency and Decentralized Finance",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Minor Stream Courses VII",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Minor Research Projects and Statistical Tools",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Financial Derivatives",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 7,
+        "title": "Integrated Marketing Communication",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 7,
+        "title": "Team Building and Leadership",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 7,
+        "title": "Retail Banking",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 7,
+        "title": "Corporate Tax Planning",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 8,
+        "title": "Strategic Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 8,
+        "title": "Sustainable Development, Innovation and Creativity",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 8,
+        "title": "Minor Stream Courses VIII",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 8,
+        "title": "Major Research Projects and Academic Project Writing",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 8,
+        "title": "Capital Market and Security Laws",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 8,
+        "title": "International Marketing",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 8,
+        "title": "Counseling Skills for Managers",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 8,
+        "title": "Information Technology in Banking and Insurance Business",
+        "type": "Elective",
+        "group": "Specializations"
+      },
+      {
+        "semester": 8,
+        "title": "Environmental Auditing",
+        "type": "Elective",
+        "group": "Specializations"
+      }
+    ]
+  },
+  "PSY": {
+    "name": "Psychology",
+    "url": "https://geu.ac.in/course/ba-psychology-hons",
+    "courses": [
+      {
+        "semester": 1,
+        "title": "Foundations of Psychological Processes",
+        "type": "Core",
+        "route": "",
+        "code": "BPY101",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Foundations of Psychological Processes - Practical",
+        "type": "Core",
+        "route": "",
+        "code": "BPY101-P",
+        "credits": 1,
+        "component": "P",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "Basics of Indian Psychology",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Applied Psychology",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Soft Skills",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 1,
+        "title": "Community Outreach Program",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 1,
+        "title": "Disaster Management",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 1,
+        "title": "Spiritual Well-Being",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 1,
+        "title": "Management Lessons from Indian Scriptures",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 1,
+        "title": "Healthy Living and Fitness",
+        "type": "Core",
+        "route": "",
+        "code": "THF101",
+        "credits": 2,
+        "component": "VAC II",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 1,
+        "title": "English Communication",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 1,
+        "title": "Functional and Formal Hindi",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 1,
+        "title": "EVS",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Biopsychology",
+        "type": "Core",
+        "route": "",
+        "code": "BPY201",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Biopsychology – Practical",
+        "type": "Core",
+        "route": "",
+        "code": "BPY201-P",
+        "credits": 1,
+        "component": "P",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "Developmental Psychology",
+        "type": "Core",
+        "route": "",
+        "code": "BPY202",
+        "credits": 4,
+        "component": "DSC"
+      },
+      {
+        "semester": 2,
+        "title": "Community Psychology",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Career Skills-II",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 2,
+        "title": "Creative Writing",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 2,
+        "title": "Effective Waste Management",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 2,
+        "title": "Yoga Education",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 2,
+        "title": "UHV II",
+        "type": "Core",
+        "route": "",
+        "code": "UHV301",
+        "credits": 2,
+        "component": "VAC IV",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 2,
+        "title": "PDP",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 2,
+        "title": "Leadership and Public Speaking",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives",
+        "code": "HSS201/HSS202",
+        "credits": 2,
+        "component": "AEC"
+      },
+      {
+        "semester": 2,
+        "title": "Constitution of India",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Social Psychology",
+        "type": "Core",
+        "route": "",
+        "code": "BPY301",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Social Psychology – Practical",
+        "type": "Core",
+        "route": "",
+        "code": "BPY301-P",
+        "credits": 1,
+        "component": "P",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Experimental Methodology and Elementary Statistics",
+        "type": "Core",
+        "route": "",
+        "code": "BPY302",
+        "credits": 4,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Positive Psychology",
+        "type": "Core",
+        "route": "",
+        "code": "BPY303",
+        "credits": 4,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 3,
+        "title": "Youth, Gender and Identity",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Entrepreneurship Development",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 3,
+        "title": "Technical Writing",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 3,
+        "title": "Literature in Transition",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 3,
+        "title": "Modern Indian Language",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 3,
+        "title": "Indian Knowledge System",
+        "type": "Core",
+        "route": "",
+        "code": "HSS304",
+        "credits": 2,
+        "component": "MNG COURSE"
+      },
+      {
+        "semester": 4,
+        "title": "Psychology of Individual Differences",
+        "type": "Core",
+        "route": "",
+        "code": "BPY401",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Psychology of Individual Differences - Practical",
+        "type": "Core",
+        "route": "",
+        "code": "BPY401-P",
+        "credits": 1,
+        "component": "P",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Statistical Methods for Psychological Research – I",
+        "type": "Core",
+        "route": "",
+        "code": "BPY402",
+        "credits": 4,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Rehabilitation Psychology",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Multidisciplinary Course – I",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Internship",
+        "type": "Core",
+        "route": "",
+        "code": "BIN401",
+        "credits": 2,
+        "component": "INT",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 4,
+        "title": "Academic Writing",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 4,
+        "title": "Business Communication",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 4,
+        "title": "Ethic and Values in Ancient Indian Traditions (Indian Culture)",
+        "type": "Core",
+        "route": "",
+        "code": "HSS403",
+        "credits": 2,
+        "component": "MNG COURSE"
+      },
+      {
+        "semester": 5,
+        "title": "Organizational Behaviour",
+        "type": "Core",
+        "route": "",
+        "code": "BPY501",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Organizational Behaviour - Practical",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Understanding Psychological Disorders – I",
+        "type": "Core",
+        "route": "",
+        "code": "BPY403",
+        "credits": 4,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Statistical Methods for Psychological Research – II",
+        "type": "Core",
+        "route": "",
+        "code": "BPY503",
+        "credits": 4,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 5,
+        "title": "Cultural and Indigenous Psychology",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Multidisciplinary Course – II",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Counseling Psychology",
+        "type": "Core",
+        "route": "",
+        "code": "BPY601",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 6,
+        "title": "Counseling Psychology - Practical",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Understanding Psychological Disorders – II",
+        "type": "Core",
+        "route": "",
+        "code": "BPY602",
+        "credits": 4,
+        "component": "DSC"
+      },
+      {
+        "semester": 6,
+        "title": "Theories of Personality",
+        "type": "Core",
+        "route": "",
+        "code": "BPY604",
+        "credits": 4,
+        "component": "DSC"
+      },
+      {
+        "semester": 6,
+        "title": "Health Psychology",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Multidisciplinary Course – III",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Human resource management",
+        "type": "Core",
+        "code": "BPY603",
+        "credits": 4,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 7,
+        "title": "Cognitive psychology and experimental psychology-I",
+        "type": "Core",
+        "code": "BPY701",
+        "credits": 3,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 7,
+        "title": "Understanding and dealing with psychological disorders",
+        "type": "Core",
+        "code": "BPY702",
+        "credits": 4,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 7,
+        "title": "Research methodology",
+        "type": "Core",
+        "code": "BPY703",
+        "credits": 4,
+        "component": "DSC",
+        "assessment": "Continuous internal evaluation: 25 marks; mid-semester: 25; end-semester: 50"
+      },
+      {
+        "semester": 8,
+        "title": "Psychological testing",
+        "type": "Core",
+        "code": "BPY801",
+        "credits": 3,
+        "component": "DSC"
+      },
+      {
+        "semester": 8,
+        "title": "Cognitive psychology and experimental psychology- II",
+        "type": "Core",
+        "code": "BPY802",
+        "credits": 4,
+        "component": "DSC"
+      },
+      {
+        "semester": 8,
+        "title": "Dissertation and project",
+        "type": "Core",
+        "code": "BPY803",
+        "credits": 1,
+        "component": "PROJ"
+      }
+    ]
+  },
+  "HM": {
+    "name": "Hospitality Management",
+    "url": "https://geu.ac.in/course/bsc-in-hotel-management",
+    "courses": [
+      {
+        "semester": 1,
+        "title": "Foundation Course in Food Production-I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Foundation Course in Food & Beverage Service-I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Introduction to Room Division",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Introduction to Tourism",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Hotel Engineering",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Business Communication / Functional / Formal Hindi",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Disaster Management",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 1,
+        "title": "Universal Human Values – I",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 1,
+        "title": "Foundation Course in Food Production-I (Practical)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Foundation Course in Food & Beverage Service-I (Practical)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 1,
+        "title": "Foundation Course in Room Division (Practical)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Foundation Course in Food Production-II",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Foundation Course in Food & Beverage Service-II",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Foundation Course in Room Division – II",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Uttarakhand Tourism",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Foreign Language French-I",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 2,
+        "title": "Leadership and Public Speaking",
+        "type": "Elective",
+        "route": "",
+        "group": "Published alternatives"
+      },
+      {
+        "semester": 2,
+        "title": "Universal Human Values / Yoga Education",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Foundation Course in Food Production-II (Practical)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Foundation Course in Food & Beverage Service-II (Practical)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 2,
+        "title": "Foundation Course in Room Division – II (Practical)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Introduction to Indian Cuisine",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Food & Beverage Service Operation-I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Front Office Operation-I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Accommodation Operations-I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Hotel Accounting",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Nutrition & Diet Planning",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Uttarakhand Cuisine and Culture",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Introduction to Indian Cuisine (Practical)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Food & Beverage Service Operation-I (Practical)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Front Office Operation-I (Practical)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 3,
+        "title": "Accommodation Operations-I (Practical)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Food Production Operation – Industry Exposure I",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Food & Beverage Service Operation – Industry Exposure",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Room Division Operation – Industry Exposure",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Other Department Industry Exposure",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 4,
+        "title": "Ethics and Values in Ancient Indian Traditions (Indian Culture)",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Application of Computers",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Food Commodities",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Kitchen Store Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Tourism Policy and Planning",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 5,
+        "title": "Regional Cuisine of India",
+        "type": "Elective",
+        "group": "Elective – I"
+      },
+      {
+        "semester": 5,
+        "title": "Food and Beverage Management",
+        "type": "Elective",
+        "group": "Elective – I"
+      },
+      {
+        "semester": 5,
+        "title": "Front Office Management",
+        "type": "Elective",
+        "group": "Elective – I"
+      },
+      {
+        "semester": 5,
+        "title": "Accommodation Management – I",
+        "type": "Elective",
+        "group": "Elective – I"
+      },
+      {
+        "semester": 6,
+        "title": "Hotel Strategic Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Human Resource Management in Hospitality and Tourism",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Food and Beverage Control",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Travel Agency Management",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "Home Stay and Entrepreneurship in Tourism Business",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 6,
+        "title": "International Cuisine – I",
+        "type": "Elective",
+        "group": "Elective – II"
+      },
+      {
+        "semester": 6,
+        "title": "Food and Beverage Management – II",
+        "type": "Elective",
+        "group": "Elective – II"
+      },
+      {
+        "semester": 6,
+        "title": "Front Office Management – II",
+        "type": "Elective",
+        "group": "Elective – II"
+      },
+      {
+        "semester": 6,
+        "title": "Accommodation Management – II",
+        "type": "Elective",
+        "group": "Elective – II"
+      },
+      {
+        "semester": 7,
+        "title": "Research Methodology",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Hotel Sales and Marketing",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Entrepreneurship in Tourism and Hospitality",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Elective III A / B / C / D",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "MICE Tourism",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "PDP",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Elective III A / B / C / D Practical",
+        "type": "Elective",
+        "route": ""
+      },
+      {
+        "semester": 7,
+        "title": "Research Project",
+        "type": "Core",
+        "route": ""
+      },
+      {
+        "semester": 8,
+        "title": "Comprehensive Viva Voce",
+        "type": "Core",
+        "route": "",
+        "code": "BHM805",
+        "credits": 4,
+        "component": "CM"
+      },
+      {
+        "semester": 8,
+        "title": "Report – Job Training / Live Project",
+        "type": "Core",
+        "route": ""
+      }
+    ]
+  }
+}

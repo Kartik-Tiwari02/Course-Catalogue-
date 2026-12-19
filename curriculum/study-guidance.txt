@@ -1,0 +1,541 @@
+# Additional editorial summaries.
+advanced data analysis tools|Data preparation~Statistical summaries~Visual analysis~Interpretation|Business Statistics
+air water and noise pollution|Air quality~Water quality~Noise measurement~Environmental control concepts|Environmental Science
+automotive systems|Vehicle components~Power transmission~Braking concepts~Vehicle performance|Engineering Mechanics
+automobile electrical and electronics lab|Vehicle electrical components~Measurement practice~Sensor observations~Laboratory records|Basic Electrical Engineering
+behavioral design|Behavioural models~Motivation concepts~Game elements~Experience evaluation|Design Thinking
+career skill|Professional communication~Interview preparation~Teamwork~Career planning|General communication skills
+composition in context|Visual hierarchy~Context and audience~Layout studies~Composition critique|Visual composition
+computer aided graphics|Digital drawing~Geometric construction~Visual layouts~Output preparation|Introductory drawing
+craft of direction|Creative direction~Narrative choices~Visual composition~Production critique|Storytelling
+daa lab|Algorithm exercises~Complexity comparisons~Sorting methods~Result documentation|Design and Analysis of Algorithms
+data.driven ux|User research~Experience metrics~Prototype testing~Evidence-based decisions|Design Research Methods
+design for social change|Community needs~Participatory design~Social context~Impact evaluation|Design Thinking
+detailing.*quantity estimation|Construction detailing~Quantity measurement~Material schedules~Drawing interpretation|Engineering Graphics
+embedded systems|Embedded architecture~Microcontroller concepts~Peripheral interfaces~System evaluation|Microprocessors
+electronics circuit lab|Circuit measurement~Device characteristics~Amplifier observations~Laboratory records|Electronic Devices and Circuits
+form & function|Form studies~Function analysis~Material choices~Prototype evaluation|Introductory drawing
+game development|Game concepts~Interactive elements~Level design~Play testing|Introductory programming
+introduction to electrical energy sources|Energy resources~Generation methods~Conversion principles~System assessment|Basic Electrical Engineering
+introduction to indian cuisine|Regional ingredients~Cooking traditions~Menu planning~Food presentation|Food Production Foundation
+interaction fundamentals|Interaction patterns~User needs~Prototype design~Usability feedback|Design Thinking
+language of moving images|Visual sequencing~Camera framing~Editing concepts~Narrative rhythm|Storytelling
+optimization methods in machine|Optimization objectives~Constraints~Search methods~Engineering examples|Engineering Mathematics III
+packaging graphics|Visual identity~Package layouts~Typography~Production considerations|Elements and Principles of Design
+principles of management|Planning~Organizing~Leading~Controlling|Introductory business concepts
+product interface design|User needs~Interface hierarchy~Interaction patterns~Prototype evaluation|Design Thinking
+product packaging|Packaging materials~Form development~Product presentation~Prototype evaluation|Elements and Principles of Design
+programming 2|Functions and modules~Data structures~Interactive applications~Program testing|Programming 1
+rock engineering|Rock properties~Discontinuities~Rock mass behaviour~Engineering applications|Soil Mechanics
+sensors and actuators|Sensor principles~Actuator behaviour~Measurement interfaces~Application evaluation|Basic Electronics Engineering
+ux writing|Interface language~Content hierarchy~User journeys~Content evaluation|Design Thinking
+uttarakhand cuisine|Regional ingredients~Cooking traditions~Food culture~Menu presentation|Food Production Foundation
+industrial summer training|Workplace orientation~Engineering practice~Training records~Reflective reporting|Relevant programme coursework
+industry visit|Industry processes~Observation methods~Professional practice~Visit reporting|Relevant programme coursework
+ai for business|Business applications~Data-informed decisions~Organizational adoption~Responsible use|Principles of Management
+diversity, equity|Workplace inclusion~Equitable practices~Organizational culture~Evaluation concepts|Human Resource Management
+digital ethnography|Online communities~Observation methods~Research ethics~Interpretation|Research Methodology
+blockchain and its applications|Distributed records~Transaction models~Application concepts~Limitations|Computer Organization
+community outreach|Community needs~Participation~Communication~Reflective reporting|General social awareness
+devops on cloud|Software delivery concepts~Team coordination~Cloud services~Performance reporting|Software Engineering
+functional and formal hindi|Language register~Formal correspondence~Reading comprehension~Workplace communication|General language proficiency
+management lessons from indian scriptures|Indian knowledge traditions~Ethical leadership~Decision making~Reflective discussion|General cultural awareness
+modern indian language|Language structures~Reading comprehension~Written expression~Cultural context|General language proficiency
+spiritual well.being|Well-being perspectives~Reflection practices~Personal values~Cultural contexts|General social awareness
+yoga education|Movement practices~Breathing awareness~Well-being~Activity planning|General health awareness
+automotive fuels and lubricants|Fuel properties~Lubricant characteristics~Engine performance~Material compatibility|Thermal Engineering
+campaign & advertising design|Audience research~Campaign concepts~Media choices~Visual messaging|Branding and Identity Systems
+electronics engineering lab|Circuit assembly~Device measurements~Waveform observation~Laboratory reporting|Basic Electronics Engineering
+elements & principles of design|Form and colour~Visual balance~Contrast and hierarchy~Composition|Introductory drawing
+visualisation & representation|Visual observation~Perspective drawing~Composition~Representation techniques|Introductory drawing
+
+# Additional subject summaries.
+advanced foundation engineering|Foundation investigation~Deep foundation concepts~Settlement analysis~Ground improvement|Soil Mechanics
+advanced systems engineering|System requirements~Architecture models~Lifecycle analysis~System evaluation|Engineering Mathematics III
+airfield and harbour|Airfield layout~Harbour components~Traffic demand~Design considerations|Transportation Engineering
+artificial neural network|Neural models~Learning methods~Fuzzy inference~Model evaluation|Engineering Mathematics III
+biomedical electronics|Physiological signals~Medical instrumentation~Measurement principles~Device evaluation|Analog Electronics
+biomedical signal processing|Physiological signals~Noise and artefacts~Signal filtering concepts~Feature interpretation|Digital Signal Processing
+construction equipment.*automation|Equipment selection~Productivity~Automation concepts~Site coordination|Building Materials
+design of tall buildings|Lateral loads~Structural systems~Wind response concepts~Design evaluation|Structural Analysis
+pre.stressed concrete|Prestressing methods~Losses of prestress~Member behaviour~Design concepts|Reinforced Cement Concrete Design
+ground improvement|Soil behaviour~Compaction methods~Drainage concepts~Treatment selection|Soil Mechanics
+ground water development|Aquifer properties~Groundwater movement~Resource estimation~Management principles|Hydrology
+hydro power|Hydraulic resources~Plant components~Energy conversion~Project evaluation|Fluid Mechanics
+green building|Resource efficiency~Building materials~Energy performance~Environmental assessment|Building Materials
+seismic engineering|Ground motion~Dynamic response~Structural behaviour~Design concepts|Structural Analysis
+repair.*rehabilitation of structures|Damage assessment~Material deterioration~Repair methods~Performance evaluation|Structural Analysis
+systems approach in civil|System boundaries~Engineering decisions~Resource constraints~Performance evaluation|Engineering Mathematics III
+tender procedure|Tender documents~Contract types~Bid evaluation~Contract administration|Construction Planning and Management
+modelling and simulation of ehv|Transmission parameters~Line models~Voltage behaviour~Simulation interpretation|Power Systems II
+electrical machine design|Magnetic circuits~Machine dimensions~Thermal considerations~Design evaluation|Electrical Machines
+industrial instrumentation|Process variables~Instrument selection~Calibration~Measurement systems|Basic Electronics Engineering
+microwave and antenna lab|Antenna measurements~Transmission observations~Instrument use~Laboratory records|Microwave Engineering
+cad of electronics|Circuit modelling~Component libraries~Design documentation~Simulation results|Analog Electronics
+engineering economics|Time value of money~Cost estimation~Investment comparisons~Sensitivity analysis|Engineering Mathematics
+digital art and illustration|Digital drawing~Visual composition~Motion assets~Illustration workflow|Visualisation and Representation
+materials & processes|Material properties~Fabrication methods~Material exploration~Process selection|Elements and Principles of Design
+integrated media studio|Media planning~Visual production~Project collaboration~Presentation and critique|Digital Media Design
+nature studies|Natural forms~Observation drawing~Pattern studies~Environmental context|Introductory drawing
+scenario and perception|Perspective drawing~Scenario development~Visual observation~Spatial representation|Visualisation and Representation
+materials and manufacturing techniques|Material selection~Fabrication methods~Assembly planning~Process evaluation|Material Science
+product design and development|User requirements~Concept development~Prototype evaluation~Product planning|Engineering Graphics
+industrial instrumentation|Measurement principles~Instrument characteristics~Calibration~Process variables|Basic Electrical Engineering
+industry 4.0|Connected production~Digital manufacturing~Process monitoring~Implementation concepts|Production Technology
+solar energy utilization|Solar radiation~Thermal conversion~Photovoltaic principles~System assessment|Thermal Engineering
+sustainable system design|Resource assessment~Lifecycle concepts~Efficiency measures~Design evaluation|Engineering Mechanics
+supply chain management|Demand planning~Inventory management~Distribution systems~Performance measures|Principles of Management
+matlab for engineers|Numerical arrays~Function development~Data visualization~Engineering calculations|Engineering Mathematics III
+scientific computing using matlab|Numerical methods~Matrix computation~Data visualization~Error interpretation|Engineering Mathematics III
+introduction to robotics|Robot coordinates~Kinematics concepts~Motion planning~System evaluation|Engineering Mechanics
+vehicle dynamics|Vehicle motion~Tyre behaviour~Braking concepts~Handling analysis|Engineering Mechanics
+automotive simulation|Vehicle models~Input assumptions~Simulation results~Performance comparison|Automotive Technologies
+automobile engineering|Vehicle components~Power transmission~Vehicle dynamics~Manufacturing concepts|Thermal Engineering
+tear down and benchmarking|Component identification~Assembly documentation~Performance comparison~Design reflection|Production Technology
+non.destructive testing|Material discontinuities~Inspection methods~Measurement interpretation~Quality reporting|Material Science
+total quality management|Quality principles~Process improvement~Measurement methods~Continuous improvement|Industrial Engineering
+finite element method|Element formulation~Assembly concepts~Boundary conditions~Result interpretation|Engineering Mathematics III
+robotic process automation|Process mapping~Workflow design~Automation evaluation~Exception handling concepts|Business Process Management
+cloud based application|Application architecture~Service models~Resource allocation~Deployment concepts|Operating Systems
+cloud infrastructure|Compute resources~Storage models~Service provisioning~Cost considerations|Operating Systems
+cloud orchestration|Workload scheduling~Resource allocation~Service scaling~Performance measures|Cloud Computing
+service oriented cloud|Service interfaces~Application components~Resource models~Integration concepts|Cloud Computing
+artificial intelligence in creative|Creative workflows~Generative models~Design evaluation~Responsible use|Machine Learning
+ai in creative fields|Creative workflows~Generative models~Design evaluation~Responsible use|Machine Learning
+ai/ml in mechanical|Data preparation~Predictive models~Engineering applications~Model evaluation|Engineering Mathematics III
+fuzzy sets|Membership functions~Fuzzy operations~Inference concepts~Applications|Engineering Mathematics II
+gpu architectures|Parallel computation~Processing units~Memory organization~Performance concepts|Computer Organization
+computer networks|Network models~Communication media~Protocol concepts~Performance measures|Computer Organization
+mobile ad.hoc network|Mobile nodes~Network organization~Mobility concepts~Performance measures|Computer Networks
+network programming and wireless|Communication models~Wireless channels~Application interfaces~Performance evaluation|Computer Networks
+mobile computing|Mobile platforms~Connectivity concepts~Application design~Performance constraints|Computer Organization
+storage networks|Storage architectures~Data access models~Capacity planning~Performance measures|Computer Organization
+web designing|Page structure~Visual layout~Interactive elements~Usability evaluation|Introductory programming
+algorithms lab|Algorithm exercises~Complexity comparisons~Sorting methods~Result documentation|Design and Analysis of Algorithms
+application of computers|Digital documents~Spreadsheet analysis~Presentation tools~Data organization|General digital literacy
+ms.excel|Spreadsheet formulas~Cell references~Data summaries~Charts|General digital literacy
+introduction to r|Data frames~R expressions~Descriptive analysis~Visualization|Business Statistics
+emerging technologies and applications|Technology adoption~Business applications~Digital workflows~Impact assessment|General digital literacy
+fundamentals of gis|Spatial data~Coordinate systems~Map layers~Spatial analysis|General geography
+fundamentals of semiconductor|Semiconductor properties~Charge carriers~Diode concepts~Device characteristics|Engineering Physics
+microelectronics: devices|Device models~Semiconductor behaviour~Circuit characteristics~Measurement concepts|Basic Electronics Engineering
+microcontroller and its interfacing|Controller architecture~Peripheral interfaces~Input and output~System integration|Microprocessors
+organization behaviour|Individual behaviour~Group dynamics~Leadership~Workplace culture|Principles of Management
+entrepreneurial leadership|Opportunity recognition~Team leadership~Decision making~Venture growth|Entrepreneurship
+employee life cycle|Recruitment~Onboarding~Development~Retention|Human Resource Management
+markets, products and services|Market segmentation~Product decisions~Service design~Value propositions|Marketing Management
+geopolitics and impact|International institutions~Trade conditions~Political risk concepts~Business decisions|Business Economics
+data visualization and analysis with spreadsheet|Spreadsheet functions~Data cleaning~Charts~Interpretation|Business Statistics
+cryptocurrency and decentralized finance|Digital asset concepts~Financial intermediation~Market structure~Regulatory context|Financial Management
+sustainable financing|Capital allocation~Environmental considerations~Investment evaluation~Reporting|Financial Management
+sustainable development, innovation|Sustainable development~Innovation processes~Creative problem solving~Impact assessment|Environmental Science
+dissertation|Research questions~Literature review~Research design~Academic reporting|Research Methodology
+comprehensive viva|Programme concepts~Applied examples~Oral explanation~Reflective review|Relevant programme coursework
+academic report writing|Technical structure~Evidence presentation~Referencing~Document review|Professional Communication
+ethical|Ethical principles~Case discussion~Professional responsibilities~Reflective practice|General social awareness
+ethic and values|Indian ethical traditions~Cultural context~Social responsibility~Reflective discussion|General cultural awareness
+indian culture|Cultural traditions~Historical context~Values and ethics~Contemporary perspectives|General cultural awareness
+evs$|Ecosystems~Resource use~Environmental impacts~Sustainability|Senior secondary science
+indian constitution|Constitutional framework~Fundamental rights~Duties~Institutions|General civic awareness
+indian knowledgesystem|Knowledge traditions~Historical context~Interdisciplinary perspectives~Contemporary applications|General cultural awareness
+uhv|Human values~Interpersonal relationships~Social responsibility~Ethical reflection|General social awareness
+universal human value|Human values~Interpersonal relationships~Social responsibility~Ethical reflection|General social awareness
+effective waste management|Waste reduction~Segregation concepts~Resource recovery~Sustainable habits|Environmental Science
+soft skills|Communication skills~Teamwork~Community participation~Reflective practice|General communication skills
+literature in transition|Literary forms~Historical context~Language change~Text interpretation|General language proficiency
+^pdp|Personal development~Communication skills~Goal setting~Presentation practice|General communication skills
+value added course|Course selection~Published course outcomes~Applied exercises~Assessment requirements|Requirements for the selected course
+swayam \(core\)|Course selection~Published course outcomes~Learning activities~Assessment requirements|Requirements for the selected course
+multidisciplinary course|Subject selection~Published course outcomes~Interdisciplinary applications~Assessment requirements|Requirements for the selected course
+
+# Additional editorial study guidance.
+quantum computing|Quantum states~Quantum gates~Measurement concepts~Quantum algorithms overview|Linear Algebra
+quantum machine learning|Quantum representations~Learning model concepts~Variational models~Evaluation concepts|Machine Learning
+linear algebra|Vector spaces~Matrix operations~Eigenvalues~Linear transformations|Senior secondary mathematics
+computational geometry|Geometric primitives~Convex hulls~Spatial structures~Algorithm analysis|Data Structures with C
+computer graphics|Geometric modelling~Transformations~Rendering concepts~Visual interaction|Linear Algebra
+natural language processing|Text representation~Language models~Classification concepts~Evaluation methods|Machine Learning
+soft computing|Fuzzy sets~Approximate reasoning~Neural models~Hybrid methods|Engineering Mathematics III
+virtual reality|Spatial interaction~Immersive displays~Scene representation~User experience evaluation|Computer Graphics
+web mining|Web data representation~Text analysis~Pattern discovery~Result interpretation|Database Management Systems
+data warehousing|Data integration~Warehouse models~Pattern discovery~Analytical queries|Database Management Systems
+computer organization|Processor components~Instruction execution~Memory hierarchy~Input and output|Basic Electronics Engineering
+fundamentals of computer$|Hardware components~Operating concepts~Productivity applications~Information representation|General digital literacy
+computer based numerical|Numerical approximation~Equation solving~Statistical computation~Error analysis|Engineering Mathematics III
+statistical data analysis|Data preparation~Descriptive statistics~Regression~Visual interpretation|Probability and statistics
+fundamentals of statistics|Probability models~Descriptive statistics~Learning concepts~Model evaluation|Engineering Mathematics II
+bigdata visualization|Visual encoding~Dashboard design~Data aggregation~Interpretation|Business Intelligence
+data mining|Data preparation~Classification~Clustering~Pattern interpretation|Business Statistics
+graph theory|Vertices and edges~Connectivity~Graph traversal concepts~Applications|Discrete Structures
+object.oriented analysis|Domain modelling~Use cases~Class diagrams~Design relationships|Object Oriented Programming
+verification.*validation|Test planning~Verification methods~Validation methods~Defect reporting|Software Engineering
+system programming|System interfaces~Process management~File operations~Program compilation|Operating Systems
+unix systems programming|Process concepts~File operations~System interfaces~Program coordination|Operating Systems
+user interface design|Interface hierarchy~Interaction patterns~Prototyping~Usability evaluation|Design Thinking
+ui/ux design|User research~Information architecture~Wireframing~Usability evaluation|Design Thinking
+human computer interaction|Interaction models~User research~Interface evaluation~Accessibility principles|Design Thinking
+software verification|Test design~Validation concepts~Test execution~Quality reporting|Software Engineering
+mobile application|Application lifecycle~Interface components~Local data~Functional testing|Object Oriented Programming
+internet of things|Connected devices~Sensor data~Device communication~Application architecture|Basic Electronics Engineering
+fundamentals of iot|Connected devices~Sensors and actuators~Communication models~Application examples|Basic Electronics Engineering
+adaptive signal processing|Adaptive filters~Error criteria~Signal estimation~Performance measures|Digital Signal Processing
+multirate dsp|Sampling rate conversion~Interpolation~Decimation~Filter banks|Digital Signal Processing
+digital image processing|Image representation~Image enhancement~Transform methods~Feature extraction|Digital Signal Processing
+digital video processing|Video representation~Motion estimation concepts~Frame processing~Quality measures|Digital Signal Processing
+speech processing|Speech signals~Feature extraction~Spectral analysis~Recognition concepts|Digital Signal Processing
+multimedia systems|Media representation~Compression concepts~Audio and video formats~Synchronization|Computer Organization
+analog electronics|Amplifier models~Frequency response~Transistor circuits~Signal measurements|Basic Electronics Engineering
+electronic instrumentation|Measurement principles~Instrument characteristics~Signal conditioning~Calibration|Basic Electronics Engineering
+electronics engineering materials|Semiconductors~Dielectric materials~Magnetic properties~Material selection|Engineering Physics
+physics of solid state|Crystal structures~Band theory~Charge transport~Material properties|Engineering Physics
+nanotechnology|Nanoscale materials~Size-dependent properties~Fabrication concepts~Applications|Engineering Physics
+asic and fpga|Digital design flow~Programmable logic~Hardware description~Design evaluation|Digital Electronics
+cmos analog|MOS transistor models~Biasing concepts~Amplifier design~Frequency response|Analog Electronics
+digital system using|Hardware description~Combinational modules~Sequential modules~Simulation|Digital Electronics
+sensor.*signal conditioning|Sensor characteristics~Signal amplification~Filtering~Calibration|Basic Electronics Engineering
+transducers|Transduction principles~Sensor selection~Actuator characteristics~Signal measurement|Basic Electronics Engineering
+sensor technology|Measurement principles~Sensor materials~Calibration~Application selection|Basic Electronics Engineering
+advanced embedded|Embedded architecture~Real-time behaviour~Peripheral integration~System testing|Microcontroller and Embedded Systems
+cognitive radio|Radio spectrum concepts~Adaptive communication~Channel models~Performance evaluation|Wireless Communication
+wireless sensor networks|Sensor nodes~Network organization~Data collection~Energy constraints|Digital Communication
+radar and navigation|Wave propagation~Range measurement concepts~Navigation principles~Measurement interpretation|Electromagnetic Field Theory
+phase.locked loops|Feedback concepts~Phase detection~Loop response~Frequency synthesis|Analog Electronics
+organic electronics|Organic materials~Charge transport~Device structures~Application considerations|Electronic Devices and Circuits
+electromagnetic interference|Electromagnetic coupling~Interference measurement~Compatibility concepts~Design considerations|Electromagnetic Field Theory
+electronics system packaging|Packaging materials~Thermal considerations~Interconnects~Reliability concepts|Electronic Devices and Circuits
+electronics system design|System requirements~Circuit selection~Prototyping~Design evaluation|Analog Electronics
+testing and testability|Test planning~Fault models in circuits~Design for testability~Evaluation methods|Digital Electronics
+electrical and electronics measuring|Measurement accuracy~Instrument principles~Calibration~Uncertainty|Basic Electrical Engineering
+electrical circuits and measurements|Circuit analysis~Instrument use~Measurement uncertainty~Experimental records|Basic Electrical Engineering
+electrical design estimating|Load estimation~Equipment selection~Cost estimation~Design documentation|Electrical Machines
+electrical energy management|Energy accounting~Consumption patterns~Efficiency measures~Audit reporting|Power Systems I
+electrical and hybrid vehicles|Vehicle architectures~Electric drives~Energy storage~Efficiency analysis|Electrical Machines
+battery management|Battery characteristics~State estimation~Cell balancing concepts~Thermal management|Power Electronics
+high voltage engineering|Electric fields~Insulation materials~Voltage measurement~Test methods|Electrical Circuit Analysis
+hvdc transmission|Converter concepts~Transmission models~System performance~Operation principles|Power Systems I
+power plant instrumentation|Measurement systems~Process variables~Control interfaces~Instrument calibration|Control Systems
+power system dynamics|System response~Frequency behaviour~Voltage behaviour~Stability concepts|Power Systems II
+power system planning|Demand forecasting~Reliability measures~Expansion planning~Performance assessment|Power Systems II
+smart grid|Grid modernization~Smart metering~Distributed generation~Demand management|Power Systems I
+distributed generation|Generation technologies~Grid connection concepts~Local demand~System evaluation|Power Systems I
+renewable energy|Solar resources~Wind resources~Energy conversion~System assessment|Thermal Engineering
+wind and solar|Resource estimation~Solar conversion~Wind conversion~System integration|Power Systems I
+grid integration of renewable|Variable generation~Grid connection~Power quality~System planning|Power Systems I
+non.conventional energy|Renewable resources~Energy conversion~Storage concepts~System assessment|Basic Electrical Engineering
+utilization of electrical energy|Electric heating~Lighting principles~Drive applications~Energy efficiency|Basic Electrical Engineering
+digital control|Discrete-time models~Sampling~Controller design~Stability concepts|Control Systems
+robust control|Uncertainty models~System stability~Feedback design~Performance assessment|Control Systems
+robotics|Robot kinematics~Coordinate systems~Motion planning concepts~System integration|Engineering Mechanics
+optimization techniques|Objective functions~Constraints~Search methods~Sensitivity analysis|Engineering Mathematics III
+operation research|Linear programming~Decision models~Queuing concepts~Resource allocation|Engineering Mathematics III
+tribology|Friction~Wear~Lubrication~Surface properties|Material Science
+gas turbine|Thermodynamic cycles~Component performance~Combustion concepts~Efficiency analysis|Thermal Engineering
+thermal lab|Thermal measurements~Energy balance experiments~Equipment performance~Lab reporting|Thermal Engineering
+computer aided engineering|Model preparation~Simulation concepts~Boundary conditions~Result interpretation|Engineering Graphics
+computer aided civil|Engineering drawings~Structural detailing~Dimensioning~Digital drafting|Engineering Graphics
+building information modeling|Building models~Element coordination~Quantity information~Model documentation|Engineering Graphics
+construction management|Project scheduling~Resource planning~Cost estimation~Construction coordination|Building Materials
+concrete laboratory|Workability tests~Strength testing~Mix preparation~Lab reporting|Concrete Technology
+design of hydraulic structures|Hydraulic loads~Structure types~Flow behaviour~Design considerations|Fluid Mechanics
+design of masonry|Masonry properties~Load paths~Wall design concepts~Detailing|Structural Analysis
+prestressed concrete|Prestressing principles~Loss concepts~Member behaviour~Design checks|Reinforced Cement Concrete Design
+rock mechanics|Rock properties~Discontinuities~Foundation behaviour~Stability concepts|Soil Mechanics
+transportation engineering|Transport systems~Traffic studies~Road design~Pavement concepts|Geomatic Engineering
+air and noise pollution|Pollution sources~Air quality concepts~Noise measurement~Environmental controls|Environmental Science
+watershed management|Catchment characteristics~Runoff assessment~Land use~Water conservation|Hydrology
+municipal solid waste|Waste characterization~Collection systems~Treatment options~Resource recovery|Environmental Science
+case studies in civil|Project context~Design decisions~Construction constraints~Performance review|Structural Analysis
+civil engineering wonders|Built infrastructure~Engineering constraints~Historical context~Design evaluation|Engineering Mechanics
+rivers and civilization|River systems~Settlement patterns~Water use~Cultural context|General cultural awareness
+business integration|Design services~Business functions~Project coordination~Value propositions|Design Research Methods
+business strategy|Strategic objectives~Market context~Resource choices~Performance review|Principles of Management
+business environment|Economic conditions~Public policy~Institutional context~Business decisions|Business Economics
+international business|Trade concepts~Market entry~International operations~Cultural context|Business Economics
+international marketing|Market selection~Cross-cultural audiences~Product adaptation~Global promotion|Marketing Management
+brand management|Brand positioning~Identity strategy~Customer perceptions~Brand evaluation|Marketing Management
+marketing research|Research questions~Survey design~Sampling~Market interpretation|Business Statistics
+marketing analytics|Customer metrics~Campaign measurement~Segmentation~Reporting|Business Statistics
+marketing of services|Service characteristics~Customer experience~Service pricing~Communication strategy|Marketing Management
+services marketing|Service characteristics~Customer experience~Service pricing~Communication strategy|Marketing Management
+retail marketing|Retail formats~Merchandising~Customer behaviour~Channel planning|Marketing Management
+personal selling|Sales planning~Customer needs~Presentation skills~Sales performance|Marketing Management
+customer relationship management|Customer segmentation~Relationship strategies~Service processes~Retention measures|Marketing Management
+financial analytics|Financial indicators~Data preparation~Trend analysis~Reporting|Financial Accounting
+financial modelling|Model structure~Cash flow projections~Scenario analysis~Assumptions and review|Financial Management
+financial derivatives|Forward contracts~Futures concepts~Options concepts~Risk and return|Financial Management
+equity derivatives|Futures concepts~Options concepts~Payoff analysis~Risk and return|Financial Management
+behavio[u]?ral finance|Decision biases~Investor behaviour~Market observations~Risk perception|Financial Management
+investment analysis|Risk and return~Asset allocation~Portfolio concepts~Performance evaluation|Financial Management
+banking and insurance laws|Banking regulation~Insurance contracts~Customer rights~Compliance concepts|Business Law
+banking and insurance|Banking operations~Insurance principles~Risk pooling~Financial products|Financial Accounting
+retail banking|Deposit products~Lending concepts~Customer services~Bank operations|Banking and Insurance
+risk management in banking|Credit risk concepts~Market risk concepts~Operational risk~Risk reporting|Banking and Insurance
+accounting in banking|Bank accounts~Insurance accounts~Financial statements~Regulatory reporting|Financial Accounting
+accounting standard|Recognition principles~Measurement concepts~Disclosure~Financial reporting|Financial Accounting
+specialized accounting|Sector-specific accounts~Reporting methods~Accounting adjustments~Statement analysis|Financial Accounting
+corporate governance|Governance structures~Stakeholder responsibilities~Ethical decisions~Reporting practices|Business Law
+corporate tax|Corporate income concepts~Deductions~Tax planning~Reporting obligations|Financial Accounting
+industrial law|Employment relations~Workplace obligations~Dispute mechanisms~Legal context|Business Law
+industrial relations|Employment relationships~Collective bargaining~Dispute resolution~Workplace participation|Human Resource Management
+human resource|Workforce planning~Recruitment~Employee development~Performance management|Principles of Management
+talent acquisition|Workforce needs~Recruitment channels~Selection methods~Onboarding|Human Resource Management
+training and development|Training needs~Learning design~Delivery methods~Evaluation|Human Resource Management
+performance and compensation|Performance measures~Reward structures~Compensation planning~Employee feedback|Human Resource Management
+hr analytics|Workforce data~Turnover measures~Recruitment metrics~Reporting|Business Statistics
+change management|Organizational change~Stakeholder participation~Change planning~Evaluation|Human Resource Management
+cross.cultural management|Cultural contexts~Communication differences~Team coordination~Management practices|Principles of Management
+negotiation skills|Interests and positions~Preparation~Communication~Agreement evaluation|General communication skills
+team building|Group development~Leadership styles~Conflict management~Team reflection|General communication skills
+coaching and mentoring|Development goals~Feedback methods~Mentoring relationships~Progress review|Human Resource Management
+counseling skills for managers|Listening skills~Workplace conversations~Professional boundaries~Referral awareness|Human Resource Management
+managing personal finance|Budgeting~Savings~Credit concepts~Investment planning|Basic arithmetic
+export import|Trade documentation~Shipping terms~Payment methods~Trade procedures|International Business
+enterprise systems|Business processes~Integrated applications~Data flows~Implementation planning|Management Information System
+venture development|Opportunity assessment~Business models~Resource planning~Venture proposals|Principles of Management
+sources of financing|Startup funding~Equity concepts~Debt concepts~Funding decisions|Entrepreneurship
+applied psychology|Psychological perspectives~Everyday applications~Research interpretation~Ethical considerations|Foundations of Psychological Processes
+cultural and indigenous psychology|Cultural contexts~Indigenous perspectives~Identity~Comparative research|Foundations of Psychological Processes
+cognitive psychology|Attention~Memory~Cognitive experiments~Problem solving|Foundations of Psychological Processes
+youth, gender and identity|Identity development~Gender perspectives~Social contexts~Research interpretation|Social Psychology
+design colloquium|Project presentation~Design rationale~Peer feedback~Critical reflection|Graduation Project
+visual research|Observation methods~Reference analysis~Visual evidence~Synthesis|Design Research Methods
+creative coding|Visual algorithms~Variables and repetition~Generative form~Interactive sketches|Introductory programming
+programming 1|Variables and types~Control flow~Functions~Creative applications|General digital literacy
+systems thinking|System boundaries~Relationships~Feedback loops~Design interventions|Design Thinking
+form and function|Form studies~Ergonomics~Material choices~Prototype evaluation|Introductory drawing
+object studies|Observation drawing~Orthographic views~Dimensions~Object representation|Introductory drawing
+sketching|Perspective~Gesture drawing~Visual observation~Scenario representation|Introductory drawing
+visual composition|Balance~Hierarchy~Colour relationships~Layout studies|Introductory drawing
+gesture and anatomy|Gesture drawing~Proportion~Anatomical landmarks~Movement studies|Introductory drawing
+biophilic design|Natural patterns~Environmental context~Material selection~Human well-being|Design Thinking
+physical computation|Sensors and outputs~Interactive prototypes~Input processing~Physical testing|Introductory programming
+retail.*exhibition design|Spatial planning~Visitor movement~Display systems~Visual identity|Elements and Principles of Design
+campaign and advertising|Audience research~Campaign concepts~Media choices~Visual messaging|Branding and Identity Systems
+digital media design|Media formats~Visual composition~Interaction patterns~Production workflows|Elements and Principles of Design
+interaction design|Interaction models~User journeys~Prototypes~Usability evaluation|Design Thinking
+portfolio|Project selection~Case study structure~Visual presentation~Reflective writing|Design Research Methods
+industrial internship|Workplace orientation~Professional practice~Progress documentation~Reflective reporting|Relevant programme coursework
+regional cuisine|Regional ingredients~Cooking traditions~Menu planning~Presentation|Food Production Foundation
+international cuisine|Cuisine traditions~Ingredient selection~Preparation methods~Presentation|Food Production Foundation
+hotel engineering|Building services~Facility operations~Maintenance planning~Energy use|Introduction to Hospitality
+hotel sales|Guest markets~Sales planning~Distribution channels~Performance measures|Principles of Management
+food and beverage management|Service planning~Menu management~Cost control~Guest experience|Food and Beverage Service Foundation
+travel agency|Travel products~Itinerary planning~Reservations~Agency operations|Introduction to Tourism
+home stay|Local hospitality~Business planning~Guest experience~Sustainable operations|Introduction to Tourism
+mice tourism|Meetings and events~Venue planning~Delegate services~Event evaluation|Introduction to Tourism
+industry exposure|Department operations~Workplace procedures~Service standards~Training records|Relevant hospitality foundation courses
+foreign language|Everyday expressions~Professional vocabulary~Listening practice~Spoken interaction|General language proficiency
+public speaking|Speech planning~Audience awareness~Delivery techniques~Feedback|General communication skills
+creative writing|Narrative structure~Character development~Drafting~Revision|General language proficiency
+technical writing|Document structure~Technical explanations~Evidence presentation~Editing|General communication skills
+academic writing|Argument structure~Source use~Academic style~Revision|General language proficiency
+professional ethics|Professional responsibilities~Ethical reasoning~Stakeholder interests~Case discussion|General social awareness
+urban planning|Land use~Transport needs~Public space~Planning processes|Geomatic Engineering
+
+# Suggested study focus and preparation. These are editorial summaries, not official prerequisites.
+# title pattern | study topics separated by ~ | recommended preparation
+mathematics.?[ -]*(iii|3)|Differential equations~Laplace transforms~Vector calculus~Complex variables|Engineering Mathematics II
+mathematics.?[ -]*(ii|2)|Integral calculus~Multivariable functions~Differential equations~Series methods|Engineering Mathematics I
+mathematics|Limits and continuity~Differentiation~Matrices and determinants~Series and applications|Senior secondary mathematics
+engineering physics|Wave optics~Quantum principles~Semiconductor physics~Electromagnetic theory|Senior secondary physics
+physics lab|Measurement uncertainty~Optical experiments~Electrical measurements~Laboratory reporting|Engineering Physics
+engineering chemistry|Atomic and molecular structure~Electrochemistry~Materials chemistry~Water treatment|Senior secondary chemistry
+chemistry lab|Solution preparation~Titration methods~Instrument readings~Experimental records|Engineering Chemistry
+electrical engineering lab|Circuit measurements~Network laws~AC circuit behaviour~Laboratory records|Basic Electrical Engineering
+basic electrical engineering|DC circuits~AC fundamentals~Magnetic circuits~Electrical machines|Senior secondary physics
+basic electronics engineering lab|Diode characteristics~Transistor circuits~Waveform measurements~Circuit assembly|Basic Electronics Engineering
+basic electronics engineering|Semiconductor devices~Diodes and applications~Transistor fundamentals~Basic digital circuits|Basic Electrical Engineering
+engineering graphics|Engineering projections~Sectional views~Dimensioning~Computer-aided drawing|Spatial geometry
+basic civil.*lab|Building materials~Surveying measurements~Construction drawings~Laboratory documentation|Engineering Graphics
+workshop and manufacturing|Workshop practice~Joining processes~Machining fundamentals~Manufacturing measurement|Basic engineering drawing
+fundamental.*computer.*programming|Computer architecture basics~Algorithms and flowcharts~Variables and control flow~Functions and arrays|Senior secondary mathematics
+programming for problem solving|Problem decomposition~Control structures~Arrays and functions~Program testing|Fundamentals of Computer and Programming
+computer lab.?[ -]*ii|Structured programming practice~Array processing~Debugging exercises~Program documentation|Computer Lab I
+computer lab.?[ -]*i\b|Algorithm exercises~Programming constructs~Functions~Practical records|Introductory programming concepts
+data structures lab|Array and list exercises~Stack and queue implementation~Tree traversal~Performance observations|Data Structures with C
+data structures|Lists and arrays~Stacks and queues~Trees and graphs~Complexity analysis|Programming for Problem Solving
+object oriented programming|Classes and objects~Inheritance~Polymorphism~Exception handling|Introductory programming
+oop.*lab|Class-based exercises~Inheritance and polymorphism~File handling~Program testing|Object Oriented Programming
+programming in java|Java language fundamentals~Object-oriented design~Collections~Exception handling|Introductory programming
+java.*lab|Class design exercises~Collections practice~Exception handling~Application testing|Programming in Java
+python|Python data types~Functions and modules~Data processing~Testing small programs|Introductory programming
+logic design|Boolean algebra~Combinational circuits~Sequential logic~Computer organization|Basic Electronics Engineering
+discrete structures|Sets and relations~Propositional logic~Combinatorics~Graph structures|Senior secondary mathematics
+design and analysis of algorithms|Asymptotic analysis~Divide and conquer~Dynamic programming~Graph algorithms|Data Structures with C
+finite automata|Finite state machines~Regular languages~Context-free grammars~Language classification|Discrete Structures
+microprocessor.*lab|Instruction execution~Register observations~Input and output interfaces~Lab documentation|Microprocessors
+microprocessor|Processor architecture~Instruction sets~Memory interfacing~Input and output|Digital Electronics
+system software|Assemblers~Linkers and loaders~Macro processing~System utilities|Computer Organization
+operating systems lab|Process exercises~Memory observations~File system exercises~Scheduling experiments|Operating Systems
+operating systems|Processes and threads~Scheduling~Memory management~File systems|Computer Organization
+database management|Relational modelling~SQL queries~Normalization~Transactions|Introductory programming
+dbms lab|Relational schemas~SQL queries~Normalization exercises~Transaction examples|Database Management Systems
+compiler design|Lexical analysis~Parsing~Intermediate representations~Code generation|Finite Automata and Formal Languages
+software engineering|Requirements analysis~Software design~Testing approaches~Project estimation|Object Oriented Programming
+full stack web|HTML and CSS~Browser programming~Server-side applications~Data persistence|Introductory programming
+web development lab|Interface implementation~Application routing~Data integration~Functional testing|Full Stack Web Development
+computer architecture|Processor organization~Memory hierarchy~Instruction pipelines~Performance measures|Logic Design and Computer Organization
+computer vision|Image representation~Feature extraction~Image classification~Evaluation measures|Linear algebra and programming
+machine learning|Supervised learning~Unsupervised learning~Model evaluation~Feature preparation|Probability and programming
+deep learning|Neural network layers~Training and validation~Convolutional models~Model evaluation|Machine Learning
+artificial intelligence|Search methods~Knowledge representation~Learning models~Evaluation of intelligent systems|Discrete mathematics and programming
+generative ai|Generative model concepts~Prompt design~Output evaluation~Responsible use|Machine Learning
+mobile applications|Application lifecycle~Interface layouts~Local data handling~Application testing|Object Oriented Programming
+distributed systems|Distributed computation~Coordination~Replication~Failure models|Operating Systems
+cloud computing|Service models~Virtualization~Resource management~Deployment models|Operating Systems
+big data|Data ingestion~Distributed processing~Storage models~Data visualization|Database Management Systems
+business intelligence|Data preparation~Business metrics~Dashboard design~Reporting|Database Management Systems
+pattern recognition|Feature representations~Classification~Clustering~Evaluation methods|Probability and linear algebra
+game theory|Strategic games~Nash equilibrium~Mixed strategies~Applications of game theory|Discrete mathematics
+software engineering|Requirements analysis~Software design~Testing approaches~Project estimation|Introductory programming
+electronic devices|Semiconductor characteristics~Diode operation~Transistor models~Circuit response|Basic Electronics Engineering
+digital electronics|Logic gates~Combinational design~Flip-flops~Sequential circuits|Basic Electronics Engineering
+networks analysis|Network theorems~Transient response~Frequency response~Circuit synthesis|Basic Electrical Engineering
+signals and systems|Signal classification~Convolution~Fourier analysis~System response|Engineering Mathematics II
+probability|Random variables~Probability distributions~Expectation and variance~Statistical inference|Engineering Mathematics I
+communication systems|Signal modulation~Transmission models~Receiver principles~Communication performance|Signals and Systems
+analog integrated circuits|Amplifier configurations~Current mirrors~Frequency response~Integrated circuit design|Electronic Devices and Circuits
+electromagnetic field|Electric fields~Magnetic fields~Maxwell equations~Wave propagation|Engineering Mathematics III
+digital signal processing|Discrete-time signals~Digital filters~Discrete Fourier transform~Signal analysis|Signals and Systems
+microcontroller.*embedded|Microcontroller architecture~Peripheral interfaces~Embedded programming~System integration|Microprocessors
+antenna and wave|Antenna parameters~Radiation patterns~Wave propagation~Link fundamentals|Electromagnetic Field Theory
+wireless communication|Wireless channel models~Modulation methods~Propagation effects~Link performance|Communication Systems
+microwave engineering|Waveguides~Transmission lines~Scattering parameters~Microwave measurements|Electromagnetic Field Theory
+vlsi|MOS device principles~CMOS logic~Layout concepts~Design verification|Electronic Devices and Circuits
+electrical circuit analysis|Circuit laws~Network theorems~AC analysis~Transient response|Basic Electrical Engineering
+electrical machines|Transformers~Induction machines~Synchronous machines~Machine characteristics|Basic Electrical Engineering
+power systems|Generation and transmission~Per-unit analysis~Load flow~System operation|Electrical Circuit Analysis
+power electronics|Power semiconductor devices~Rectifiers~DC converters~Inverters|Basic Electronics Engineering
+control systems|System modelling~Feedback response~Stability concepts~Controller design|Engineering Mathematics III
+electrical drives|Motor characteristics~Drive selection~Speed control~Drive performance|Electrical Machines
+power system protection|Fault analysis concepts~Protection coordination~Relay characteristics~System reliability|Power Systems I
+material science|Material structure~Mechanical properties~Phase behaviour~Material selection|Engineering Physics
+engineering mechanics|Force systems~Equilibrium~Kinematics~Dynamics|Senior secondary physics
+thermal engineering|Thermodynamic properties~First law analysis~Second law concepts~Thermal cycles|Engineering Physics
+production technology|Casting~Forming processes~Machining~Process selection|Engineering Mechanics
+computer aided machine drawing|Orthographic views~Assembly drawings~Dimensioning~CAD modelling|Engineering Graphics
+mechanics of materials|Stress and strain~Bending~Torsion~Deflection|Engineering Mechanics
+mechanics of solids|Stress and strain~Elastic behaviour~Bending~Torsion|Engineering Mechanics
+fluid mechanics|Fluid properties~Continuity~Momentum balance~Flow measurement|Engineering Mathematics II
+industrial automation|Automation components~Control sequences~Sensors and actuators~System integration|Engineering Mechanics
+industrial engineering|Work study~Production planning~Quality methods~Operations analysis|Engineering Mathematics
+heat transfer|Conduction~Convection~Radiation~Thermal design|Thermal Engineering
+design of machine elements|Failure criteria~Shaft design~Bearing selection~Mechanical joints|Mechanics of Materials
+theory of machines|Mechanism kinematics~Cam motion~Gear trains~Dynamic analysis|Engineering Mechanics
+automotive technologies|Vehicle systems~Power transmission~Engine principles~Vehicle performance|Thermal Engineering
+measurement and metrology|Measurement systems~Calibration~Tolerance analysis~Surface measurement|Engineering Mechanics
+mechanical vibrations|Single degree systems~Damping~Forced vibration~Frequency response|Engineering Mathematics III
+heating ventilation|Thermal comfort~Air conditioning cycles~Ventilation design~Energy calculations|Heat Transfer
+manufacturing|Process selection~Production planning~Quality control~Manufacturing systems|Engineering Mechanics
+finite element|Element formulation~Mesh concepts~Boundary conditions~Result interpretation|Engineering Mathematics III
+computational fluid dynamics|Flow equations~Discretization concepts~Mesh quality~Result interpretation|Fluid Mechanics
+power plant engineering|Steam plants~Gas turbine plants~Renewable generation~Plant efficiency|Thermal Engineering
+geomatic|Survey measurements~Coordinate systems~Levelling~Spatial data|Engineering Mathematics
+building materials|Material properties~Construction equipment~Material testing~Selection criteria|Engineering Chemistry
+hydraulics|Fluid flow~Hydraulic machines~Head losses~Performance measurement|Fluid Mechanics
+structural analysis|Structural idealization~Reactions and forces~Deflection methods~Indeterminate structures|Mechanics of Solids
+soil mechanics|Soil properties~Permeability~Effective stress~Shear strength|Engineering Geology
+concrete technology|Concrete constituents~Mix design~Workability~Strength testing|Building Materials
+reinforced cement concrete|Limit state concepts~Flexural design~Shear design~Detailing principles|Structural Analysis
+geotechnical|Soil investigation~Foundation types~Bearing capacity~Settlement|Soil Mechanics
+hydrology|Rainfall analysis~Runoff estimation~Hydrographs~Irrigation requirements|Fluid Mechanics
+water and wastewater|Water supply systems~Treatment processes~Wastewater collection~Treatment planning|Fluid Mechanics
+construction planning|Project scheduling~Resource planning~Cost estimation~Construction coordination|Building Materials
+estimation and costing|Quantity measurement~Rate analysis~Bills of quantities~Cost reporting|Construction drawings
+highway|Road alignment~Pavement materials~Traffic studies~Highway design|Geomatic Engineering
+steel structures|Steel properties~Member behaviour~Connections~Structural design checks|Structural Analysis
+earthquake resistant|Ground motion concepts~Structural response~Ductile detailing~Design principles|Structural Analysis
+remote sensing|Image interpretation~Spatial resolution~Spectral information~Mapping applications|Geomatic Engineering
+geographic information|Spatial data models~Coordinate systems~Map analysis~Geospatial applications|Geomatic Engineering
+bridge engineering|Bridge types~Load effects~Structural components~Design considerations|Structural Analysis
+tunnel engineering|Ground investigation~Excavation methods~Tunnel support~Construction planning|Geotechnical Engineering
+financial accounting|Accounting principles~Journal and ledger~Trial balance~Financial statements|Basic arithmetic
+management accounting|Cost behaviour~Budgeting~Variance analysis~Decision support|Financial Accounting
+corporate accounting|Company accounts~Share capital~Financial statements~Accounting adjustments|Financial Accounting
+cost accounting|Cost classification~Cost sheets~Job and process costing~Cost control|Financial Accounting
+computerized accounting|Digital ledgers~Voucher entry~Account reconciliation~Financial reporting|Financial Accounting
+business mathematics|Percentages and ratios~Interest calculations~Matrices~Business applications|Senior secondary mathematics
+business statistics|Descriptive statistics~Probability~Correlation~Regression|Business Mathematics
+micro economics|Demand and supply~Elasticity~Consumer behaviour~Market structures|Introductory economics
+macro economics|National income~Inflation~Monetary policy~Economic growth|Micro Economics
+business economics|Demand analysis~Production costs~Market structures~Business decisions|Introductory economics
+principles and practices of management|Planning~Organizing~Leading~Controlling|Introductory business concepts
+human resource management|Workforce planning~Recruitment~Performance management~Employee development|Principles and Practices of Management
+human behavio[u]?r and organization|Individual differences~Group behaviour~Motivation~Organizational culture|Introductory management
+marketing management|Market segmentation~Consumer behaviour~Product strategy~Promotion planning|Principles and Practices of Management
+consumer behaviour|Purchase decisions~Motivation~Consumer perception~Market research|Marketing Management
+financial management|Time value of money~Capital budgeting~Financing decisions~Working capital|Financial Accounting
+business law|Contract principles~Business obligations~Commercial transactions~Legal remedies|Introductory business concepts
+corporate.*law|Corporate structures~Governance duties~Company procedures~Regulatory compliance|Business Law
+business research|Research questions~Study design~Data collection~Interpretation of findings|Business Statistics
+research methodology|Research design~Literature review~Sampling methods~Research reporting|Introductory statistics
+research tools|Literature search~Data organization~Research documentation~Presentation of findings|Introductory research concepts
+strategic management|Environmental analysis~Competitive strategy~Strategy implementation~Performance evaluation|Principles and Practices of Management
+project management|Project scope~Scheduling~Resource allocation~Progress monitoring|Principles and Practices of Management
+logistics|Supply chain structure~Inventory planning~Transportation~Distribution performance|Principles and Practices of Management
+entrepreneurship|Opportunity identification~Business models~Venture planning~Resource estimation|Introductory management
+business taxation|Taxable income concepts~Corporate taxation~Tax planning principles~Reporting obligations|Financial Accounting
+income tax|Income classification~Tax computation concepts~Deductions~Return preparation|Financial Accounting
+gst laws|Supply and taxation~Input tax credit concepts~Registration concepts~Return filing principles|Financial Accounting
+digital marketing|Digital channels~Audience research~Campaign planning~Performance measures|Marketing Management
+fintech|Digital financial services~Payment models~Financial data analysis~Regulatory context|Financial Accounting
+management information|Information flows~Business processes~Reporting systems~Decision support|Principles of Management
+business communication|Professional correspondence~Presentation planning~Audience analysis~Workplace communication|General language proficiency
+professional communication|Professional writing~Oral presentations~Listening skills~Workplace correspondence|General language proficiency
+communication|Communication models~Audience awareness~Written expression~Presentation skills|General language proficiency
+psychological processes|Attention and perception~Learning~Memory~Motivation and emotion|Introductory psychology
+indian psychology|Indian psychological traditions~Conceptions of self~Well-being perspectives~Comparative approaches|Introductory psychology
+biopsychology|Nervous system organization~Neural communication~Brain and behaviour~Biological influences|Foundations of Psychological Processes
+developmental psychology|Lifespan development~Cognitive development~Social development~Developmental contexts|Foundations of Psychological Processes
+community psychology|Community well-being~Prevention approaches~Participation~Social contexts|Foundations of Psychological Processes
+social psychology|Social perception~Attitudes~Group processes~Interpersonal influence|Foundations of Psychological Processes
+positive psychology|Well-being~Strengths~Resilience~Positive interventions|Foundations of Psychological Processes
+psychological disorders|Classification concepts~Psychological explanations~Assessment principles~Ethical practice|Foundations of Psychological Processes
+psychology of individual differences|Personality differences~Individual variation~Assessment concepts~Contextual influences|Foundations of Psychological Processes
+statistical methods for psychological|Descriptive statistics~Sampling~Correlation~Hypothesis testing|Elementary statistics
+experimental methodology|Experimental design~Variables and controls~Measurement~Elementary statistics|Foundations of Psychological Processes
+counseling psychology|Counselling relationships~Listening approaches~Ethical boundaries~Case formulation concepts|Foundations of Psychological Processes
+personality|Personality theories~Individual differences~Assessment concepts~Personality development|Foundations of Psychological Processes
+health psychology|Health behaviour~Stress and coping~Social influences on health~Well-being research|Foundations of Psychological Processes
+psychological testing|Reliability~Validity~Norms and interpretation~Ethical assessment|Statistical Methods for Psychological Research
+rehabilitation psychology|Adjustment and adaptation~Participation~Psychosocial support~Ethical considerations|Foundations of Psychological Processes
+organizational behaviour|Workplace motivation~Group dynamics~Leadership~Organizational culture|Foundations of Psychological Processes
+design thinking|Empathy research~Problem definition~Idea generation~Prototyping and evaluation|Observation and communication skills
+visualisation and representation|Visual observation~Composition~Perspective drawing~Representation techniques|Introductory drawing
+elements and principles of design|Form and colour~Visual balance~Contrast and hierarchy~Composition|Introductory drawing
+materials and processes|Material properties~Fabrication methods~Material selection~Process experimentation|Visualisation and Representation
+typography|Letterforms~Type hierarchy~Spacing and composition~Publication applications|Elements and Principles of Design
+animation|Timing and motion~Visual storytelling~Keyframes~Production workflow|Visual composition
+branding|Brand identity~Visual systems~Identity applications~Brand guidelines|Elements and Principles of Design
+digital.*interface|Interface composition~Visual hierarchy~Interaction patterns~Prototype evaluation|Elements and Principles of Design
+information design|Information hierarchy~Visual encoding~Diagram design~Audience interpretation|Elements and Principles of Design
+publication|Editorial structure~Grid systems~Typography~Production preparation|Visual composition
+design research|Research questions~Observation methods~Synthesis of findings~Design opportunities|Design Thinking Methods
+storytelling|Narrative structure~Character and setting~Storyboarding~Visual sequencing|Visual composition
+strategic design|Design research~Stakeholder needs~Strategic planning~Design evaluation|Design Research Methods
+food production|Kitchen organization~Ingredient preparation~Cooking methods~Food hygiene|Introductory hospitality concepts
+food & beverage service|Service organization~Table settings~Menu knowledge~Guest service|Introductory hospitality concepts
+food and beverage service|Service organization~Table settings~Menu knowledge~Guest service|Introductory hospitality concepts
+front office|Guest reservations~Arrival and departure~Room allocation~Front office records|Introduction to Room Division
+accommodation|Housekeeping organization~Room preparation~Linen management~Quality checks|Introduction to Room Division
+room division|Front office functions~Housekeeping~Guest cycle~Room coordination|Introduction to hospitality
+hotel accounting|Hotel revenue~Expense records~Cost allocation~Financial reporting|Basic accounting
+nutrition|Nutrients~Diet planning~Food groups~Menu balance|Introductory food science
+tourism|Tourism systems~Destination planning~Visitor services~Sustainable practices|Introduction to Tourism
+hotel strategic management|Hotel market analysis~Strategic planning~Operations coordination~Performance review|Principles of Management
+kitchen store|Inventory records~Purchasing~Storage practices~Stock rotation|Food Production Foundation
+food commodities|Food groups~Ingredient properties~Quality indicators~Storage principles|Food Production Foundation
+food and beverage control|Cost calculation~Inventory management~Menu costing~Revenue monitoring|Hotel Accounting
+environmental science|Ecosystems~Resource use~Pollution concepts~Sustainability|Senior secondary science
+disaster management|Hazard identification~Preparedness~Response coordination~Recovery planning|General social awareness
+constitution of india|Constitutional framework~Fundamental rights~Duties~Institutional roles|General civic awareness
+human values|Ethical reflection~Interpersonal relationships~Social responsibility~Professional conduct|General social awareness
+indian knowledge system|Historical context~Knowledge traditions~Interdisciplinary perspectives~Contemporary applications|General cultural awareness
+career skills|Professional communication~Interview preparation~Teamwork~Career planning|General communication skills
+general proficiency|Participation records~Reflective practice~Team contribution~Presentation of achievements|General academic skills
+healthy living|Physical fitness~Balanced habits~Well-being~Activity planning|General health awareness
+internship|Workplace orientation~Applied learning~Progress documentation~Reflective reporting|Relevant programme coursework
+project|Problem definition~Planning and execution~Evaluation~Project reporting|Relevant programme coursework
+seminar|Topic selection~Literature review~Presentation preparation~Discussion|Relevant programme coursework
+elective|Course selection~Department offering list~Chosen subject syllabus~Assessment requirements|Programme requirements for the chosen option
+minor stream|Minor stream selection~Discipline-specific foundations~Chosen subject syllabus~Assessment requirements|Requirements of the selected minor

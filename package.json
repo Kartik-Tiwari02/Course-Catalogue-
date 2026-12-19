@@ -1,0 +1,13 @@
+{
+  "name": "graphic-era-course-catalogue",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static Graphic Era course catalogue",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node test_catalogue.cjs"
+  }
+}

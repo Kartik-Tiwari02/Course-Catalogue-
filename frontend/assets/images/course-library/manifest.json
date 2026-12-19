@@ -1,0 +1,698 @@
+[
+  {
+    "file": "assets/images/course-library/course-001.webp",
+    "title": "B.Tech in Aerospace Engineering",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69c52c840546a-1774529668.webp",
+    "page": "https://geu.ac.in/course/btech-in-aerospace-engineering",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-002.webp",
+    "title": "B.Sc. (Honours) Agriculture",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6a195ec5460cc-1780047557.webp",
+    "page": "https://geu.ac.in/course/bsc-hons-agriculture",
+    "width": 1404,
+    "height": 718
+  },
+  {
+    "file": "assets/images/course-library/course-003.webp",
+    "title": "B.Sc (Hons.) Biotechnology",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d62f3ce5858-1775644476.webp",
+    "page": "https://geu.ac.in/course/bsc-hons-biotechnology",
+    "width": 1920,
+    "height": 544
+  },
+  {
+    "file": "assets/images/course-library/course-004.webp",
+    "title": "B.Sc Forensic Science",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d62e87634aa-1775644295.webp",
+    "page": "https://geu.ac.in/course/bsc-forensic-science",
+    "width": 1920,
+    "height": 544
+  },
+  {
+    "file": "assets/images/course-library/course-005.webp",
+    "title": "B. Tech Biotechnology",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d37d051f239-1775467781.webp",
+    "page": "https://geu.ac.in/course/b-tech-biotechnology",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-006.webp",
+    "title": "BBA (Hons.) E-commerce and Digital Marketing",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69c541bd83fb7-1774535101.webp",
+    "page": "https://geu.ac.in/course/bba-ecommerce-and-digital-marketing-hons",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-007.webp",
+    "title": "BBA International Finance and Accounting with ACCA",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69c5436743bae-1774535527.webp",
+    "page": "https://geu.ac.in/course/bba-international-finance-and-accounting-with-acca",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-008.webp",
+    "title": "BBA in Aviation Management",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69c54318b8662-1774535448.webp",
+    "page": "https://geu.ac.in/course/bba-in-aviation-management",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-009.webp",
+    "title": "BBA in Hospital Administration",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69c542e587ca5-1774535397.webp",
+    "page": "https://geu.ac.in/course/bba-hospital-administration",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-010.webp",
+    "title": "BBA with Business Analytics (Industry Partner Grant Thornton)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69de28b660037-1776167094.webp",
+    "page": "https://geu.ac.in/course/bba-with-business-analytics-industry-partner-grant-thornton",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-011.webp",
+    "title": "BBA with Specialization in Financial Technology (Fin Tech) - (In knowledge partnership with EY India)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6a1fcc01db174-1780468737.webp",
+    "page": "https://geu.ac.in/course/bba-financial-technology-fintech-knowledge-partnership-ey-india",
+    "width": 1920,
+    "height": 544
+  },
+  {
+    "file": "assets/images/course-library/course-012.webp",
+    "title": "BBA with specialization in AI&DS",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69c541479d7ed-1774534983.webp",
+    "page": "https://geu.ac.in/course/bba-in-artificial-intelligence-and-data-science",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-013.webp",
+    "title": "B. Tech. in Civil Engineering for working professionals",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d381f62849a-1775469046.webp",
+    "page": "https://geu.ac.in/course/btech-in-civil-engineering-for-working-professionals",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-014.webp",
+    "title": "B.Com  (Hons.) with Certified Public Accountant",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69de2669d1aca-1776166505.webp",
+    "page": "https://geu.ac.in/course/bcom-hons-with-certified-public-accountant",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-015.webp",
+    "title": "B.Com (Hons.) Banking and Finance",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69c53d8d5643e-1774534029.webp",
+    "page": "https://geu.ac.in/course/bcom-hons-banking-and-finance",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-016.webp",
+    "title": "B.Sc. (Hons.) Computer Science",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d642f866d11-1775649528.webp",
+    "page": "https://geu.ac.in/course/bsc-hons-computer-science",
+    "width": 1920,
+    "height": 544
+  },
+  {
+    "file": "assets/images/course-library/course-017.webp",
+    "title": "B.Sc. (Hons.) IT",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69eb030b1f8a3-1777009419.webp",
+    "page": "https://geu.ac.in/course/bsc-hons-it",
+    "width": 1920,
+    "height": 544
+  },
+  {
+    "file": "assets/images/course-library/course-018.webp",
+    "title": "BCA (Cyber Security)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d640d5bb45f-1775648981.webp",
+    "page": "https://geu.ac.in/course/bca-in-cyber-security",
+    "width": 1920,
+    "height": 544
+  },
+  {
+    "file": "assets/images/course-library/course-019.webp",
+    "title": "Bachelor of Computer Applications (BCA)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d61cad769d2-1775639725.webp",
+    "page": "https://geu.ac.in/course/bachelor-of-computer-applications",
+    "width": 1920,
+    "height": 544
+  },
+  {
+    "file": "assets/images/course-library/course-020.webp",
+    "title": "Bachelor of Science in Information Technology",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d641dc7a874-1775649244.webp",
+    "page": "https://geu.ac.in/course/bsc-information-technology",
+    "width": 1920,
+    "height": 544
+  },
+  {
+    "file": "assets/images/course-library/course-021.webp",
+    "title": "B.Tech Computer Science and Engineering (Artificial Intelligence and Data Science/ Artificial Intelligence and Machine Learning/ Cybersecurity)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69eb031fdedfe-1777009439.webp",
+    "page": "https://geu.ac.in/course/btech-computer-science-and-engineering-artificial-intelligence-and-data-science-artificial-intelligence-and-machine-learning-cybersecurity",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-022.webp",
+    "title": "B.Tech Computer Science and Engineering(Internet of Things)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69f34a993ded3-1777552025.webp",
+    "page": "https://geu.ac.in/course/btech-computer-science-and-engineering-internet-of-things",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-023.webp",
+    "title": "B.Tech in Electrical and Computer Engineering",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d384f2d5fff-1775469810.webp",
+    "page": "https://geu.ac.in/course/btech-in-electrical-and-computer-engineering",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-024.webp",
+    "title": "B. Tech in Electronics Engineering (VLSI Design and Technology)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69c529594afe2-1774528857.webp",
+    "page": "https://geu.ac.in/course/b-tech-in-electronics-engineering-vlsi-design-and-technology",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-025.webp",
+    "title": "B.Sc (Hons.) Food Technology",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d38bc85243d-1775471560.webp",
+    "page": "https://geu.ac.in/course/bsc-hons-food-technology",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-026.webp",
+    "title": "B.Sc (Hons.) Nutrition and Dietetics",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d38be66007f-1775471590.webp",
+    "page": "https://geu.ac.in/course/bsc-hons-nutrition-and-dietetics",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-027.webp",
+    "title": "Bachelor of Science (B.Sc.) in Hotel Management",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69c5334178f79-1774531393.webp",
+    "page": "https://geu.ac.in/course/bachelor-of-science-bsc-in-hotel-management",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-028.webp",
+    "title": "B.A. (Hons.) Economics",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69e8bf8a732f3-1776861066.webp",
+    "page": "https://geu.ac.in/course/ba-economics-hons",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-029.webp",
+    "title": "B.A. (Hons.) English",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69e8bf0744e89-1776860935.webp",
+    "page": "https://geu.ac.in/course/ba-english-hons",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-030.webp",
+    "title": "B.A. (Hons.) Political Science",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69e8c32bace24-1776861995.webp",
+    "page": "https://geu.ac.in/course/ba-political-science-hons",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-031.webp",
+    "title": "B.A. (Hons.) Political Science with Research",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69e8bf6d64965-1776861037.webp",
+    "page": "https://geu.ac.in/course/ba-political-science-hons-with-research",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-032.webp",
+    "title": "B.A. (Hons.) Psychology",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69e8c351dde6a-1776862033.webp",
+    "page": "https://geu.ac.in/course/ba-psychology-hons",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-033.webp",
+    "title": "B.A. (Hons.) Sociology",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69e8c38693ed5-1776862086.webp",
+    "page": "https://geu.ac.in/course/ba-sociology-hons",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-034.webp",
+    "title": "B.Sc. (Hons.) Clinical Psychology",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69e8bf2ee282d-1776860974.webp",
+    "page": "https://geu.ac.in/course/bsc-clinical-psychology-hons",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-035.webp",
+    "title": "Bachelor of Arts",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69e8bf517932b-1776861009.webp",
+    "page": "https://geu.ac.in/course/bachelor-of-arts",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-036.webp",
+    "title": "B.A. LL.B. (Hons.)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69c5344a23565-1774531658.webp",
+    "page": "https://geu.ac.in/course/ba-llb-hons",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-037.webp",
+    "title": "B.Tech Mechanical Engineering for Working Professionals",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69ea0af04b396-1776945904.webp",
+    "page": "https://geu.ac.in/course/btech-mechanical-engineering-for-working-professionals",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-038.webp",
+    "title": "B.Tech. Mechanical Engineering",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69c530207bf3b-1774530592.webp",
+    "page": "https://geu.ac.in/course/btech-in-mechanical-engineering",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-039.webp",
+    "title": "B.Sc. (Hons.) Microbiology",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d3973f32fbc-1775474495.webp",
+    "page": "https://geu.ac.in/course/bsc-hons-microbiology",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-040.webp",
+    "title": "B.Sc Nursing",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d3986674427-1775474790.webp",
+    "page": "https://geu.ac.in/course/bsc-nursing",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-041.webp",
+    "title": "B.Sc. Operation Theatre (BOTT)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d39a1e44d2a-1775475230.webp",
+    "page": "https://geu.ac.in/course/bsc-operation-theatre",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-042.webp",
+    "title": "Bachelor of Medical Laboratory Technology (BMLT)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d39a787d7c0-1775475320.webp",
+    "page": "https://geu.ac.in/course/bachelor-of-medical-laboratory-technology-bmlt",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-043.webp",
+    "title": "Bachelor of Medical Radiology and Imaging Technology (BMRIT)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d39a43434c6-1775475267.webp",
+    "page": "https://geu.ac.in/course/bmrit-bachelor-in-medical-radio-imaging-technology",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-044.webp",
+    "title": "Bachelor of Physiotherapy (BPT)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d623ddde879-1775641565.webp",
+    "page": "https://geu.ac.in/course/bpt-bachelors-in-physiotherapy",
+    "width": 1920,
+    "height": 544
+  },
+  {
+    "file": "assets/images/course-library/course-045.webp",
+    "title": "B.Sc (Hons.) in Geology",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69c52dbfc8424-1774529983.webp",
+    "page": "https://geu.ac.in/course/bsc-hons-in-geology",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-046.webp",
+    "title": "B.Des. (Animation and Game Design)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6b224c292ab10-1797409833.webp",
+    "page": "https://geu.ac.in/course/bdes-animation-and-game-design",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-047.webp",
+    "title": "B.Des. (Fashion Apparel and Textile Design)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6b224c906e255-1797409936.webp",
+    "page": "https://geu.ac.in/course/b-des-fashion-apparel-and-textile-design",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-048.webp",
+    "title": "B.Des. (Graphic and Visual Communication Design)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6b224cc379177-1797409987.webp",
+    "page": "https://geu.ac.in/course/bdes-graphic-and-visual-communication-design",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-049.webp",
+    "title": "B.Des. (Industrial Product Design)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6b224d1d38d87-1797410077.webp",
+    "page": "https://geu.ac.in/course/bdes-industrial-product-design",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-050.webp",
+    "title": "B.Des. (Interior and  Spatial Experience Design)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6b1ba52c541dc-1796973868.webp",
+    "page": "https://geu.ac.in/course/bdes-interior-and-spatial-experience-design",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-051.webp",
+    "title": "B.Des. (User Experience and Interaction Design)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6b1ba65b18d4f-1796974171.webp",
+    "page": "https://geu.ac.in/course/bdes-user-experience-and-interaction-design",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-052.webp",
+    "title": "B.Sc. (Hons.) in Design (Fashion Apparel and Accessory Design)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6b224df546040-1797410293.webp",
+    "page": "https://geu.ac.in/course/bsc-hons-in-design-fashion-apparel-and-accessory-design",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-053.webp",
+    "title": "B.Sc. (Hons.) in Design (Game Design)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6b224e56d43e6-1797410390.webp",
+    "page": "https://geu.ac.in/course/bsc-hons-in-design-game-design",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-054.webp",
+    "title": "B.Sc. / B.Sc. (Hons.) Animation and VFX Design",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d3a0f4757eb-1775476980.webp",
+    "page": "https://geu.ac.in/course/bsc-hons-animation-and-vfx-design",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-055.webp",
+    "title": "M.Sc Bioinformatics",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d73795bfee6-1775712149.webp",
+    "page": "https://geu.ac.in/course/msc-bioinformatics",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-056.webp",
+    "title": "M.Sc Biotechnology",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69eb03b5b8b87-1777009589.webp",
+    "page": "https://geu.ac.in/course/msc-biotechnology",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-057.webp",
+    "title": "M.Sc in Forensic Science",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d61cef61538-1775639791.webp",
+    "page": "https://geu.ac.in/course/msc-in-forensic-science",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-058.webp",
+    "title": "M.Tech in Biotechnology",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d37d2cc236c-1775467820.webp",
+    "page": "https://geu.ac.in/course/mtech-in-biotechnology",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-059.webp",
+    "title": "M.Sc. Chemistry (Specialization: Inorganic Chemistry, Organic Chemistry)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d74ab710dc9-1775717047.webp",
+    "page": "https://geu.ac.in/course/msc-chemistry-specialization-inorganic-chemistry-organic-chemistry",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-060.webp",
+    "title": "M.Tech in Structural Engineering",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d3821c8b2e8-1775469084.webp",
+    "page": "https://geu.ac.in/course/mtech-in-structural-engineering",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-061.webp",
+    "title": "M.Tech in Structural Engineering for Working Professionals",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69df14de09fdf-1776227550.webp",
+    "page": "https://geu.ac.in/course/mtech-in-structural-engineering-for-working-professionals",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-062.webp",
+    "title": "M.Com",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69de281bd9b10-1776166939.webp",
+    "page": "https://geu.ac.in/course/mcom",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-063.webp",
+    "title": "Master of Computer Applications (MCA)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d7523f39f13-1775718975.webp",
+    "page": "https://geu.ac.in/course/mca",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-064.webp",
+    "title": "Master of Science in Information Technology",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d62bbd30258-1775643581.webp",
+    "page": "https://geu.ac.in/course/msc-in-it",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-065.webp",
+    "title": "M.Tech in Computer Science and Engineering",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69c52a6b7e239-1774529131.webp",
+    "page": "https://geu.ac.in/course/mtech-cse",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-066.webp",
+    "title": "M.Tech. in Electric Vehicle Technology",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d385353aa60-1775469877.webp",
+    "page": "https://geu.ac.in/course/mtech-in-electric-vehicle-technology",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-067.webp",
+    "title": "M.Tech in VLSI System Design",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69ddd1f9a6c35-1776144889.webp",
+    "page": "https://geu.ac.in/course/mtech-in-vlsi-system-design",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-068.webp",
+    "title": "M.Sc Environmental Science",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d61a4eac3e2-1775639118.webp",
+    "page": "https://geu.ac.in/course/msc-environmental-science",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-069.webp",
+    "title": "M.Sc. Food Technology",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d38c09ed316-1775471625.webp",
+    "page": "https://geu.ac.in/course/msc-food-technology",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-070.webp",
+    "title": "M.Sc. Foods and Nutrition",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d38c32c4ade-1775471666.webp",
+    "page": "https://geu.ac.in/course/msc-foods-and-nutrition",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-071.webp",
+    "title": "Master in Hotel Management (MHM)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69c5337c7e2b9-1774531452.webp",
+    "page": "https://geu.ac.in/course/master-in-hotel-management-mhm",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-072.webp",
+    "title": "MBA (IMPACT)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69e75afe80e4b-1776769790.webp",
+    "page": "https://geu.ac.in/course/mba-impact",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-073.webp",
+    "title": "MBA in Artificial Intelligence (AI) and Data Science (DS)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69c536c7e674d-1774532295.webp",
+    "page": "https://geu.ac.in/course/mba-in-artificial-intelligence-ai-and-data-science-ds",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-074.webp",
+    "title": "Master of Business Administration (MBA)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d3918a02cb6-1775473034.webp",
+    "page": "https://geu.ac.in/course/master-of-business-administration-mba",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-075.webp",
+    "title": "M.Sc. Microbiology",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d3975f93165-1775474527.webp",
+    "page": "https://geu.ac.in/course/msc-microbiology",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-076.webp",
+    "title": "M.Sc. in Applied Geology",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69d39b4cc0189-1775475532.webp",
+    "page": "https://geu.ac.in/course/msc-in-applied-geology",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-077.webp",
+    "title": "M.Des. (Design Futures)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6b2251e9e09c8-1797411305.webp",
+    "page": "https://geu.ac.in/course/m-des-in-design-futures",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-078.webp",
+    "title": "M.Des. (Fashion Apparel and Textile Design)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6b225b3960d2a-1797413689.webp",
+    "page": "https://geu.ac.in/course/mdes-fashion-apparel-and-textile-design",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-079.webp",
+    "title": "M.Des. (Graphic and Visual Communication Design)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6b225bbfcd44a-1797413823.webp",
+    "page": "https://geu.ac.in/course/mdes-in-graphic-and-visual-communication-design",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-080.webp",
+    "title": "M.Des. (Industrial Product Design)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6b225c00b5bd6-1797413888.webp",
+    "page": "https://geu.ac.in/course/mdes-industrial-product-design",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-081.webp",
+    "title": "M.Des. (Interior and Spatial Experience Design)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6b1ba33d6e109-1796973373.webp",
+    "page": "https://geu.ac.in/course/mdes-in-interior-spatial-experience-design",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-082.webp",
+    "title": "M.Des. (User Experience and Interaction Design)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6b1ba75da408b-1796974429.webp",
+    "page": "https://geu.ac.in/course/mdes-in-user-experience-and-interaction-design",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-083.webp",
+    "title": "M.Sc. in Design (Fashion Apparel and Accessory Design)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-6b22609f53b84-1797415071.webp",
+    "page": "https://geu.ac.in/course/msc-in-in-design-fashion-apparel-and-accessory-design",
+    "width": 1920,
+    "height": 600
+  },
+  {
+    "file": "assets/images/course-library/course-084.webp",
+    "title": "Certificate Course in Hotel Operations (CCHO)",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69c5335f71850-1774531423.webp",
+    "page": "https://geu.ac.in/course/certificate-course-in-hotel-operations-ccho",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-085.webp",
+    "title": "Ph.D. in Aerospace Engineering",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69eb18f9a7da5-1777015033.webp",
+    "page": "https://geu.ac.in/course/phd-in-aerospace-engineering",
+    "width": 1905,
+    "height": 541
+  },
+  {
+    "file": "assets/images/course-library/course-086.webp",
+    "title": "Ph.D. in Economics",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69e8c4cd1f311-1776862413.webp",
+    "page": "https://geu.ac.in/course/phd-in-economics",
+    "width": 1920,
+    "height": 545
+  },
+  {
+    "file": "assets/images/course-library/course-087.webp",
+    "title": "Ph.D. in English",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/courses-69e8c4f0d5524-1776862448.webp",
+    "page": "https://geu.ac.in/course/phd-in-english",
+    "width": 1920,
+    "height": 545
+  }
+]

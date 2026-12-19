@@ -1,0 +1,322 @@
+[
+  {
+    "id": "CSE101",
+    "title": "Fundamental of Computer & Introduction to Programming",
+    "program": "CSE",
+    "semester": 1,
+    "image": "assets/images/course-library/course-019.webp",
+    "detailImage": "assets/images/library/campus-003.webp"
+  },
+  {
+    "id": "CSE102",
+    "title": "Engineering Mathematics-I",
+    "program": "CSE",
+    "semester": 1,
+    "image": "assets/images/course-library/course-016.webp",
+    "detailImage": "assets/images/library/campus-007.webp"
+  },
+  {
+    "id": "CSE103",
+    "title": "Engineering Physics",
+    "program": "CSE",
+    "semester": 1,
+    "image": "assets/images/course-library/course-059.webp",
+    "detailImage": "assets/images/library/campus-028.webp"
+  },
+  {
+    "id": "CSE201",
+    "title": "Programming for Problem Solving",
+    "program": "CSE",
+    "semester": 2,
+    "image": "assets/images/course-library/course-017.webp",
+    "detailImage": "assets/images/library/campus-034.webp"
+  },
+  {
+    "id": "CSE301",
+    "title": "Data Structures with C",
+    "program": "CSE",
+    "semester": 3,
+    "image": "assets/images/course-library/course-020.webp",
+    "detailImage": "assets/images/library/campus-049.webp"
+  },
+  {
+    "id": "CSE302",
+    "title": "Object Oriented Programming with C++",
+    "program": "CSE",
+    "semester": 3,
+    "image": "assets/images/course-library/course-018.webp",
+    "detailImage": "assets/images/library/campus-050.webp"
+  },
+  {
+    "id": "CSE303",
+    "title": "Fundamentals of IoT",
+    "program": "CSE",
+    "semester": 3,
+    "image": "assets/images/course-library/course-022.webp",
+    "detailImage": "assets/images/library/campus-051.webp"
+  },
+  {
+    "id": "CSE401",
+    "title": "Programming in Java",
+    "program": "CSE",
+    "semester": 4,
+    "image": "assets/images/course-library/course-063.webp",
+    "detailImage": "assets/images/library/campus-058.webp"
+  },
+  {
+    "id": "CSE402",
+    "title": "Design and Analysis of Algorithms",
+    "program": "CSE",
+    "semester": 4,
+    "image": "assets/images/course-library/course-021.webp",
+    "detailImage": "assets/images/library/campus-066.webp"
+  },
+  {
+    "id": "ECE201",
+    "title": "Basic Electronics Engineering",
+    "program": "ECE",
+    "semester": 2,
+    "image": "assets/images/course-library/course-024.webp",
+    "detailImage": "assets/images/library/campus-067.webp"
+  },
+  {
+    "id": "ECE302",
+    "title": "Signals and Systems",
+    "program": "ECE",
+    "semester": 3,
+    "image": "assets/images/course-library/course-067.webp",
+    "detailImage": "assets/images/library/campus-069.webp"
+  },
+  {
+    "id": "ME201",
+    "title": "Engineering Mechanics",
+    "program": "ME",
+    "semester": 2,
+    "image": "assets/images/course-library/course-038.webp",
+    "detailImage": "assets/images/library/campus-072.webp"
+  },
+  {
+    "id": "ME302",
+    "title": "Manufacturing Processes",
+    "program": "ME",
+    "semester": 3,
+    "image": "assets/images/course-library/course-037.webp",
+    "detailImage": "assets/images/library/campus-077.webp"
+  },
+  {
+    "id": "BUS101",
+    "title": "Principles of Management",
+    "program": "BUS",
+    "semester": 1,
+    "image": "assets/images/course-library/course-074.webp",
+    "detailImage": "assets/images/library/campus-078.webp"
+  },
+  {
+    "id": "BUS202",
+    "title": "Business Communication",
+    "program": "BUS",
+    "semester": 2,
+    "image": "assets/images/course-library/course-006.webp",
+    "detailImage": "assets/images/library/campus-079.webp"
+  },
+  {
+    "id": "CIV201",
+    "title": "Engineering Surveying",
+    "program": "CIV",
+    "semester": 2,
+    "image": "assets/images/course-library/course-013.webp",
+    "detailImage": "assets/images/library/campus-080.webp"
+  },
+  {
+    "id": "CIV302",
+    "title": "Structural Analysis",
+    "program": "CIV",
+    "semester": 3,
+    "image": "assets/images/course-library/course-060.webp",
+    "detailImage": "assets/images/library/campus-081.webp"
+  },
+  {
+    "id": "CIV103",
+    "title": "Construction Materials",
+    "program": "CIV",
+    "semester": 1,
+    "image": "assets/images/course-library/course-061.webp",
+    "detailImage": "assets/images/library/campus-082.webp"
+  },
+  {
+    "id": "CIV404",
+    "title": "Transportation Engineering",
+    "program": "CIV",
+    "semester": 4,
+    "image": "assets/images/course-library/course-045.webp",
+    "detailImage": "assets/images/library/campus-083.webp"
+  },
+  {
+    "id": "EE101",
+    "title": "Basic Electrical Engineering",
+    "program": "EE",
+    "semester": 1,
+    "image": "assets/images/course-library/course-023.webp",
+    "detailImage": "assets/images/library/campus-084.webp"
+  },
+  {
+    "id": "EE302",
+    "title": "Electrical Machines",
+    "program": "EE",
+    "semester": 3,
+    "image": "assets/images/course-library/course-001.webp",
+    "detailImage": "assets/images/library/campus-085.webp"
+  },
+  {
+    "id": "EE403",
+    "title": "Power Systems",
+    "program": "EE",
+    "semester": 4,
+    "image": "assets/images/course-library/course-066.webp",
+    "detailImage": "assets/images/library/campus-086.webp"
+  },
+  {
+    "id": "DES101",
+    "title": "Design Fundamentals",
+    "program": "DES",
+    "semester": 1,
+    "image": "assets/images/course-library/course-048.webp",
+    "detailImage": "assets/images/library/campus-087.webp"
+  },
+  {
+    "id": "DES202",
+    "title": "Digital Illustration",
+    "program": "DES",
+    "semester": 2,
+    "image": "assets/images/course-library/course-046.webp",
+    "detailImage": "assets/images/library/campus-088.webp"
+  },
+  {
+    "id": "DES303",
+    "title": "Interaction Design",
+    "program": "DES",
+    "semester": 3,
+    "image": "assets/images/course-library/course-051.webp",
+    "detailImage": "assets/images/library/campus-090.webp"
+  },
+  {
+    "id": "COM101",
+    "title": "Financial Accounting",
+    "program": "COM",
+    "semester": 1,
+    "image": "assets/images/course-library/course-014.webp",
+    "detailImage": "assets/images/library/campus-091.webp"
+  },
+  {
+    "id": "COM202",
+    "title": "Business Economics",
+    "program": "COM",
+    "semester": 2,
+    "image": "assets/images/course-library/course-015.webp",
+    "detailImage": "assets/images/library/campus-092.webp"
+  },
+  {
+    "id": "COM303",
+    "title": "Cost Accounting",
+    "program": "COM",
+    "semester": 3,
+    "image": "assets/images/course-library/course-007.webp",
+    "detailImage": "assets/images/library/campus-093.webp"
+  },
+  {
+    "id": "PSY101",
+    "title": "Introduction to Psychology",
+    "program": "PSY",
+    "semester": 1,
+    "image": "assets/images/course-library/course-032.webp",
+    "detailImage": "assets/images/library/campus-095.webp"
+  },
+  {
+    "id": "PSY202",
+    "title": "Developmental Psychology",
+    "program": "PSY",
+    "semester": 2,
+    "image": "assets/images/course-library/course-034.webp",
+    "detailImage": "assets/images/library/campus-096.webp"
+  },
+  {
+    "id": "PSY303",
+    "title": "Social Psychology",
+    "program": "PSY",
+    "semester": 3,
+    "image": "assets/images/course-library/course-033.webp",
+    "detailImage": "assets/images/library/campus-097.webp"
+  },
+  {
+    "id": "HM101",
+    "title": "Introduction to Hospitality",
+    "program": "HM",
+    "semester": 1,
+    "image": "assets/images/course-library/course-027.webp",
+    "detailImage": "assets/images/library/campus-098.webp"
+  },
+  {
+    "id": "HM202",
+    "title": "Food Production Basics",
+    "program": "HM",
+    "semester": 2,
+    "image": "assets/images/course-library/course-025.webp",
+    "detailImage": "assets/images/library/campus-099.webp"
+  },
+  {
+    "id": "HM303",
+    "title": "Hotel Operations",
+    "program": "HM",
+    "semester": 3,
+    "image": "assets/images/course-library/course-071.webp",
+    "detailImage": "assets/images/library/campus-100.webp"
+  },
+  {
+    "id": "CSE501",
+    "title": "Operating Systems",
+    "program": "CSE",
+    "semester": 5,
+    "image": "assets/images/course-library/course-064.webp",
+    "detailImage": "assets/images/library/campus-101.webp"
+  },
+  {
+    "id": "CSE502",
+    "title": "Database Management Systems",
+    "program": "CSE",
+    "semester": 5,
+    "image": "assets/images/course-library/course-010.webp",
+    "detailImage": "assets/images/library/campus-102.webp"
+  },
+  {
+    "id": "CSE603",
+    "title": "Software Engineering",
+    "program": "CSE",
+    "semester": 6,
+    "image": "assets/images/course-library/course-065.webp",
+    "detailImage": "assets/images/library/campus-002.webp"
+  },
+  {
+    "id": "CSE604",
+    "title": "Full Stack Web Development",
+    "program": "CSE",
+    "semester": 6,
+    "image": "assets/images/course-library/course-054.webp",
+    "detailImage": "assets/images/library/campus-004.webp"
+  },
+  {
+    "id": "CSE705",
+    "title": "Business Intelligence",
+    "program": "CSE",
+    "semester": 7,
+    "image": "assets/images/course-library/course-073.webp",
+    "detailImage": "assets/images/library/campus-005.webp"
+  },
+  {
+    "id": "CSE806",
+    "title": "Mobile Applications Development",
+    "program": "CSE",
+    "semester": 8,
+    "image": "assets/images/course-library/course-053.webp",
+    "detailImage": "assets/images/library/campus-006.webp"
+  }
+]

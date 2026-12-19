@@ -1,0 +1,826 @@
+[
+  {
+    "file": "assets/images/library/campus-001.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-at-graphic-6a23c29c94a1e-1780728476.webp",
+    "page": "https://geu.ac.in/",
+    "label": "Home",
+    "width": 600,
+    "height": 510
+  },
+  {
+    "file": "assets/images/library/campus-002.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/happening-6a0add6f12423-1779096943.webp",
+    "page": "https://geu.ac.in/",
+    "label": "Home",
+    "width": 550,
+    "height": 387
+  },
+  {
+    "file": "assets/images/library/campus-003.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/happening-6a0ae1fa13167-1779098106.webp",
+    "page": "https://geu.ac.in/",
+    "label": "Home",
+    "width": 550,
+    "height": 387
+  },
+  {
+    "file": "assets/images/library/campus-004.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/happening-6a0ade203652c-1779097120.webp",
+    "page": "https://geu.ac.in/",
+    "label": "Home",
+    "width": 550,
+    "height": 387
+  },
+  {
+    "file": "assets/images/library/campus-005.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/happening-6a0adfdaaa9be-1779097562.webp",
+    "page": "https://geu.ac.in/",
+    "label": "Home",
+    "width": 550,
+    "height": 387
+  },
+  {
+    "file": "assets/images/library/campus-006.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/happening-6a0ade9a9a8c0-1779097242.webp",
+    "page": "https://geu.ac.in/",
+    "label": "Home",
+    "width": 550,
+    "height": 387
+  },
+  {
+    "file": "assets/images/library/campus-007.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/happening-6a0ae26a6ab68-1779098218.webp",
+    "page": "https://geu.ac.in/",
+    "label": "Home",
+    "width": 550,
+    "height": 387
+  },
+  {
+    "file": "assets/images/library/campus-008.webp",
+    "source": "https://geu.ac.in/uploads/pages/pZ9A7Cl9Kz5QkMTeZ5CfFmTvIMM3uPZbElrrRblC.webp",
+    "page": "https://geu.ac.in/department/aerospace-engineering",
+    "label": "Aerospace Engineering",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-009.webp",
+    "source": "https://geu.ac.in/uploads/pages/JKqptus8u2breNgOETNGcRmW7egUx4eE6jGzAnhZ.webp",
+    "page": "https://geu.ac.in/department/agriculture",
+    "label": "Agriculture",
+    "width": 1404,
+    "height": 718
+  },
+  {
+    "file": "assets/images/library/campus-010.webp",
+    "source": "https://geu.ac.in/uploads/pages/Ys7ctFQ9jHXjXz9YqHtkKuGBGq2X7HAuVBBtZcyg.webp",
+    "page": "https://geu.ac.in/department/biosciences",
+    "label": "Biosciences",
+    "width": 1404,
+    "height": 718
+  },
+  {
+    "file": "assets/images/library/campus-011.webp",
+    "source": "https://geu.ac.in/uploads/pages/0XTl5JPykmktLpxV64FmwzXaGWnmH4blkIQT7QxZ.webp",
+    "page": "https://geu.ac.in/department/biotechnology",
+    "label": "Biotechnology",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-012.webp",
+    "source": "https://geu.ac.in/uploads/pages/DntHgRFyE9nzmmFPhm05JFH3ZgWhKlZ6b7pzM94E.webp",
+    "page": "https://geu.ac.in/department/business-management",
+    "label": "Business Management",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-013.webp",
+    "source": "https://geu.ac.in/uploads/pages/CaTHirJ8k4VzuLZgqMoNlnkz4F14lNpjsFE3S5AP.webp",
+    "page": "https://geu.ac.in/department/chemistry",
+    "label": "Chemistry",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-014.webp",
+    "source": "https://geu.ac.in/uploads/pages/x5c3H83mYhxYJat6gxumd4ouoOvRzC8Zduyq2Y59.webp",
+    "page": "https://geu.ac.in/department/civil-engineering",
+    "label": "Civil Engineering",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-015.webp",
+    "source": "https://geu.ac.in/uploads/pages/mZDzGNgwUU1YRA2SU089KvXvUDhr0IkMz5k8mA1h.webp",
+    "page": "https://geu.ac.in/department/commerce",
+    "label": "Commerce",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-016.webp",
+    "source": "https://geu.ac.in/uploads/pages/i2DI3NmiELUqr6AYIRThMbfsrWvm5KsFvbcVO8TK.webp",
+    "page": "https://geu.ac.in/department/computer-application",
+    "label": "Computer Applications",
+    "width": 1404,
+    "height": 718
+  },
+  {
+    "file": "assets/images/library/campus-017.webp",
+    "source": "https://geu.ac.in/uploads/pages/k7bXfvOWZ7EboVsTzV0xWXpXXT9Mkb2dZpTW8x3L.webp",
+    "page": "https://geu.ac.in/department/computer-science-and-engineering",
+    "label": "Computer Science and Engineering",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-018.webp",
+    "source": "https://geu.ac.in/uploads/pages/aqLIn70Yw1Ub851fSKT4ubwRGa83fQLTn7YhIcws.webp",
+    "page": "https://geu.ac.in/department/electrical-engineering",
+    "label": "Electrical Engineering",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-019.webp",
+    "source": "https://geu.ac.in/uploads/pages/vH5EIyLVeJvmP9bJ9WIZJHiX2OxbhoD43VexcGKB.webp",
+    "page": "https://geu.ac.in/department/electronics-and-communication-engineering",
+    "label": "Electronics and Communication Engineering",
+    "width": 1404,
+    "height": 718
+  },
+  {
+    "file": "assets/images/library/campus-020.webp",
+    "source": "https://geu.ac.in/uploads/pages/HzwgguMLwdLbZ2SQIwpIwRNSsIrkWpWelnwmlCfA.webp",
+    "page": "https://geu.ac.in/department/environmental",
+    "label": "Environmental Science",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-021.webp",
+    "source": "https://geu.ac.in/uploads/pages/wniInOPY41GwFYatHtTg18rV1tu9nbZwDebksjeO.webp",
+    "page": "https://geu.ac.in/department/food-science-and-technology",
+    "label": "Food Science and Technology",
+    "width": 1404,
+    "height": 718
+  },
+  {
+    "file": "assets/images/library/campus-022.webp",
+    "source": "https://geu.ac.in/uploads/pages/8gIzRINIKuWfBIMybf0KWbzNBHkKD5HD9Mj7ruSr.webp",
+    "page": "https://geu.ac.in/department/hospitality-management",
+    "label": "Hospitality Management",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-023.webp",
+    "source": "https://geu.ac.in/uploads/pages/wEY9WM5KRhn57lCCwvqstdGN0BDDyzIxUAe53Kcs.webp",
+    "page": "https://geu.ac.in/department/humanities-and-social-science",
+    "label": "Humanities and Social Sciences",
+    "width": 1404,
+    "height": 718
+  },
+  {
+    "file": "assets/images/library/campus-024.webp",
+    "source": "https://geu.ac.in/uploads/pages/UwzYHhLjWXrSlGO7qm5DqopLrL37MVsQnbeujFLA.webp",
+    "page": "https://geu.ac.in/department/law",
+    "label": "Law",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-025.webp",
+    "source": "https://geu.ac.in/uploads/pages/eg1MbXYwfF7BruFmwSCjKku7p4UdUJovfz8imuYZ.webp",
+    "page": "https://geu.ac.in/department/mathematics",
+    "label": "Mathematics",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-026.webp",
+    "source": "https://geu.ac.in/uploads/pages/7HLJYAbVxFEsy5hvlLOaCKkB0kDLHEr5N8TETXbX.webp",
+    "page": "https://geu.ac.in/department/mechanical-engineering",
+    "label": "Mechanical Engineering",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-027.webp",
+    "source": "https://geu.ac.in/uploads/pages/tEjJwr6wekvDg544vQIjPJUPM5XuGtG4mhTlkZ1A.webp",
+    "page": "https://geu.ac.in/department/microbiology",
+    "label": "Microbiology",
+    "width": 1404,
+    "height": 718
+  },
+  {
+    "file": "assets/images/library/campus-028.webp",
+    "source": "https://geu.ac.in/uploads/pages/0vqqBuy7knYCb0falYhisnR1Ida4zxsSOnLorU92.webp",
+    "page": "https://geu.ac.in/department/nursing",
+    "label": "Nursing",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-029.webp",
+    "source": "https://geu.ac.in/uploads/pages/sSTYaKq6aH5WZHxydDf0DokBURN0c8dtqfAfopE9.webp",
+    "page": "https://geu.ac.in/department/paramedical-science",
+    "label": "Paramedical Sciences",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-030.webp",
+    "source": "https://geu.ac.in/uploads/pages/SsU8c5GUjsVKNuPY1b0YCBck37pGssBzze0YzNAh.webp",
+    "page": "https://geu.ac.in/department/pdp",
+    "label": "Personality Development and Career Counselling",
+    "width": 1404,
+    "height": 718
+  },
+  {
+    "file": "assets/images/library/campus-031.webp",
+    "source": "https://geu.ac.in/uploads/pages/fvlG2Gldl1Yvr4MAKXfocojB7iiBMvu5yyXfEbUv.webp",
+    "page": "https://geu.ac.in/department/petroleum-engineering-and-earth-sciences",
+    "label": "Petroleum Engineering and Earth Sciences",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-032.webp",
+    "source": "https://geu.ac.in/uploads/pages/0XnQkCX0mdhn0He3aDuqd9nsa7tNkPeO750foWvZ.webp",
+    "page": "https://geu.ac.in/department/physics",
+    "label": "Physics",
+    "width": 1404,
+    "height": 718
+  },
+  {
+    "file": "assets/images/library/campus-033.webp",
+    "source": "https://geu.ac.in/uploads/pages/AvVzeY2IJx5UsqhpwwxSpmMCDIlyyqyQWyjxaaSW.webp",
+    "page": "https://geu.ac.in/department/school-of-design",
+    "label": "School of Design",
+    "width": 1096,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-034.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/happening-69de43b96d4a3-1776174009.webp",
+    "page": "https://geu.ac.in/life-geu/life-events",
+    "label": "Spotlight",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-035.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/happening-69de14c3222b2-1776161987.webp",
+    "page": "https://geu.ac.in/life-geu/life-events",
+    "label": "Spotlight",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-036.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/happening-69de50964f553-1776177302.webp",
+    "page": "https://geu.ac.in/life-geu/life-events",
+    "label": "Spotlight",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-037.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/happening-69df15cab9df4-1776227786.webp",
+    "page": "https://geu.ac.in/life-geu/life-events",
+    "label": "Spotlight",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-038.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/happening-69df293349990-1776232755.webp",
+    "page": "https://geu.ac.in/life-geu/life-events",
+    "label": "Spotlight",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-039.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/happening-69df3e52853cc-1776238162.webp",
+    "page": "https://geu.ac.in/life-geu/life-events",
+    "label": "Spotlight",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-040.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/happening-69d635def073f-1775646174.webp",
+    "page": "https://geu.ac.in/life-geu/life-events",
+    "label": "Spotlight",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-041.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/m-admission-pic.webp",
+    "page": "https://geu.ac.in/life-geu/student-amenities",
+    "label": "GEU",
+    "width": 565,
+    "height": 515
+  },
+  {
+    "file": "assets/images/library/campus-042.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/big-yellow.webp",
+    "page": "https://geu.ac.in/life-geu/student-amenities",
+    "label": "big-yellow",
+    "width": 1017,
+    "height": 682
+  },
+  {
+    "file": "assets/images/library/campus-043.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/facilities-69df518bbeaa7-1776243083.webp",
+    "page": "https://geu.ac.in/life-geu/student-amenities",
+    "label": "Clubs & Society",
+    "width": 700,
+    "height": 530
+  },
+  {
+    "file": "assets/images/library/campus-044.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/facilities-69df507fad6d5-1776242815.webp",
+    "page": "https://geu.ac.in/life-geu/student-amenities",
+    "label": "Clubs & Society",
+    "width": 700,
+    "height": 530
+  },
+  {
+    "file": "assets/images/library/campus-045.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/facilities-69ec97e501868-1777113061.webp",
+    "page": "https://geu.ac.in/life-geu/student-amenities",
+    "label": "Clubs & Society",
+    "width": 700,
+    "height": 530
+  },
+  {
+    "file": "assets/images/library/campus-046.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/facilities-69df3e90dc3b7-1776238224.webp",
+    "page": "https://geu.ac.in/life-geu/student-amenities",
+    "label": "Clubs & Society",
+    "width": 700,
+    "height": 530
+  },
+  {
+    "file": "assets/images/library/campus-047.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/facilities-69df3f361b492-1776238390.webp",
+    "page": "https://geu.ac.in/life-geu/student-amenities",
+    "label": "Clubs & Society",
+    "width": 700,
+    "height": 530
+  },
+  {
+    "file": "assets/images/library/campus-048.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/facilities-69df40996ff48-1776238745.webp",
+    "page": "https://geu.ac.in/life-geu/student-amenities",
+    "label": "Clubs & Society",
+    "width": 700,
+    "height": 530
+  },
+  {
+    "file": "assets/images/library/campus-049.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/facilities-69df49f9884b4-1776241145.webp",
+    "page": "https://geu.ac.in/life-geu/student-amenities",
+    "label": "Clubs & Society",
+    "width": 700,
+    "height": 530
+  },
+  {
+    "file": "assets/images/library/campus-050.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/facilities-69df4f5bbda36-1776242523.webp",
+    "page": "https://geu.ac.in/life-geu/student-amenities",
+    "label": "Clubs & Society",
+    "width": 700,
+    "height": 530
+  },
+  {
+    "file": "assets/images/library/campus-051.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/facilities-69df4dff073ee-1776242175.webp",
+    "page": "https://geu.ac.in/life-geu/student-amenities",
+    "label": "Clubs & Society",
+    "width": 700,
+    "height": 530
+  },
+  {
+    "file": "assets/images/library/campus-052.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/facilities-69de4cf2596e8-1776176370.webp",
+    "page": "https://geu.ac.in/life-geu/student-amenities",
+    "label": "Clubs & Society",
+    "width": 667,
+    "height": 504
+  },
+  {
+    "file": "assets/images/library/campus-053.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/club-society1.webp",
+    "page": "https://geu.ac.in/life-geu/student-development",
+    "label": "Clubs & Society",
+    "width": 894,
+    "height": 650
+  },
+  {
+    "file": "assets/images/library/campus-054.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/sports_big.webp",
+    "page": "https://geu.ac.in/life-geu/sports-adventure",
+    "label": "GEU",
+    "width": 1627,
+    "height": 700
+  },
+  {
+    "file": "assets/images/library/campus-055.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/runningtradition.webp",
+    "page": "https://geu.ac.in/life-geu/sports-adventure",
+    "label": "facilities",
+    "width": 980,
+    "height": 594
+  },
+  {
+    "file": "assets/images/library/campus-056.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/karate-img.webp",
+    "page": "https://geu.ac.in/life-geu/sports-adventure",
+    "label": "facilities",
+    "width": 980,
+    "height": 594
+  },
+  {
+    "file": "assets/images/library/campus-057.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/cricket-img.webp",
+    "page": "https://geu.ac.in/life-geu/sports-adventure",
+    "label": "facilities",
+    "width": 980,
+    "height": 594
+  },
+  {
+    "file": "assets/images/library/campus-058.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/football-img.webp",
+    "page": "https://geu.ac.in/life-geu/sports-adventure",
+    "label": "facilities",
+    "width": 980,
+    "height": 594
+  },
+  {
+    "file": "assets/images/library/campus-059.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/studentlife2.webp",
+    "page": "https://geu.ac.in/life-geu/life-at-geu-overview",
+    "label": "student life",
+    "width": 826,
+    "height": 458
+  },
+  {
+    "file": "assets/images/library/campus-060.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/studentfacility1.webp",
+    "page": "https://geu.ac.in/life-geu/life-at-geu-overview",
+    "label": "Classrooms",
+    "width": 700,
+    "height": 529
+  },
+  {
+    "file": "assets/images/library/campus-061.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/freamlightbg.png",
+    "page": "https://geu.ac.in/life-geu/life-at-geu-overview",
+    "label": "vector",
+    "width": 958,
+    "height": 747
+  },
+  {
+    "file": "assets/images/library/campus-062.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/studentlife3.webp",
+    "page": "https://geu.ac.in/life-geu/life-at-geu-overview",
+    "label": "student life",
+    "width": 937,
+    "height": 600
+  },
+  {
+    "file": "assets/images/library/campus-063.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/counselling-img.webp",
+    "page": "https://geu.ac.in/life-geu/life-at-geu-overview",
+    "label": "GEU",
+    "width": 937,
+    "height": 690
+  },
+  {
+    "file": "assets/images/library/campus-064.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/counselling-img1.webp",
+    "page": "https://geu.ac.in/life-geu/life-at-geu-overview",
+    "label": "GEU",
+    "width": 937,
+    "height": 690
+  },
+  {
+    "file": "assets/images/library/campus-065.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/counselling-img2.webp",
+    "page": "https://geu.ac.in/life-geu/life-at-geu-overview",
+    "label": "GEU",
+    "width": 937,
+    "height": 690
+  },
+  {
+    "file": "assets/images/library/campus-066.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/counselling-img3.webp",
+    "page": "https://geu.ac.in/life-geu/life-at-geu-overview",
+    "label": "GEU",
+    "width": 937,
+    "height": 690
+  },
+  {
+    "file": "assets/images/library/campus-067.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/counselling-img4.webp",
+    "page": "https://geu.ac.in/life-geu/life-at-geu-overview",
+    "label": "GEU",
+    "width": 937,
+    "height": 690
+  },
+  {
+    "file": "assets/images/library/campus-068.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/counselling-img5.webp",
+    "page": "https://geu.ac.in/life-geu/life-at-geu-overview",
+    "label": "GEU",
+    "width": 937,
+    "height": 690
+  },
+  {
+    "file": "assets/images/library/campus-069.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/counselling-img6.webp",
+    "page": "https://geu.ac.in/life-geu/life-at-geu-overview",
+    "label": "GEU",
+    "width": 937,
+    "height": 690
+  },
+  {
+    "file": "assets/images/library/campus-070.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/counselling-img7.webp",
+    "page": "https://geu.ac.in/life-geu/life-at-geu-overview",
+    "label": "GEU",
+    "width": 937,
+    "height": 690
+  },
+  {
+    "file": "assets/images/library/campus-071.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/academic-facilities1.webp",
+    "page": "https://geu.ac.in/life-geu/academic-facilities",
+    "label": "Classrooms",
+    "width": 1000,
+    "height": 756
+  },
+  {
+    "file": "assets/images/library/campus-072.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/academic-facilities2.webp",
+    "page": "https://geu.ac.in/life-geu/academic-facilities",
+    "label": "Library",
+    "width": 1000,
+    "height": 756
+  },
+  {
+    "file": "assets/images/library/campus-073.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/academic-facilities3.webp",
+    "page": "https://geu.ac.in/life-geu/academic-facilities",
+    "label": "Auditorium",
+    "width": 1000,
+    "height": 756
+  },
+  {
+    "file": "assets/images/library/campus-074.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/academic-facilities4.webp",
+    "page": "https://geu.ac.in/life-geu/academic-facilities",
+    "label": "Labs",
+    "width": 1000,
+    "height": 756
+  },
+  {
+    "file": "assets/images/library/campus-075.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/academic-facilities5.webp",
+    "page": "https://geu.ac.in/life-geu/academic-facilities",
+    "label": "Hostel & Dining",
+    "width": 1000,
+    "height": 756
+  },
+  {
+    "file": "assets/images/library/campus-076.webp",
+    "source": "https://geu.ac.in/frontend/assets/images/academic-facilities6.webp",
+    "page": "https://geu.ac.in/life-geu/academic-facilities",
+    "label": "Other Facilities",
+    "width": 1000,
+    "height": 756
+  },
+  {
+    "file": "assets/images/library/campus-077.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-69de507607bd5-1776177270.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2025",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-078.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-69de50796aede-1776177273.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2025",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-079.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-69de507bb0ac7-1776177275.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2025",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-080.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-69de507ec1273-1776177278.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2025",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-081.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-69de507fac476-1776177279.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2025",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-082.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a787ef772-1789110151.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-083.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7896a3a5-1789110153.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-084.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a78b0bc54-1789110155.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-085.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a78cb5803-1789110156.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-086.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7a6c59aa-1789110182.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-087.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7ab9b58b-1789110187.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-088.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7b7d5c81-1789110199.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-089.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7bcca53e-1789110204.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-090.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7c1cff6d-1789110209.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-091.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7c38d549-1789110211.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-092.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7c5ec052-1789110213.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-093.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7c96963a-1789110217.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-094.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7cd9196e-1789110221.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-095.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7cfe60c2-1789110223.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-096.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7d63e765-1789110230.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-097.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7d8a8ff6-1789110232.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-098.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7db47999-1789110235.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-099.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7e0d300c-1789110240.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-100.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7e32a432-1789110243.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-101.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7e757552-1789110247.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-102.webp",
+    "source": "https://geu.ac.in/uploads/page_section_attributes/life-event-gallery-6aa3a7eba8a8a-1789110251.webp",
+    "page": "https://geu.ac.in/life-geu/life-event-detail/convocation",
+    "label": "2026",
+    "width": 960,
+    "height": 750
+  },
+  {
+    "file": "assets/images/library/campus-103.webp",
+    "source": "https://geu.ac.in/frontend/comming_soon.webp",
+    "page": "https://geu.ac.in/life-geu/convocations",
+    "label": "image",
+    "width": 1480,
+    "height": 572
+  }
+]
