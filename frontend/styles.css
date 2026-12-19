@@ -730,7 +730,7 @@ textarea {
 }
 .search-wrap .input {
   padding-left: 40px;
-  padding-right: 52px;
+  padding-right: 16px;
 }
 .search-icon {
   position: absolute;
@@ -739,18 +739,6 @@ textarea {
   width: 20px;
   height: 20px;
   color: var(--muted);
-  pointer-events: none;
-}
-.search-wrap kbd {
-  position: absolute;
-  right: 10px;
-  bottom: 11px;
-  border: 1px solid var(--line-strong);
-  border-radius: 4px;
-  padding: 0 7px;
-  font-size: 0.8rem;
-  color: var(--muted);
-  background: var(--surface);
   pointer-events: none;
 }
 .results-line {
