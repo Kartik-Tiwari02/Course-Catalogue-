@@ -9,8 +9,42 @@ ROOT = Path(__file__).parent
 source = json.loads((ROOT/'curriculum/geu-sources.json').read_text(encoding='utf8'))
 legacy = json.loads((ROOT/'curriculum/legacy-images.json').read_text(encoding='utf8'))
 ece_details = json.loads((ROOT/'curriculum/ece-official-details.json').read_text(encoding='utf8'))
+# Academic photographs selected from the university's existing image library.
+ACADEMIC_IMAGES = {
+    'CSE': ['computing-lab', 'computing-students', 'study-group'],
+    'ECE': ['electronics-lab', 'electronics-practical', 'computing-lab'],
+    'ME': ['engineering-workshop', 'engineering-student', 'engineering-project'],
+    'CIV': ['civil-fieldwork', 'engineering-project', 'engineering-workshop'],
+    'EE': ['electronics-practical', 'electronics-lab', 'engineering-student'],
+    'BUS': ['business-class', 'business-panel', 'business-discussion'],
+    'DES': ['design-studio', 'design-desk', 'engineering-project'],
+    'COM': ['commerce-reading', 'commerce-group', 'business-panel'],
+    'PSY': ['clinical-learning', 'student-study', 'study-group'],
+    'HM': ['hospitality-kitchen', 'culinary-practice', 'study-group'],
+}
+
+# Preserve existing photographs that already show classes, students or practical
+# learning. Replace the remaining illustrations and empty facilities.
 image_manifest = json.loads((ROOT/'frontend/assets/images/course-library/manifest.json').read_text(encoding='utf8'))
-programme_images = {row['page']:row['file'] for row in image_manifest}
+programme_images = {row['page']: row['file'] for row in image_manifest}
+CLASS_IMAGES = {
+    f'assets/images/course-library/course-{n:03}.webp'
+    for n in [1, 3, 4, 6, 7, 8, 9, 10, 11, 14, 15, 16, 18, 19, 20, 21,
+              22, 23, 24, 26, 27, 28, 30, 31, 32, 33, 34, 35, 36, 37,
+              39, 44, 61, 62, 63, 64, 66, 67, 68, 69, 70, 71, 72, 73,
+              74, 75, 76, 80, 82, 84]
+}
+CLASS_IMAGES.update(
+    f'assets/images/library/campus-{n:03}.webp'
+    for n in [8, 10, 12, 13, 14, 15, 16, 18, 19, 20, 21, 23, 25, 26,
+              27, 28, 29, 30, 31, 32, 41, 43, 44, 48, 62, 64, 71, 72,
+              73, 75, 76]
+)
+
+def academic_images(programme_id, seed):
+    choices = ACADEMIC_IMAGES[programme_id]
+    return tuple(f'assets/images/academic/{choices[(seed + offset) % len(choices)]}.webp'
+                 for offset in (0, 1))
 SCHEME_URLS = {
     'CSE':'https://geu.ac.in/uploads/page_section_attributes/wsck8QyWpcTHJO78mHZsd9BF00aUi1G5pO8e7GCM.pdf',
     'ECE':'https://dl.geu.ac.in/uploads/doc/curriculum-of-electronics-and-communication-engineering.pdf',
@@ -64,8 +98,12 @@ for pid, programme in source.items():
         old = max(previous, key=lambda c:SequenceMatcher(None,norm(title),norm(c['title'])).ratio(), default=None)
         similarity = SequenceMatcher(None,norm(title),norm(old['title'])).ratio() if old else 0
         seed = int(hashlib.sha256((pid+title).encode()).hexdigest()[:8],16)
-        image = old['image'] if similarity >= .94 else programme_images.get(programme['url'], f'assets/images/course-library/course-{seed%80+1:03}.webp')
-        detail = old['detailImage'] if similarity >= .94 else f'assets/images/library/campus-{seed%103+1:03}.webp'
+        replacement, replacement_detail = academic_images(pid, seed)
+        original_image = old['image'] if similarity >= .94 else programme_images.get(
+            programme['url'], f'assets/images/course-library/course-{seed%80+1:03}.webp')
+        original_detail = old['detailImage'] if similarity >= .94 else f'assets/images/library/campus-{seed%103+1:03}.webp'
+        image = original_image if original_image in CLASS_IMAGES else replacement
+        detail = original_detail if original_detail in CLASS_IMAGES else replacement_detail
         sensitive = re.search(r'cyber|security|cryptograph|forensic|auditing', title, re.I)
         rule = next((r for r in rules if r[0].search(title)), None) if not sensitive else None
         if sensitive:
