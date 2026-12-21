@@ -1834,3 +1834,40 @@ body.tray-open {
 #totals-wrap tfoot th {
   min-width: 230px;
 }
+
+/* Home page layout */
+body[data-page="home"] .home-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: 24px;
+}
+body[data-page="home"] .home-intro h2,
+body[data-page="home"] .home-intro .lead {
+  margin: 0;
+}
+body[data-page="home"] .steps li {
+  display: flex;
+  flex-direction: column;
+  border-top: 3px solid var(--accent);
+}
+body[data-page="home"] .steps .link-arrow {
+  margin-top: auto;
+}
+body[data-page="home"] .programme-cards {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+@media (max-width: 800px) {
+  body[data-page="home"] .home-intro {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  body[data-page="home"] .programme-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 480px) {
+  body[data-page="home"] .programme-cards {
+    grid-template-columns: 1fr;
+  }
+}
